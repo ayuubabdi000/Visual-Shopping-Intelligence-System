@@ -1,0 +1,28 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code local settings
+.vscode/
+
+# Dataset images
+dataset/images/
+
+# Generated large artifacts
+artifacts/*.npy
+
+# Temporary output images
+output*.png
+test.png
+
+# Operating system files
+.DS_Store
+Thumbs.db
