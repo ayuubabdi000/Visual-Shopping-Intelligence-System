@@ -2,43 +2,37 @@
 
 ## 1. Project Overview
 
-The AI Visual Product Search System is an AI-powered fashion search application. A shopper uploads a photo of a fashion item and gets back the most visually similar products from a product catalog.
+The AI Visual Product Search System is an AI-powered fashion search application that allows customers to upload a product image and discover visually similar fashion products from a product catalog.
 
-The system uses a pretrained ResNet50 model to extract visual features from images, then uses cosine similarity to find and rank the Top-10 most similar products.
+The system uses pretrained ResNet50 to extract visual image features and cosine similarity to retrieve and rank the Top-10 most visually similar products.
 
-The project was built in two stages:
-- **Proof of Concept (PoC):** a notebook that proved the ResNet50 and cosine-similarity search pipeline on a small set of images.
-- **Final Application:** a Next.js web frontend connected to a FastAPI backend that runs the Python AI search engine.
+The project will be developed in two stages:
+- **Proof of Concept (PoC):** A simple application built using Streamlit.
+- **Final Application:** A web application with a Next.js frontend connected to the Python AI search system through an agreed API architecture.
 
 ## 2. Main Features
 
-- Upload a fashion product photo (JPG, JPEG or PNG, up to 10 MB).
-- Preview the photo before searching.
-- Validate and preprocess uploaded images, and reject unsupported or corrupted files with clear messages.
-- Extract visual features with pretrained ResNet50.
-- Generate 2,048-dimensional, L2-normalized image embeddings.
-- Compare embeddings with cosine similarity.
+- Upload a fashion product image.
+- Validate and preprocess uploaded images.
+- Extract visual features using pretrained ResNet50.
+- Generate 2,048-dimensional image embeddings.
+- Compare image embeddings using cosine similarity.
 - Retrieve and rank the Top-10 visually similar products.
-- Show each product's image, name, type, colour, gender and match percentage, with the best match highlighted.
-- "More like this" on any result runs a new search from that product.
-- Sample photos let a visitor try the search without uploading anything.
-- Responsive layout for mobile, tablet and desktop.
+- Display product names, images, and similarity scores.
 
 ## 3. Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Python | Core AI and backend development |
+| Python | Core AI development |
 | PyTorch | Deep learning framework |
 | Torchvision | Pretrained ResNet50 and image transformations |
 | ResNet50 | Visual feature extraction |
 | NumPy | Embedding storage and similarity calculations |
 | Pandas | Dataset and metadata processing |
-| Pillow | Image loading and validation |
-| FastAPI and Uvicorn | REST API serving the search engine |
-| Next.js 16, React 19 and TypeScript | Web frontend |
-| Tailwind CSS 4 | Frontend styling |
-| Jupyter Notebooks | PoC and dataset analysis |
+| Pillow | Image loading and processing |
+| Streamlit | PoC user interface |
+| Next.js | Final application frontend |
 | Git and GitHub | Version control and team collaboration |
 
 ## 4. Dataset
@@ -50,106 +44,70 @@ The project was built in two stages:
 - **Source:** https://www.kaggle.com/datasets/paramaggarwal/fashion-product-images-small
 
 Dataset files:
-- `images/`: fashion product images (not stored in the repository; download from Kaggle).
-- `styles.csv`: product metadata and image-to-product mapping (about 44,000 products).
+- `images/`: Fashion product images.
+- `styles.csv`: Product metadata and image-to-product mapping.
 
-### Catalog Used by the Application
+### Dataset Scope
 
-The search index currently holds **4,772 approved products**. The main categories are Apparel, Accessories, Personal Care and Footwear, with a small number of Free Items, Sporting Goods and Home products.
+**PoC:**
+- Approximately 100 product images.
+- Start with one fashion category.
 
-The approved catalog is stored in `artifacts/products.csv` with these columns: `id`, `productDisplayName`, `masterCategory`, `subCategory`, `articleType`, `baseColour`, `gender` and `image_path`.
+**Expanded MVP:**
+- Target approximately 2,000–5,000 valid product images.
+- Expand to additional categories after successful testing.
 
-The dataset licence and usage requirements must be respected when using the data.
+Dataset license and usage requirements will be reviewed before project use.
 
 ## 5. System Architecture and Pipeline
 
-```text
-Next.js frontend  ──HTTP──▶  FastAPI backend  ──▶  Search engine (ResNet50 + cosine similarity)
- (localhost:3000)           (localhost:8000)            │
-                                                        ▼
-                                          artifacts/ (embeddings, IDs, catalog)
-```
+### Offline Pipeline
 
-### Offline Pipeline (building the index)
-
-1. Load the approved catalog from `artifacts/products.csv`.
-2. Validate product IDs and image files; skip missing or corrupted images.
+1. Load fashion product images and metadata.
+2. Validate product IDs and image files.
 3. Preprocess valid images.
-4. Extract visual features with pretrained ResNet50, in batches.
+4. Extract visual features using pretrained ResNet50.
 5. Generate 2,048-dimensional embeddings.
 6. Apply L2 normalization.
-7. Save `embeddings.npy`, `product_ids.npy` and the matching `products.csv`.
-
-The index builder (`src/indexing.py`) is safe to rerun: it removes duplicate IDs and reuses embeddings from a previous run.
+7. Save embeddings with their corresponding product IDs.
 
 ### Online Search Pipeline
 
-1. The shopper uploads a photo in the web app.
-2. The backend validates the file type, size and image content.
-3. The image is preprocessed and its ResNet50 embedding is extracted.
-4. The embedding is L2-normalized.
-5. Cosine similarity is calculated against all catalog embeddings.
-6. Products are ranked by similarity.
-7. The Top-10 results are returned and displayed.
-
-### API Endpoints
-
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/api/health` | Reports whether the search engine is loaded, and the catalog size |
-| POST | `/api/search` | Multipart upload: `file` (image) and optional `top_k` (1–10, default 10). Returns ranked products with similarity scores |
-| GET | `/api/products/{product_id}/image` | Returns a catalog product's image |
-
-Interactive API documentation is available at `http://localhost:8000/docs` while the backend is running.
+1. Customer uploads a product image.
+2. Validate and preprocess the uploaded image.
+3. Extract its ResNet50 embedding.
+4. Apply L2 normalization.
+5. Calculate cosine similarity against catalog embeddings.
+6. Rank products by similarity.
+7. Return and display the Top-10 results.
 
 ## 6. Repository Structure
 
 ```text
-Visual-Shopping-Intelligence-System/
+AI-Visual-Product-Search/
+├── spec.md
+├── plan.md
+├── data.md
+├── tasks.md
 ├── README.md
-├── requirements.txt
-├── artifacts/                  # Search index
-│   ├── embeddings.npy
-│   ├── product_ids.npy
-│   └── products.csv
-├── backend/                    # FastAPI application
-│   ├── config.py
-│   ├── main.py
-│   ├── schemas.py
-│   └── validation.py
-├── dataset/
-│   ├── images/                 # Downloaded from Kaggle (not in Git)
-│   └── styles.csv
-├── docs/
-│   ├── spec.md
-│   ├── plan.md
-│   ├── data.md
-│   └── tasks.md
-├── frontend/                   # Next.js web application
-│   ├── public/samples/         # Sample photos
-│   └── src/
-│       ├── app/
-│       ├── components/
-│       └── lib/
+├── data/
+│   └── fashion_dataset/
+│       ├── images/
+│       └── styles.csv
 ├── notebooks/
-│   ├── POC_Visual_Product_Search.ipynb
-│   └── 02_dataset_analysis.ipynb
-└── src/                        # AI search pipeline
-    ├── preprocessing.py
-    ├── feature_extraction.py
-    ├── indexing.py
-    ├── similarity_search.py
-    └── search_engine.py
+└── src/
 ```
+
+Additional implementation files may be added as development progresses.
 
 ## 7. Project Documentation
 
 | Document | Description |
 |---|---|
-| `docs/spec.md` | Project requirements and expected system behaviour |
-| `docs/plan.md` | System architecture, AI methodology and development plan |
-| `docs/data.md` | Dataset source, preparation, mapping and evaluation |
-| `docs/tasks.md` | Team responsibilities, task dependencies and development phases |
+| `spec.md` | Project requirements and expected system behavior |
+| `plan.md` | System architecture, AI methodology, and development plan |
+| `data.md` | Dataset source, preparation, mapping, and evaluation |
+| `tasks.md` | Team responsibilities, task dependencies, and development phases |
 | `README.md` | Project overview and setup information |
 
 ## 8. Installation and Setup
@@ -157,9 +115,8 @@ Visual-Shopping-Intelligence-System/
 ### Prerequisites
 
 - Python 3.10 or a compatible version.
-- Node.js 20 or newer, with npm.
 - Git.
-- Visual Studio Code or another development environment.
+- Visual Studio Code or another Python development environment.
 
 ### Clone the Repository
 
@@ -168,119 +125,47 @@ git clone https://github.com/ayuubabdi000/Visual-Shopping-Intelligence-System.gi
 cd Visual-Shopping-Intelligence-System
 ```
 
-### Add the Dataset Images
-
-Download the dataset from Kaggle and place the images in `dataset/images/`, so that paths such as `dataset/images/1550.jpg` exist. The backend serves product images from this folder.
-
-### Backend Setup
-
-Create and activate a virtual environment:
+### Create a Virtual Environment
 
 ```bash
-python -m venv .venv
+python -m venv venv
 ```
 
-On Windows:
+Activate it on Windows:
 
 ```bash
-.venv\Scripts\activate
+venv\Scripts\activate
 ```
 
-On macOS or Linux:
+### Install Dependencies
 
-```bash
-source .venv/bin/activate
-```
+Dependency installation instructions and the `requirements.txt` file will be finalized during implementation.
 
-Install the Python dependencies:
+### Run the PoC
 
-```bash
-pip install -r requirements.txt
-```
-
-Start the API server from the project root:
-
-```bash
-uvicorn backend.main:app --port 8000
-```
-
-Check that it is running by opening `http://localhost:8000/api/health`.
-
-#### Backend Settings (optional)
-
-All settings can be changed with environment variables:
-
-| Variable | Default | Description |
-|---|---|---|
-| `ARTIFACTS_DIR` | `artifacts/` | Folder containing the search index |
-| `MAX_UPLOAD_MB` | `10` | Largest accepted upload, in MB |
-| `MAX_TOP_K` | `10` | Largest number of results per search |
-| `ALLOWED_ORIGINS` | `http://localhost:3000` | Comma-separated frontend origins allowed to call the API |
-
-### Frontend Setup
-
-In a second terminal:
-
-```bash
-cd frontend
-npm install
-```
-
-Create `frontend/.env.local` from the example file:
-
-```bash
-cp .env.local.example .env.local
-```
-
-It contains the backend URL:
-
-```text
-NEXT_PUBLIC_API_URL=http://localhost:8000
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-Open `http://localhost:3000` in your browser.
-
-Other frontend commands:
-
-```bash
-npm run build   # Production build
-npm run start   # Run the production build
-npm run lint    # Lint the code
-```
-
-### Rebuilding the Search Index (optional)
-
-The repository already includes a built index in `artifacts/`. To rebuild it after changing the catalog, use `build_index` in `src/indexing.py` (see `notebooks/POC_Visual_Product_Search.ipynb` for an example run).
+The Streamlit application run command will be added after the PoC entry point has been implemented.
 
 ## 9. Project Status
 
-**Current Phase:** Final Application, testing and evaluation
+**Current Phase:** Project Specification and Planning
 
 - [x] Initial project specification prepared.
 - [x] System architecture and development plan documented.
 - [x] Dataset documentation prepared.
 - [x] Team responsibilities defined.
-- [x] Dataset preparation, validation and analysis.
-- [x] ResNet50 feature extraction implementation.
-- [x] Search index built for 4,772 products.
-- [x] Proof of Concept completed.
-- [x] FastAPI backend with health, search and product image endpoints.
-- [x] Next.js final application with all search states and responsive layout.
-- [ ] Final testing and evaluation.
 - [ ] Mentor review and approval.
+- [ ] Dataset preparation and validation.
+- [ ] ResNet50 feature extraction implementation.
+- [ ] Streamlit PoC implementation.
+- [ ] Next.js final application development.
+- [ ] Testing and evaluation.
 
 ## 10. Team
 
 Seven team members collaborate through one shared GitHub repository.
 
-Team responsibilities are documented in `docs/tasks.md`.
+The team responsibilities are documented in `tasks.md`.
 
 ## 11. Project Goal
 
-Build a working AI-powered visual product search system that lets customers upload fashion product photos and discover relevant, visually similar products from a fashion catalog.
+Build a working AI-powered visual product search system that allows customers to upload fashion product images and discover relevant, visually similar products from a fashion catalog.

@@ -8,6 +8,8 @@ scikit-learn
 matplotlib
 tqdm
 streamlit
+
+
 fastapi
 uvicorn[standard]
 python-multipart

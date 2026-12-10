@@ -1,6 +1,5 @@
-
-from pathlib import Path
 import os
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -182,11 +181,11 @@ def build_index(
     # Save all three artifacts
     artifacts_dir.mkdir(parents=True, exist_ok=True)
     _save_atomic(artifacts_dir / "embeddings.npy",
-                lambda path: np.save(path, embeddings))
+                 lambda path: np.save(path, embeddings))
     _save_atomic(artifacts_dir / "product_ids.npy",
-                lambda path: np.save(path, product_ids))
+                 lambda path: np.save(path, product_ids))
     _save_atomic(products_path,
-                lambda path: products.to_csv(path, index=False))
+                 lambda path: products.to_csv(path, index=False))
 
     print("Failed images:", len(failed_ids))
     print("Indexed products:", len(product_ids))
