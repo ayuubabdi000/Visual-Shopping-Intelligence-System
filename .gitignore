@@ -1,4 +1,3 @@
-
 # Virtual environment
 .venv/
 venv/
@@ -22,6 +21,16 @@ artifacts/*.npy
 # Temporary output images
 output*.png
 test.png
+
+# Local design and AI-tooling files (not part of the project)
+.impeccable/
+.claude/
+PRODUCT.md
+DESIGN.md
+
+# Personal notes
+docs/tracker.md
+docs/git-guide.md
 
 # Operating system files
 .DS_Store
