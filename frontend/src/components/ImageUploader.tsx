@@ -24,11 +24,11 @@ type Props = {
 };
 
 const STAMP: Record<Exclude<PhotoPhase, "empty">, { label: string; className: string }> = {
-  ready: { label: "Ready", className: "bg-indigo text-white" },
-  searching: { label: "Matching", className: "bg-indigo text-white" },
-  matched: { label: "Matched", className: "bg-ink text-white" },
-  nomatch: { label: "No match", className: "bg-paper text-ink ring-1 ring-rule" },
-  rejected: { label: "Not readable", className: "bg-alert text-white" },
+  ready: { label: "Ready to search", className: "bg-indigo text-white" },
+  searching: { label: "Searching", className: "bg-indigo text-white" },
+  matched: { label: "Searched", className: "bg-ink text-white" },
+  nomatch: { label: "No matches", className: "bg-paper text-ink ring-1 ring-rule" },
+  rejected: { label: "Can't open this file", className: "bg-alert text-white" },
 };
 
 function Spinner({ className = "" }: { className?: string }) {
@@ -127,7 +127,7 @@ export default function ImageUploader({
         <h2 id="photo-heading" className="text-base font-semibold">
           Your photo
         </h2>
-        <p className="font-mono text-[0.6875rem] font-medium tracking-[0.06em] text-faint uppercase">JPG · JPEG · PNG</p>
+        <p className="text-[0.8125rem] text-muted">JPG or PNG</p>
       </div>
 
       {/* From tablet up to the two-column page, the frame sits beside its details so it never blows up */}
@@ -160,7 +160,7 @@ export default function ImageUploader({
             <Preview key={previewUrl} src={previewUrl} alt={`Your photo: ${name ?? ""}`} />
             <span
               key={phase}
-              className={`stamp-in absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-[2px] px-2 py-1 font-mono text-[0.6875rem] font-semibold tracking-[0.08em] uppercase ${STAMP[phase as Exclude<PhotoPhase, "empty">].className}`}
+              className={`stamp-in absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-[2px] px-2 py-0.5 text-xs font-semibold ${STAMP[phase as Exclude<PhotoPhase, "empty">].className}`}
             >
               {busy && <Spinner className="h-2.5 w-2.5" />}
               {STAMP[phase as Exclude<PhotoPhase, "empty">].label}
@@ -174,8 +174,8 @@ export default function ImageUploader({
         ) : (
           <div className="flex flex-col items-center gap-3 px-6 text-center">
             {fileError && !isDragging && (
-              <span className="stamp-in absolute top-3 left-3 rounded-[2px] bg-alert px-2 py-1 font-mono text-[0.6875rem] font-semibold tracking-[0.08em] text-white uppercase">
-                Not searchable
+              <span className="stamp-in absolute top-3 left-3 rounded-[2px] bg-alert px-2 py-0.5 text-xs font-semibold text-white">
+                File not supported
               </span>
             )}
             <svg
@@ -217,7 +217,7 @@ export default function ImageUploader({
           <p className="min-w-0 truncate font-medium" title={name ?? undefined}>
             {name}
           </p>
-          <p className="tabular shrink-0 font-mono text-xs text-muted">{file ? formatBytes(file.size) : "Loading…"}</p>
+          <p className="tabular shrink-0 text-xs text-muted">{file ? formatBytes(file.size) : "Loading…"}</p>
         </div>
       )}
       {hasPhoto && (
@@ -279,7 +279,7 @@ export default function ImageUploader({
           <>
             <button type="button" disabled aria-busy="true" className="btn-primary disabled:bg-indigo disabled:cursor-progress">
               <Spinner />
-              Searching the catalog…
+              Finding matches…
             </button>
             <button type="button" onClick={onCancel} className="btn-secondary">
               Cancel
@@ -301,8 +301,8 @@ export default function ImageUploader({
       <p id={hintId} className="mt-3 text-[0.8125rem] leading-snug text-muted">
         {disabledReason ??
           (phase === "ready"
-            ? "Check the photo, then search. The item should fill most of the frame."
-            : `Up to ${MAX_UPLOAD_MB} MB. Your photo is used for this search only and isn't stored.`)}
+            ? "Tip: photos of a single item on a plain background work best."
+            : `Up to ${MAX_UPLOAD_MB} MB. We only use your photo for this search and never store it.`)}
       </p>
       </div>
       </div>
