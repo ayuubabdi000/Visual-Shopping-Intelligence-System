@@ -62,7 +62,7 @@ export default function SearchStart({ catalogSize, photoReady, disabledReason, o
               from our catalog.
             </>
           ) : (
-            `Upload a photo of a fashion item and we'll show you the 10 most similar products from our catalog of ${size} styles. No need to know what it's called.`
+            `Upload a photo of a fashion item and we'll show you the 10 most similar products from our catalog. No need to know what it's called.`
           )}
         </p>
       </div>
