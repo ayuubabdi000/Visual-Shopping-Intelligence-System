@@ -16,9 +16,9 @@ export type UiError = {
 };
 
 export const MESSAGES = {
-  wrongType: "Only JPG, JPEG and PNG images are allowed.",
-  corrupt: "This file isn't a readable image. It may be damaged; try exporting it again.",
-  tooLarge: "This image is over 10 MB. Try a smaller copy or a screenshot of the item.",
+  wrongType: "Please use a JPG or PNG photo.",
+  corrupt: "We couldn't open this photo. It may be damaged; try saving it again or use another photo.",
+  tooLarge: "This photo is over 10 MB. Try a smaller copy or a screenshot of the item.",
 };
 
 /** Thrown when our own timeout aborts the request. */
@@ -32,7 +32,7 @@ export class TimeoutError extends Error {
 export function invalidFileError(message: string, fileName?: string, keptPrevious?: boolean): UiError {
   const lead = fileName ? `${fileName}: ${message}` : message;
   return {
-    title: "That file can't be searched",
+    title: "We can't use this file",
     message: keptPrevious ? `${lead} Your previous photo is still selected.` : lead,
     retryable: false,
     fileProblem: true,
@@ -42,8 +42,8 @@ export function invalidFileError(message: string, fileName?: string, keptPreviou
 export function toUiError(error: unknown): UiError {
   if (error instanceof TimeoutError) {
     return {
-      title: "The search took too long",
-      message: "No answer after 60 seconds. The server may still be starting up; try again in a moment.",
+      title: "This is taking too long",
+      message: "We couldn't finish your search. Please try again in a moment.",
       retryable: true,
       checkServer: true,
     };
@@ -52,7 +52,7 @@ export function toUiError(error: unknown): UiError {
   if (!(error instanceof ApiError)) {
     return {
       title: "Something went wrong",
-      message: "The search didn't finish. Try again; if it keeps failing, try a different photo.",
+      message: "Your search didn't finish. Please try again, or try a different photo.",
       technical: error instanceof Error ? error.message : undefined,
       retryable: true,
     };
@@ -63,8 +63,8 @@ export function toUiError(error: unknown): UiError {
   switch (error.status) {
     case 0:
       return {
-        title: "Search is offline",
-        message: "The search service isn't responding. We'll keep checking automatically.",
+        title: "Search isn't available right now",
+        message: "We're having trouble connecting. We'll keep trying automatically.",
         technical: detail,
         retryable: true,
         checkServer: true,
@@ -73,23 +73,23 @@ export function toUiError(error: unknown): UiError {
     case 400:
       if (/unsupported file type/i.test(detail)) return invalidFileError(MESSAGES.wrongType);
       if (/not a valid image|corrupt/i.test(detail)) return invalidFileError(MESSAGES.corrupt);
-      return { ...invalidFileError("The server couldn't use this image. Try a different photo."), technical: detail };
+      return { ...invalidFileError("We couldn't use this photo. Please try a different one."), technical: detail };
 
     case 413:
       return invalidFileError(MESSAGES.tooLarge);
 
     case 422:
       return {
-        title: "The search request was rejected",
-        message: "This is a problem on our side, not with your photo. Try again.",
+        title: "Something went wrong",
+        message: "This is a problem on our side, not with your photo. Please try again.",
         technical: detail,
         retryable: true,
       };
 
     case 503:
       return {
-        title: "The catalog isn't loaded",
-        message: "Search can't run until the product catalog is available. We'll keep checking.",
+        title: "Search isn't available right now",
+        message: "Our catalog is temporarily unavailable. We'll keep trying automatically.",
         technical: detail,
         retryable: true,
         checkServer: true,
@@ -97,8 +97,8 @@ export function toUiError(error: unknown): UiError {
 
     default:
       return {
-        title: "The search failed",
-        message: "The server hit a problem while searching. Try again; if it keeps failing, try a different photo.",
+        title: "Something went wrong",
+        message: "We couldn't complete your search. Please try again, or try a different photo.",
         technical: `HTTP ${error.status}: ${detail}`,
         retryable: true,
       };
