@@ -27,7 +27,7 @@ export default function ErrorAlert({
     <div
       role={isError ? "alert" : undefined}
       className={[
-        "flex flex-wrap items-start gap-x-4 gap-y-3 rounded-[2px] border px-4 py-3.5 sm:px-5",
+        "flex flex-wrap items-start gap-x-4 gap-y-3 rounded-xl border px-4 py-3.5 sm:px-5",
         isError ? "border-alert/35 bg-alert-tint text-alert-ink" : "border-caution/35 bg-caution-tint text-caution-ink",
       ].join(" ")}
     >
@@ -52,7 +52,7 @@ export default function ErrorAlert({
           onClick={onRetry}
           disabled={busy}
           aria-busy={busy}
-          className="btn-secondary btn-inline basis-full border-current/30 text-current hover:border-current sm:basis-auto disabled:cursor-wait"
+          className="btn-secondary btn-inline basis-full border-current/30 text-current hover:border-current hover:bg-transparent hover:text-current sm:basis-auto disabled:cursor-wait"
         >
           {busy && <span aria-hidden="true" className="h-3.5 w-3.5 rounded-full border-2 border-current border-t-transparent motion-safe:animate-spin" />}
           {busy ? busyLabel : retryLabel}

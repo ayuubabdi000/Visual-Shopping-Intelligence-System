@@ -24,9 +24,9 @@ type Props = {
 };
 
 const STAMP: Record<Exclude<PhotoPhase, "empty">, { label: string; className: string }> = {
-  ready: { label: "Ready to search", className: "bg-indigo text-white" },
-  searching: { label: "Searching", className: "bg-indigo text-white" },
-  matched: { label: "Searched", className: "bg-ink text-white" },
+  ready: { label: "Ready to search", className: "bg-accent text-white" },
+  searching: { label: "Searching", className: "bg-accent text-white" },
+  matched: { label: "Searched", className: "bg-espresso text-white" },
   nomatch: { label: "No matches", className: "bg-paper text-ink ring-1 ring-rule" },
   rejected: { label: "Can't open this file", className: "bg-alert text-white" },
 };
@@ -52,7 +52,7 @@ function Preview({ src, alt }: { src: string; alt: string }) {
       src={src}
       alt={alt}
       onError={() => setFailed(true)}
-      className="absolute inset-0 h-full w-full object-contain p-5 mix-blend-multiply"
+      className="absolute inset-0 h-full w-full object-contain p-6 mix-blend-multiply"
     />
   );
 }
@@ -114,24 +114,24 @@ export default function ImageUploader({
   }
 
   const frameTone = isDragging
-    ? "border-indigo bg-indigo-tint"
+    ? "border-accent bg-accent-tint"
     : fileError && !hasPhoto
       ? "border-alert/60 bg-alert-tint"
       : hasPhoto
-        ? "border-rule-soft bg-plate"
-        : "border-rule bg-plate hover:border-indigo/60 hover:bg-[#f1f2f6]";
+        ? "border-rule-soft bg-plate-soft"
+        : "border-rule bg-plate-soft hover:border-accent/60 hover:bg-[#f6eee8]";
 
   return (
-    <section aria-labelledby="photo-heading" className="rounded-[2px] border border-rule bg-paper p-4 shadow-mount sm:p-5">
+    <section aria-labelledby="photo-heading" className="rounded-2xl bg-panel p-5 sm:p-6">
       <div className="flex items-baseline justify-between gap-3">
-        <h2 id="photo-heading" className="text-base font-semibold">
+        <h2 id="photo-heading" className="text-lg font-semibold">
           Your photo
         </h2>
         <p className="text-[0.8125rem] text-muted">JPG or PNG</p>
       </div>
 
       {/* From tablet up to the two-column page, the frame sits beside its details so it never blows up */}
-      <div className="md:mt-3 md:grid md:grid-cols-[minmax(0,260px)_minmax(0,1fr)] md:items-start md:gap-6 xl:mt-0 xl:block">
+      <div className="md:mt-3 md:grid md:grid-cols-[minmax(0,260px)_minmax(0,1fr)] md:items-start md:gap-6 lg:mt-0 lg:block">
       {/* The frame is the drop target in every state, so a new photo can be dropped over the old one */}
       <div
         role="button"
@@ -146,7 +146,7 @@ export default function ImageUploader({
         onDragLeave={handleDragLeave}
         onDrop={handleDrop}
         className={[
-          "group relative mt-3 grid aspect-[4/3] w-full place-items-center overflow-hidden rounded-[2px] border md:mt-0 md:aspect-[3/4] xl:mt-3",
+          "group relative mt-4 grid aspect-square w-full place-items-center overflow-hidden rounded-xl border md:mt-0 lg:mt-4",
           // Only the empty drop zone animates its tone, so a new photo always lands on clean plate
           hasPhoto ? "" : "transition-colors duration-200",
           hasPhoto ? "border-solid" : "border-dashed",
@@ -160,13 +160,13 @@ export default function ImageUploader({
             <Preview key={previewUrl} src={previewUrl} alt={`Your photo: ${name ?? ""}`} />
             <span
               key={phase}
-              className={`stamp-in absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-[2px] px-2 py-0.5 text-xs font-semibold ${STAMP[phase as Exclude<PhotoPhase, "empty">].className}`}
+              className={`stamp-in absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-xs font-semibold ${STAMP[phase as Exclude<PhotoPhase, "empty">].className}`}
             >
               {busy && <Spinner className="h-2.5 w-2.5" />}
               {STAMP[phase as Exclude<PhotoPhase, "empty">].label}
             </span>
             {isDragging && (
-              <span className="absolute inset-0 grid place-items-center bg-indigo-tint/90 text-sm font-semibold text-indigo">
+              <span className="absolute inset-0 grid place-items-center bg-accent-tint/90 text-sm font-semibold text-accent">
                 Drop to use this photo instead
               </span>
             )}
@@ -174,14 +174,14 @@ export default function ImageUploader({
         ) : (
           <div className="flex flex-col items-center gap-3 px-6 text-center">
             {fileError && !isDragging && (
-              <span className="stamp-in absolute top-3 left-3 rounded-[2px] bg-alert px-2 py-0.5 text-xs font-semibold text-white">
+              <span className="stamp-in absolute top-3 left-3 rounded-md bg-alert px-2.5 py-1 text-xs font-semibold text-white">
                 File not supported
               </span>
             )}
             <svg
               aria-hidden="true"
               viewBox="0 0 32 32"
-              className={`h-10 w-10 transition-colors ${isDragging ? "text-indigo" : "text-muted group-hover:text-indigo"}`}
+              className={`h-10 w-10 transition-colors ${isDragging ? "text-accent" : "text-muted group-hover:text-accent"}`}
               fill="none"
               stroke="currentColor"
               strokeWidth={1.5}
@@ -202,7 +202,7 @@ export default function ImageUploader({
             </p>
             <p className="text-sm text-muted">
               <span className="pointer-coarse:hidden">
-                or <span className="link font-semibold text-indigo underline">browse your files</span>
+                or <span className="link font-semibold text-accent underline">browse your files</span>
               </span>
               <span className="hidden pointer-coarse:inline">Tap to open your camera or photos</span>
             </p>
@@ -210,45 +210,39 @@ export default function ImageUploader({
         )}
       </div>
 
-      <div className="md:flex md:min-h-full md:flex-col xl:block">
+      <div className="md:flex md:min-h-full md:flex-col lg:block">
       {/* File facts and the two quiet actions, only once there is a photo */}
       {hasPhoto && (
-        <div className="mt-3 flex items-center justify-between gap-3 text-sm md:mt-0 xl:mt-3">
-          <p className="min-w-0 truncate font-medium" title={name ?? undefined}>
+        <div className="mt-3 flex items-center justify-between gap-3 text-[0.8125rem] md:mt-0 lg:mt-3">
+          <p className="min-w-0 truncate text-espresso" title={name ?? undefined}>
             {name}
           </p>
-          <p className="tabular shrink-0 text-xs text-muted">{file ? formatBytes(file.size) : "Loading…"}</p>
+          <p className="tabular shrink-0 text-muted">{file ? formatBytes(file.size) : "Loading…"}</p>
         </div>
       )}
       {hasPhoto && (
-        <div className="mt-2 flex gap-5 text-sm font-medium">
+        <div className="mt-2.5 flex gap-4 text-sm">
           <button
             type="button"
             onClick={onPick}
             disabled={busy || disabled}
-            className="inline-flex items-center gap-1.5 text-ink hover:text-indigo disabled:cursor-not-allowed disabled:text-faint"
+            className="text-accent hover:text-accent-deep hover:underline disabled:cursor-not-allowed disabled:text-faint disabled:no-underline"
           >
-            <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={1.5}>
-              <path strokeLinecap="round" strokeLinejoin="round" d="M15.5 7.5A6 6 0 0 0 4.6 6M4.5 12.5A6 6 0 0 0 15.4 14M15.5 3.5v4h-4M4.5 16.5v-4h4" />
-            </svg>
             Replace
           </button>
           <button
             type="button"
             onClick={onClear}
             disabled={busy}
-            className="inline-flex items-center gap-1.5 text-ink hover:text-alert disabled:cursor-not-allowed disabled:text-faint"
+            className="text-accent hover:text-accent-deep hover:underline disabled:cursor-not-allowed disabled:text-faint disabled:no-underline"
           >
-            <svg aria-hidden="true" viewBox="0 0 20 20" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={1.5}>
-              <path strokeLinecap="round" d="m5.5 5.5 9 9m0-9-9 9" />
-            </svg>
             Remove
           </button>
         </div>
       )}
 
       {fileError && (
-        <div id={errorId} role="alert" className="mt-4 flex gap-2.5 rounded-[2px] border border-alert/40 bg-alert-tint px-3.5 py-3 text-sm text-alert-ink">
+        <div id={errorId} role="alert" className="mt-4 flex gap-2.5 rounded-xl border border-alert/40 bg-alert-tint px-3.5 py-3 text-sm text-alert-ink">
           <svg aria-hidden="true" viewBox="0 0 20 20" className="mt-0.5 h-4 w-4 shrink-0" fill="none" stroke="currentColor" strokeWidth={1.6}>
             <circle cx="10" cy="10" r="7.25" />
             <path strokeLinecap="round" d="M10 6.5v4.25M10 13.5v.01" />
@@ -260,7 +254,7 @@ export default function ImageUploader({
         </div>
       )}
 
-      <div className={`mt-4 flex flex-col gap-2 ${hasPhoto || fileError ? "" : "md:mt-0 xl:mt-4"}`}>
+      <div className={`mt-5 flex flex-col gap-2 ${hasPhoto || fileError ? "" : "md:mt-0 lg:mt-5"}`}>
         {phase === "empty" && (
           <button type="button" onClick={onPick} disabled={disabled} className="btn-primary">
             Choose a photo
@@ -277,7 +271,7 @@ export default function ImageUploader({
         )}
         {phase === "searching" && (
           <>
-            <button type="button" disabled aria-busy="true" className="btn-primary disabled:bg-indigo disabled:cursor-progress">
+            <button type="button" disabled aria-busy="true" className="btn-primary disabled:bg-accent disabled:cursor-progress">
               <Spinner />
               Finding matches…
             </button>
@@ -298,7 +292,7 @@ export default function ImageUploader({
         )}
       </div>
 
-      <p id={hintId} className="mt-3 text-[0.8125rem] leading-snug text-muted">
+      <p id={hintId} className="mt-4 text-xs leading-normal text-muted">
         {disabledReason ??
           (phase === "ready"
             ? "Tip: photos of a single item on a plain background work best."

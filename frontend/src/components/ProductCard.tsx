@@ -15,7 +15,7 @@ type Props = {
 
 const BAR: Record<ReturnType<typeof bandOf>, string> = {
   "Great match": "bg-band-strong",
-  "Good match": "bg-band-moderate",
+  "Good match": "bg-band-strong",
   "Fair match": "bg-band-weak",
 };
 
@@ -32,11 +32,11 @@ export default function ProductCard({ product, onMoreLikeThis, disabled, index =
     <article
       aria-label={`${isBest ? "Best match" : `Match ${product.rank}`}: ${product.name}, ${percent}% match`}
       style={{ animationDelay: `${index * 35}ms` }}
-      className="mount-in group flex h-full flex-col overflow-hidden rounded-[2px] border border-rule-soft bg-paper text-[0.8125rem] leading-snug transition-[box-shadow,border-color,transform] duration-200 ease-out hover:-translate-y-0.5 hover:border-rule hover:shadow-lift motion-reduce:hover:translate-y-0"
+      className="mount-in group relative flex h-full flex-col rounded-[20px] bg-paper p-2.5 transition-[box-shadow,transform] duration-200 ease-out hover:-translate-y-0.5 hover:shadow-lift motion-reduce:hover:translate-y-0 sm:p-3"
     >
-      <div className="relative aspect-[3/4] overflow-hidden bg-plate">
+      <div className="relative aspect-square overflow-hidden rounded-[10px] bg-plate">
         {imageFailed ? (
-          <div className="flex h-full items-center justify-center px-3 text-center text-muted">Image unavailable</div>
+          <div className="flex h-full items-center justify-center px-3 text-center text-[0.8125rem] text-muted">Image unavailable</div>
         ) : (
           // eslint-disable-next-line @next/next/no-img-element -- images are served by the FastAPI backend
           <img
@@ -44,29 +44,32 @@ export default function ProductCard({ product, onMoreLikeThis, disabled, index =
             alt={product.name}
             loading="lazy"
             onError={() => setImageFailed(true)}
-            className="h-full w-full object-contain p-4 mix-blend-multiply transition-transform duration-300 ease-out group-hover:scale-[1.03] motion-reduce:group-hover:scale-100"
+            className="h-full w-full object-contain p-5 mix-blend-multiply transition-transform duration-300 ease-out group-hover:scale-[1.03] motion-reduce:group-hover:scale-100"
           />
         )}
         {isBest && (
-          <span className="absolute top-2.5 left-2.5 rounded-[2px] bg-ink px-2 py-0.5 text-xs font-semibold text-white">
+          <span className="absolute top-2 left-2 rounded-md bg-espresso px-2.5 py-1 text-xs font-semibold text-white">
             Best match
           </span>
         )}
       </div>
 
-      <div className="flex flex-1 flex-col gap-1.5 border-t border-rule-soft px-3 pt-2.5 pb-3">
-        <h3 className="line-clamp-2 min-h-[2.75em] font-semibold text-ink" title={product.name}>
+      <div className="flex flex-1 flex-col px-1">
+        <h3
+          className="mt-3 mb-1.5 line-clamp-2 min-h-[2.6em] text-[0.8125rem] leading-[1.3] font-bold tracking-[0.02em] text-ink uppercase sm:text-[0.9375rem]"
+          title={product.name}
+        >
           {product.name}
         </h3>
-        <p className="line-clamp-2 min-h-[2.75em] text-muted">{details.join(" · ")}</p>
+        <p className="line-clamp-2 text-xs text-muted sm:text-[0.8125rem]">{details.join(" · ")}</p>
 
-        <div className="mt-auto pt-1.5">
-          <div className="flex items-baseline justify-between gap-2">
-            <span className={band === "Fair match" ? "text-muted" : "font-semibold text-ink"}>{band}</span>
-            <span className="tabular shrink-0 font-semibold">{percent}%</span>
+        <div className="mt-auto pt-4">
+          <div className="flex items-baseline justify-between gap-2 text-xs sm:text-[0.8125rem]">
+            <span className={band === "Fair match" ? "text-muted" : "text-ink"}>{band}</span>
+            <span className="tabular shrink-0 text-ink">{percent}%</span>
           </div>
           <div
-            className="mt-1.5 h-[3px] rounded-full bg-rule-soft"
+            className="mt-1.5 h-1 rounded-sm bg-track"
             role="meter"
             aria-label="How similar this product looks"
             aria-valuemin={0}
@@ -74,7 +77,7 @@ export default function ProductCard({ product, onMoreLikeThis, disabled, index =
             aria-valuenow={percent}
             aria-valuetext={`${band}, ${percent}% match`}
           >
-            <div className={`h-full rounded-full ${BAR[band]}`} style={{ width: `${barFill(product.similarity_score) * 100}%` }} />
+            <div className={`h-full rounded-sm ${BAR[band]}`} style={{ width: `${barFill(product.similarity_score) * 100}%` }} />
           </div>
         </div>
 
@@ -82,12 +85,10 @@ export default function ProductCard({ product, onMoreLikeThis, disabled, index =
           type="button"
           onClick={() => onMoreLikeThis(product)}
           disabled={disabled}
-          className="mt-1.5 inline-flex items-center gap-1 self-start py-1 font-semibold text-indigo hover:text-indigo-deep hover:underline disabled:cursor-not-allowed disabled:text-faint disabled:no-underline"
+          className="mt-3.5 mb-1 inline-flex items-center gap-1 self-start text-[0.8125rem] font-medium text-accent hover:text-accent-deep hover:underline disabled:cursor-not-allowed disabled:text-faint disabled:no-underline sm:text-sm"
         >
           More like this
-          <svg aria-hidden="true" viewBox="0 0 16 16" className="h-3.5 w-3.5 transition-transform duration-150 group-hover:translate-x-0.5" fill="none" stroke="currentColor" strokeWidth={1.6}>
-            <path strokeLinecap="round" strokeLinejoin="round" d="M3 8h9.5M9 4.5 12.5 8 9 11.5" />
-          </svg>
+          <span aria-hidden="true" className="transition-transform duration-150 group-hover:translate-x-0.5">→</span>
         </button>
       </div>
     </article>
