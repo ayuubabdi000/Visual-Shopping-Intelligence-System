@@ -13,13 +13,13 @@ export function validateImageFile(file: File): string | null {
   const hasAllowedMime = file.type === "" || ALLOWED_MIME_TYPES.includes(file.type);
 
   if (!hasAllowedExtension || !hasAllowedMime) {
-    return "Only JPG, JPEG and PNG images are allowed.";
+    return "Please use a JPG or PNG photo.";
   }
   if (file.size === 0) {
-    return "This file is empty. Please choose another image.";
+    return "This file is empty. Please choose another photo.";
   }
   if (file.size > MAX_UPLOAD_MB * 1024 * 1024) {
-    return `Image is too large. Maximum size is ${MAX_UPLOAD_MB} MB.`;
+    return `This photo is too large. The maximum is ${MAX_UPLOAD_MB} MB.`;
   }
   return null;
 }
