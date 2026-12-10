@@ -3,7 +3,6 @@
 import { SAMPLES, type Sample } from "@/lib/insights";
 
 type Props = {
-  catalogSize: number | null;
   /** A photo is chosen and waiting for the search button */
   photoReady: boolean;
   disabledReason: string | null;
@@ -46,8 +45,7 @@ const STEPS = [
 ];
 
 /** The work area before a search: what this does, sample photos, and how it works. */
-export default function SearchStart({ catalogSize, photoReady, disabledReason, onSample }: Props) {
-  const size = catalogSize ? catalogSize.toLocaleString("en-US") : "4,772";
+export default function SearchStart({ photoReady, disabledReason, onSample }: Props) {
 
   return (
     <div className="flex flex-col gap-12">

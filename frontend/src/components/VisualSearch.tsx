@@ -273,7 +273,6 @@ export default function VisualSearch() {
 
   const serverDown = health !== null && !health.ok;
   const disabledReason = serverDown ? "Search isn't available right now. We'll keep trying automatically." : null;
-  const catalogSize = health?.ok ? (health.catalogSize ?? null) : null;
   const showStart = status === "idle" || status === "ready" || status === "error" || status === "rejected";
   const hasPhoto = previewUrl !== null;
 
@@ -364,7 +363,6 @@ export default function VisualSearch() {
 
           {showStart && (
             <SearchStart
-              catalogSize={catalogSize}
               photoReady={status === "ready"}
               disabledReason={disabledReason}
               onSample={handleSample}
