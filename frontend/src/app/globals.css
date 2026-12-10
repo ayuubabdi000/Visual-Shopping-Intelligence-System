@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+/* The cutting card: white mounts on cool card stock, one indigo dye for action and state. */
+@theme {
+  --color-ground: #f2f2ef;
+  --color-paper: #ffffff;
+  --color-plate: #f6f6f4;
+  --color-ink: #16181d;
+  --color-muted: #5d6068;
+  --color-faint: #8b8e95;
+  --color-rule: #d9d9d4;
+  --color-rule-soft: #e6e6e2;
+
+  --color-indigo: #27328c;
+  --color-indigo-deep: #1d2670;
+  --color-indigo-tint: #eceefa;
+
+  --color-band-strong: #27328c;
+  --color-band-moderate: #7a80b4;
+  --color-band-weak: #b9bbc2;
+
+  --color-ok: #2f8f5b;
+  --color-alert: #b42335;
+  --color-alert-tint: #fbf0f1;
+  --color-alert-ink: #8c1726;
+  --color-caution: #a87411;
+  --color-caution-tint: #fbf5e8;
+  --color-caution-ink: #6b4a07;
+
+  --font-sans: var(--font-hanken), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-azeret), ui-monospace, monospace;
+
+  --shadow-mount: 0 1px 2px rgb(22 24 29 / 0.05), 0 10px 28px -14px rgb(22 24 29 / 0.16);
+  --shadow-lift: 0 2px 4px rgb(22 24 29 / 0.06), 0 18px 36px -16px rgb(22 24 29 / 0.24);
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  background: var(--color-ground);
+  color: var(--color-ink);
+  scrollbar-color: #b6b8bd var(--color-ground);
+  scrollbar-width: thin;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-feature-settings: "kern";
+  caret-color: var(--color-indigo);
+}
+
+::selection {
+  background: var(--color-indigo);
+  color: #fff;
+}
+
+@layer base {
+  /* Headings that receive focus programmatically (tabindex -1, after a search) get no ring */
+  :focus-visible:not([tabindex="-1"]) {
+    outline: 2px solid var(--color-indigo);
+    outline-offset: 2px;
+  }
+
+  [tabindex="-1"]:focus-visible {
+    outline: none;
+  }
+
+  a,
+  .link {
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
+  }
+}
+
+/* One button vocabulary for the whole page */
+@layer components {
+  .btn-primary {
+    @apply inline-flex h-12 w-full items-center justify-center gap-2 rounded-[4px] bg-indigo px-5 text-[0.9375rem] font-semibold text-white transition-[background-color,transform] duration-150 hover:bg-indigo-deep active:translate-y-px disabled:cursor-not-allowed disabled:bg-[#9ea3c4] disabled:active:translate-y-0;
+  }
+  .btn-secondary {
+    @apply inline-flex h-11 w-full items-center justify-center gap-2 rounded-[4px] border border-rule bg-paper px-5 text-[0.9375rem] font-semibold text-ink transition-colors duration-150 hover:border-ink disabled:cursor-not-allowed disabled:text-faint disabled:hover:border-rule;
+  }
+  .btn-inline {
+    @apply inline-flex h-10 w-auto items-center justify-center gap-2 rounded-[4px] px-4 text-sm;
+  }
+}
+
+/* Disclosure toggles: an authored chevron in place of the browser triangle */
+summary.disclosure {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  cursor: pointer;
+  list-style: none;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+summary.disclosure::-webkit-details-marker {
+  display: none;
+}
+summary.disclosure::before {
+  content: "";
+  width: 0.45em;
+  height: 0.45em;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 150ms var(--ease-out-expo);
+}
+details[open] > summary.disclosure::before {
+  transform: rotate(45deg);
+}
+
+/* Every number a person compares lines up in columns */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* The one authored moment: mounts settle into place beside the cutting when results land */
+@keyframes mount-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.mount-in {
+  animation: mount-in 420ms var(--ease-out-expo) both;
+}
+
+/* The stamp lands on the cutting when its state changes */
+@keyframes stamp-in {
+  from {
+    opacity: 0;
+    transform: scale(1.12);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.stamp-in {
+  animation: stamp-in 220ms var(--ease-out-expo) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mount-in,
+  .stamp-in {
+    animation: none;
+  }
+  html:focus-within {
+    scroll-behavior: auto;
+  }
+}
