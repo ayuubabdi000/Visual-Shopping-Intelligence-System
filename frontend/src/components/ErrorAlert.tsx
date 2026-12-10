@@ -1,8 +1,6 @@
 type Props = {
   title: string;
   message: string;
-  /** Technical detail for the demo operator, behind a disclosure */
-  technical?: string;
   /** A short line under the message, e.g. when the server was last checked */
   status?: string;
   onRetry?: () => void;
@@ -17,7 +15,6 @@ type Props = {
 export default function ErrorAlert({
   title,
   message,
-  technical,
   status,
   onRetry,
   retryLabel = "Try again",
@@ -48,12 +45,6 @@ export default function ErrorAlert({
         <p className="font-semibold">{title}</p>
         <p className="mt-0.5 max-w-[70ch] break-words">{message}</p>
         {status && <p className="mt-1 opacity-80">{status}</p>}
-        {technical && (
-          <details className="mt-2">
-            <summary className="disclosure">Technical details</summary>
-            <p className="mt-1 break-words font-mono text-xs">{technical}</p>
-          </details>
-        )}
       </div>
       {onRetry && (
         <button
