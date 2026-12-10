@@ -8,6 +8,7 @@ import { useHealth } from "@/components/HealthProvider";
 import ImageUploader, { type PhotoPhase } from "@/components/ImageUploader";
 import ResultsGrid, { ResultsLoading } from "@/components/ResultsGrid";
 import SearchStart from "@/components/SearchStart";
+import BrandMark from "@/components/BrandMark";
 import { fetchImageAsFile, imageUrl, searchByImage, type SearchResult } from "@/lib/api";
 import { TimeoutError, invalidFileError, toUiError, type UiError } from "@/lib/errors";
 import type { Sample } from "@/lib/insights";
@@ -83,7 +84,7 @@ export default function VisualSearch() {
     const heading = headingRef.current;
     if (!heading) return;
     heading.focus({ preventScroll: true });
-    if (window.matchMedia("(max-width: 1279px)").matches) {
+    if (window.matchMedia("(max-width: 1023px)").matches) {
       const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       heading.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
     }
@@ -304,23 +305,25 @@ export default function VisualSearch() {
         }}
       />
 
-      <header className="sticky top-0 z-20 border-b border-rule bg-paper/95 backdrop-blur-sm supports-[backdrop-filter]:bg-paper/85">
-        <div className="mx-auto flex h-16 max-w-[1600px] items-center justify-between gap-4 px-5 md:px-8 xl:px-10">
-          <button type="button" onClick={startOver} className="group flex items-center gap-2.5 text-left" aria-label="AI Visual Shopping, start over">
-            <svg aria-hidden="true" viewBox="0 0 24 24" className="h-6 w-6 text-indigo" fill="none" stroke="currentColor" strokeWidth={1.6}>
-              <rect x="3.5" y="3.5" width="7" height="9.5" rx="1" />
-              <rect x="13.5" y="3.5" width="7" height="9.5" rx="1" className="opacity-45" />
-              <rect x="3.5" y="15.5" width="7" height="5" rx="1" className="opacity-45" />
-              <rect x="13.5" y="15.5" width="7" height="5" rx="1" className="opacity-45" />
-            </svg>
-            <span className="text-[1.0625rem] font-semibold tracking-[-0.015em] whitespace-nowrap">AI Visual Shopping</span>
+      <header className="border-b border-rule bg-ground">
+        <div className="mx-auto flex h-[72px] max-w-[1360px] items-center justify-between gap-4 px-5 sm:h-[88px] md:px-10">
+          <button type="button" onClick={startOver} className="flex items-center gap-3 text-left sm:gap-4" aria-label="Visual Shopping Intelligence System, start over">
+            <BrandMark className="h-8 w-8 shrink-0 sm:h-9 sm:w-9" />
+            <span className="text-[0.9375rem] leading-tight font-bold tracking-[-0.01em] text-ink sm:text-lg">Visual Shopping Intelligence System</span>
           </button>
-          <HealthBadge />
+          <div className="flex items-center gap-5">
+            <HealthBadge />
+          </div>
         </div>
       </header>
 
-      <div className="mx-auto grid max-w-[1600px] gap-8 px-5 py-6 md:px-8 md:py-8 xl:grid-cols-[340px_minmax(0,1fr)] xl:items-start xl:gap-10 xl:px-10 xl:py-10">
-        <aside className="xl:sticky xl:top-24">
+      <div className="px-5 pt-10 pb-2 text-center sm:pt-12">
+        <h1 className="text-[2rem] leading-tight font-bold tracking-[0.02em] uppercase sm:text-[2.75rem]">Shop the match</h1>
+        <p className="mt-2.5 text-base text-[#666]">Find perfect for every occasion</p>
+      </div>
+
+      <div className="mx-auto grid max-w-[1360px] gap-8 px-5 py-6 md:px-10 md:py-8 lg:grid-cols-[300px_minmax(0,1fr)] lg:items-start">
+        <aside className="lg:sticky lg:top-8">
           <ImageUploader
             phase={phase}
             file={selectedFile}

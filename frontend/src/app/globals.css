@@ -1,23 +1,27 @@
 @import "tailwindcss";
 
-/* The cutting card: white mounts on cool card stock, one indigo dye for action and state. */
+/* Warm stone ground, white cards, one burgundy for action and state. */
 @theme {
-  --color-ground: #f2f2ef;
+  --color-ground: #e9e7e4;
+  --color-panel: #f4f3f1;
   --color-paper: #ffffff;
-  --color-plate: #f6f6f4;
-  --color-ink: #16181d;
-  --color-muted: #5d6068;
-  --color-faint: #8b8e95;
-  --color-rule: #d9d9d4;
-  --color-rule-soft: #e6e6e2;
+  --color-plate: #f3ece4;
+  --color-plate-soft: #f8f3ee;
+  --color-ink: #111111;
+  --color-espresso: #2a1719;
+  --color-muted: #7a6a66;
+  --color-faint: #a39591;
+  --color-rule: #d4d0cb;
+  --color-rule-soft: #e8ddd4;
+  --color-track: #eadfd6;
 
-  --color-indigo: #27328c;
-  --color-indigo-deep: #1d2670;
-  --color-indigo-tint: #eceefa;
+  --color-accent: #6e1f2b;
+  --color-accent-deep: #561722;
+  --color-accent-tint: #f3e6e4;
 
-  --color-band-strong: #27328c;
-  --color-band-moderate: #7a80b4;
-  --color-band-weak: #b9bbc2;
+  --color-band-strong: #6e1f2b;
+  --color-band-moderate: #a3646b;
+  --color-band-weak: #c9b8b2;
 
   --color-ok: #2f8f5b;
   --color-alert: #b42335;
@@ -27,10 +31,10 @@
   --color-caution-tint: #fbf5e8;
   --color-caution-ink: #6b4a07;
 
-  --font-sans: var(--font-hanken), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
-  --shadow-mount: 0 1px 2px rgb(22 24 29 / 0.05), 0 10px 28px -14px rgb(22 24 29 / 0.16);
-  --shadow-lift: 0 2px 4px rgb(22 24 29 / 0.06), 0 18px 36px -16px rgb(22 24 29 / 0.24);
+  --shadow-mount: 0 1px 2px rgb(42 23 25 / 0.04), 0 10px 28px -14px rgb(42 23 25 / 0.14);
+  --shadow-lift: 0 2px 4px rgb(42 23 25 / 0.05), 0 18px 36px -16px rgb(42 23 25 / 0.22);
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -38,25 +42,25 @@
 html {
   background: var(--color-ground);
   color: var(--color-ink);
-  scrollbar-color: #b6b8bd var(--color-ground);
+  scrollbar-color: #b9b1ab var(--color-ground);
   scrollbar-width: thin;
 }
 
 body {
   font-family: var(--font-sans);
   font-feature-settings: "kern";
-  caret-color: var(--color-indigo);
+  caret-color: var(--color-accent);
 }
 
 ::selection {
-  background: var(--color-indigo);
+  background: var(--color-accent);
   color: #fff;
 }
 
 @layer base {
   /* Headings that receive focus programmatically (tabindex -1, after a search) get no ring */
   :focus-visible:not([tabindex="-1"]) {
-    outline: 2px solid var(--color-indigo);
+    outline: 2px solid var(--color-accent);
     outline-offset: 2px;
   }
 
@@ -74,13 +78,13 @@ body {
 /* One button vocabulary for the whole page */
 @layer components {
   .btn-primary {
-    @apply inline-flex h-12 w-full items-center justify-center gap-2 rounded-[4px] bg-indigo px-5 text-[0.9375rem] font-semibold text-white transition-[background-color,transform] duration-150 hover:bg-indigo-deep active:translate-y-px disabled:cursor-not-allowed disabled:bg-[#9ea3c4] disabled:active:translate-y-0;
+    @apply inline-flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-accent px-5 text-sm font-medium text-white transition-[background-color,transform] duration-150 hover:bg-accent-deep active:translate-y-px disabled:cursor-not-allowed disabled:bg-[#b89096] disabled:active:translate-y-0;
   }
   .btn-secondary {
-    @apply inline-flex h-11 w-full items-center justify-center gap-2 rounded-[4px] border border-rule bg-paper px-5 text-[0.9375rem] font-semibold text-ink transition-colors duration-150 hover:border-ink disabled:cursor-not-allowed disabled:text-faint disabled:hover:border-rule;
+    @apply inline-flex h-12 w-full items-center justify-center gap-2 rounded-xl border border-ink bg-transparent px-5 text-sm font-medium text-espresso transition-colors duration-150 hover:bg-ink hover:text-white disabled:cursor-not-allowed disabled:border-rule disabled:text-faint disabled:hover:bg-transparent;
   }
   .btn-inline {
-    @apply inline-flex h-10 w-auto items-center justify-center gap-2 rounded-[4px] px-4 text-sm;
+    @apply inline-flex h-11 w-auto items-center justify-center gap-2 px-5 text-sm;
   }
 }
 
@@ -116,7 +120,7 @@ details[open] > summary.disclosure::before {
   font-variant-numeric: tabular-nums;
 }
 
-/* The one authored moment: mounts settle into place beside the cutting when results land */
+/* Cards settle into place when results land */
 @keyframes mount-in {
   from {
     opacity: 0;
@@ -132,7 +136,7 @@ details[open] > summary.disclosure::before {
   animation: mount-in 420ms var(--ease-out-expo) both;
 }
 
-/* The stamp lands on the cutting when its state changes */
+/* The status pill lands on the photo when its state changes */
 @keyframes stamp-in {
   from {
     opacity: 0;
