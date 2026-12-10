@@ -10,7 +10,7 @@ import ResultsGrid, { ResultsLoading } from "@/components/ResultsGrid";
 import SearchStart from "@/components/SearchStart";
 import { fetchImageAsFile, imageUrl, searchByImage, type SearchResult } from "@/lib/api";
 import { TimeoutError, invalidFileError, toUiError, type UiError } from "@/lib/errors";
-import { buildVerdict, type Sample } from "@/lib/insights";
+import type { Sample } from "@/lib/insights";
 import { ACCEPT_ATTRIBUTE, validateImageFile } from "@/lib/validation";
 
 /** idle: nothing chosen · ready: a photo waits for the search button · loading · success · error */
@@ -31,7 +31,6 @@ export default function VisualSearch() {
   const [pendingName, setPendingName] = useState<string | null>(null);
   const [status, setStatus] = useState<Status>("idle");
   const [results, setResults] = useState<SearchResult[]>([]);
-  const [elapsedMs, setElapsedMs] = useState<number | null>(null);
   /** A search or server problem, shown in the work area */
   const [error, setError] = useState<UiError | null>(null);
   /** A problem with the chosen file itself, shown in the photo panel */
@@ -54,7 +53,6 @@ export default function VisualSearch() {
     cancelSearch();
     setPreview(snapshot.file);
     setResults(snapshot.results);
-    setElapsedMs(snapshot.elapsedMs);
     setError(null);
     setFileError(null);
     setStatus("success");
@@ -172,11 +170,10 @@ export default function VisualSearch() {
       lastRef.current = { file, results: response.results, elapsedMs: response.elapsedMs };
       setHasPrevious(prevRef.current !== null);
       setResults(response.results);
-      setElapsedMs(response.elapsedMs);
       setStatus("success");
       setSearchCount((count) => count + 1);
       setAnnouncement(
-        `Found ${response.results.length} similar products in ${(response.elapsedMs / 1000).toFixed(2)} seconds.`,
+        `Found ${response.results.length} similar products.`,
       );
     } catch (caught) {
       // Cancelled by the user or by a newer action: that action owns the state now
@@ -275,9 +272,8 @@ export default function VisualSearch() {
   }
 
   const serverDown = health !== null && !health.ok;
-  const disabledReason = serverDown ? "Search is unavailable until the server is back. We're checking every 5 seconds." : null;
+  const disabledReason = serverDown ? "Search isn't available right now. We'll keep trying automatically." : null;
   const catalogSize = health?.ok ? (health.catalogSize ?? null) : null;
-  const verdict = status === "success" ? buildVerdict(results) : null;
   const showStart = status === "idle" || status === "ready" || status === "error" || status === "rejected";
   const hasPhoto = previewUrl !== null;
 
@@ -348,12 +344,10 @@ export default function VisualSearch() {
 
           {serverDown && health && (
             <ErrorAlert
-              title={health.technical && /catalog|engine/i.test(health.technical) ? "The catalog isn't loaded" : "Search is offline"}
-              message={health.detail ?? "The search service isn't responding."}
-              status={`Checking again every 5 seconds. Last checked at ${health.checkedAt.toLocaleTimeString()}.`}
-              technical={health.technical}
+              title="Search isn't available right now"
+              message="We're having trouble reaching our catalog. We'll keep trying automatically, or you can try again now."
               onRetry={() => void handleCheckServer()}
-              retryLabel="Check now"
+              retryLabel="Try again"
               busy={checking}
             />
           )}
@@ -363,7 +357,6 @@ export default function VisualSearch() {
             <ErrorAlert
               title={error.title}
               message={error.message}
-              technical={error.technical}
               onRetry={selectedFile ? () => void handleRetry() : undefined}
               retryLabel="Try again"
             />
@@ -383,9 +376,6 @@ export default function VisualSearch() {
           {status === "success" && (
             <ResultsGrid
               results={results}
-              verdict={verdict}
-              elapsedMs={elapsedMs}
-              catalogSize={catalogSize}
               headingRef={headingRef}
               onAnother={openPicker}
               onMoreLikeThis={handleMoreLikeThis}
