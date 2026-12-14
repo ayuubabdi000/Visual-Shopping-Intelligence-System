@@ -1,0 +1,16 @@
+﻿measurement,unit,n,mean,median,min,max,std,notes
+model_initialisation (ResNet50 load),ms,3,616.738,603.923,588.072,658.219,36.787,3 loads in one process
+index_loading (load_index + validation),ms,3,67.272,67.886,64.539,69.392,2.484,3 loads
+engine_initialisation (model + index),ms,3,670.447,659.685,652.004,699.653,25.583,3 loads
+preprocessing (load + resize + normalise),ms,210,5.402,5.448,3.654,7.099,0.806,3 x 70 queries
+"feature_extraction (ResNet50 forward, batch 1)",ms,210,153.226,150.879,135.152,287.955,16.251,3 x 70 queries
+"similarity_ranking (4,772 x 2048 cosine + sort)",ms,210,4.813,4.723,4.095,6.409,0.563,3 x 70 queries
+search_latency_engine (end to end from file),ms,210,163.213,161.471,142.655,284.255,13.46,3 x 70 queries
+batch_extraction_throughput (batch 32),images/s,3,6.45,6.579,6.096,6.676,0.311,64 catalog images x 3
+search_latency_api (TestClient POST /api/search),ms,210,225.713,220.171,161.653,481.486,38.507,"3 x 70 queries; in-process, no network"
+sequential_queries_per_second_engine,queries/s,1,6.127,6.127,6.127,6.127,0.0,"1000 / mean end-to-end latency; single process, sequential"
+sequential_queries_per_second_api,queries/s,1,4.43,4.43,4.43,4.43,0.0,"1000 / mean end-to-end latency; single process, sequential"
+process_memory_before_model_mb,MB,1,320.812,320.812,320.812,320.812,0.0,Windows working set (GetProcessMemoryInfo)
+process_memory_after_engine_mb,MB,1,630.176,630.176,630.176,630.176,0.0,Windows working set (GetProcessMemoryInfo)
+process_memory_after_all_mb,MB,1,748.012,748.012,748.012,748.012,0.0,Windows working set (GetProcessMemoryInfo)
+process_memory_peak_mb,MB,1,983.191,983.191,983.191,983.191,0.0,Windows working set (GetProcessMemoryInfo)

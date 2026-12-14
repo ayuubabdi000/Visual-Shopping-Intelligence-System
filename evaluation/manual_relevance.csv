@@ -1,0 +1,701 @@
+﻿query_id,query_product_id,query_image,query_name,rank,retrieved_product_id,retrieved_product_name,retrieved_image,similarity_score,human_relevance_label,reviewer,notes,review_status
+Q001,24906,evaluation/queries/24906.jpg,United Colors of Benetton Kids Boys Pink Printed T-shirt,1,23625,Doodle Kids Girls Pink Retro Top,dataset/images/23625.jpg,0.905746,,,,PENDING_MANUAL_REVIEW
+Q001,24906,evaluation/queries/24906.jpg,United Colors of Benetton Kids Boys Pink Printed T-shirt,2,39839,Gini and Jony Boys Printed Black T-Shirt,dataset/images/39839.jpg,0.872876,,,,PENDING_MANUAL_REVIEW
+Q001,24906,evaluation/queries/24906.jpg,United Colors of Benetton Kids Boys Pink Printed T-shirt,3,13254,Palm Tree Kids Boys Printed Navy Blue Tshirts,dataset/images/13254.jpg,0.849723,,,,PENDING_MANUAL_REVIEW
+Q001,24906,evaluation/queries/24906.jpg,United Colors of Benetton Kids Boys Pink Printed T-shirt,4,23624,Doodle Kids Girls White I love Shopping Top,dataset/images/23624.jpg,0.804933,,,,PENDING_MANUAL_REVIEW
+Q001,24906,evaluation/queries/24906.jpg,United Colors of Benetton Kids Boys Pink Printed T-shirt,5,37528,Madagascar3 Infant Boys White Snapsuit Romper,dataset/images/37528.jpg,0.773885,,,,PENDING_MANUAL_REVIEW
+Q001,24906,evaluation/queries/24906.jpg,United Colors of Benetton Kids Boys Pink Printed T-shirt,6,9957,Nike Men Arsenal Authe White T-Shirts,dataset/images/9957.jpg,0.772791,,,,PENDING_MANUAL_REVIEW
+Q001,24906,evaluation/queries/24906.jpg,United Colors of Benetton Kids Boys Pink Printed T-shirt,7,31120,Palm Tree Girls Pink Top,dataset/images/31120.jpg,0.767982,,,,PENDING_MANUAL_REVIEW
+Q001,24906,evaluation/queries/24906.jpg,United Colors of Benetton Kids Boys Pink Printed T-shirt,8,37525,Madagascar3 Infant Boys White Snapsuit Romper,dataset/images/37525.jpg,0.746198,,,,PENDING_MANUAL_REVIEW
+Q001,24906,evaluation/queries/24906.jpg,United Colors of Benetton Kids Boys Pink Printed T-shirt,9,34338,Myntra Men Blood Lust Purple T-shirt,dataset/images/34338.jpg,0.741269,,,,PENDING_MANUAL_REVIEW
+Q001,24906,evaluation/queries/24906.jpg,United Colors of Benetton Kids Boys Pink Printed T-shirt,10,3432,Myntra Men's Everyone Entitled Black T-shirt,dataset/images/3432.jpg,0.737701,,,,PENDING_MANUAL_REVIEW
+Q002,45735,evaluation/queries/45735.jpg,Folklore Women Cream Kurta,1,57816,United Colors of Benetton Women Khaki Tunic,dataset/images/57816.jpg,0.900902,,,,PENDING_MANUAL_REVIEW
+Q002,45735,evaluation/queries/45735.jpg,Folklore Women Cream Kurta,2,28704,W Women Printed Lavender Kurta,dataset/images/28704.jpg,0.866752,,,,PENDING_MANUAL_REVIEW
+Q002,45735,evaluation/queries/45735.jpg,Folklore Women Cream Kurta,3,26371,Arrow Woman Check Pink Shirt,dataset/images/26371.jpg,0.863658,,,,PENDING_MANUAL_REVIEW
+Q002,45735,evaluation/queries/45735.jpg,Folklore Women Cream Kurta,4,14540,Vishudh Women Embroidary Beige Kurtis,dataset/images/14540.jpg,0.861565,,,,PENDING_MANUAL_REVIEW
+Q002,45735,evaluation/queries/45735.jpg,Folklore Women Cream Kurta,5,58499,Tonga White Floral Design Dress,dataset/images/58499.jpg,0.854827,,,,PENDING_MANUAL_REVIEW
+Q002,45735,evaluation/queries/45735.jpg,Folklore Women Cream Kurta,6,59372,Vishudh Women Grey Printed Kurta,dataset/images/59372.jpg,0.84686,,,,PENDING_MANUAL_REVIEW
+Q002,45735,evaluation/queries/45735.jpg,Folklore Women Cream Kurta,7,6087,UCB Women's Rollup Armhole White T-shirt,dataset/images/6087.jpg,0.842516,,,,PENDING_MANUAL_REVIEW
+Q002,45735,evaluation/queries/45735.jpg,Folklore Women Cream Kurta,8,8442,Jealous 21 Women Jealous Edna Grey Top Grey Tops,dataset/images/8442.jpg,0.83992,,,,PENDING_MANUAL_REVIEW
+Q002,45735,evaluation/queries/45735.jpg,Folklore Women Cream Kurta,9,16135,Tokyo Talkies Women Printed White Top,dataset/images/16135.jpg,0.838118,,,,PENDING_MANUAL_REVIEW
+Q002,45735,evaluation/queries/45735.jpg,Folklore Women Cream Kurta,10,44681,Wills Lifestyle Women White Dress,dataset/images/44681.jpg,0.837519,,,,PENDING_MANUAL_REVIEW
+Q003,8759,evaluation/queries/8759.jpg,Indigo Nation Men Checks Shirt Red Shirts,1,28951,BIBA OUTLET Women Fushsia Pink Kurti,dataset/images/28951.jpg,0.813083,,,,PENDING_MANUAL_REVIEW
+Q003,8759,evaluation/queries/8759.jpg,Indigo Nation Men Checks Shirt Red Shirts,2,53823,Ayaanay Women White Printed Tunic,dataset/images/53823.jpg,0.803418,,,,PENDING_MANUAL_REVIEW
+Q003,8759,evaluation/queries/8759.jpg,Indigo Nation Men Checks Shirt Red Shirts,3,11015,Wrangler Women Kangroo Pocket Purple Tunics,dataset/images/11015.jpg,0.788574,,,,PENDING_MANUAL_REVIEW
+Q003,8759,evaluation/queries/8759.jpg,Indigo Nation Men Checks Shirt Red Shirts,4,13461,United Colors of Benetton Men Check Black Shirts,dataset/images/13461.jpg,0.781194,,,,PENDING_MANUAL_REVIEW
+Q003,8759,evaluation/queries/8759.jpg,Indigo Nation Men Checks Shirt Red Shirts,5,25830,Diva Women Printed Lavender Kurta,dataset/images/25830.jpg,0.780298,,,,PENDING_MANUAL_REVIEW
+Q003,8759,evaluation/queries/8759.jpg,Indigo Nation Men Checks Shirt Red Shirts,6,20162,Wrangler Men Neon Brown Shirt,dataset/images/20162.jpg,0.775854,,,,PENDING_MANUAL_REVIEW
+Q003,8759,evaluation/queries/8759.jpg,Indigo Nation Men Checks Shirt Red Shirts,7,53820,Ayaany Women Turquoise Blue Kurti,dataset/images/53820.jpg,0.774101,,,,PENDING_MANUAL_REVIEW
+Q003,8759,evaluation/queries/8759.jpg,Indigo Nation Men Checks Shirt Red Shirts,8,11028,Wrangler Women Blue Kangroo Pocket Tunic,dataset/images/11028.jpg,0.773094,,,,PENDING_MANUAL_REVIEW
+Q003,8759,evaluation/queries/8759.jpg,Indigo Nation Men Checks Shirt Red Shirts,9,30776,Fabindia Men Maroon Ajrak Printed Kurti,dataset/images/30776.jpg,0.767426,,,,PENDING_MANUAL_REVIEW
+Q003,8759,evaluation/queries/8759.jpg,Indigo Nation Men Checks Shirt Red Shirts,10,29820,Basics Men Red Checked Shirt,dataset/images/29820.jpg,0.76318,,,,PENDING_MANUAL_REVIEW
+Q004,29584,evaluation/queries/29584.jpg,Indigo Nation Men Printed Black T-shirt,1,9791,Classic Polo Men Ikon Brown Polo Tshirts,dataset/images/9791.jpg,0.825994,,,,PENDING_MANUAL_REVIEW
+Q004,29584,evaluation/queries/29584.jpg,Indigo Nation Men Printed Black T-shirt,2,4062,Myntra Men's India Is Known For Black T-shirt,dataset/images/4062.jpg,0.825794,,,,PENDING_MANUAL_REVIEW
+Q004,29584,evaluation/queries/29584.jpg,Indigo Nation Men Printed Black T-shirt,3,2045,ADIDAS Mens Multi Black T-shirt,dataset/images/2045.jpg,0.820478,,,,PENDING_MANUAL_REVIEW
+Q004,29584,evaluation/queries/29584.jpg,Indigo Nation Men Printed Black T-shirt,4,19733,United Colors of Benetton Men Solid Green Shirt,dataset/images/19733.jpg,0.813065,,,,PENDING_MANUAL_REVIEW
+Q004,29584,evaluation/queries/29584.jpg,Indigo Nation Men Printed Black T-shirt,5,7011,Classic Polo Men's Tall Dark Blue Grey T-shirt,dataset/images/7011.jpg,0.812966,,,,PENDING_MANUAL_REVIEW
+Q004,29584,evaluation/queries/29584.jpg,Indigo Nation Men Printed Black T-shirt,6,19750,Levi's Men Solid Black Tshirt,dataset/images/19750.jpg,0.811274,,,,PENDING_MANUAL_REVIEW
+Q004,29584,evaluation/queries/29584.jpg,Indigo Nation Men Printed Black T-shirt,7,7801,Proline Men Navy Polo T-shirt,dataset/images/7801.jpg,0.810091,,,,PENDING_MANUAL_REVIEW
+Q004,29584,evaluation/queries/29584.jpg,Indigo Nation Men Printed Black T-shirt,8,3784,Status Quo Men's Surfers Black T-shirt,dataset/images/3784.jpg,0.808311,,,,PENDING_MANUAL_REVIEW
+Q004,29584,evaluation/queries/29584.jpg,Indigo Nation Men Printed Black T-shirt,9,3432,Myntra Men's Everyone Entitled Black T-shirt,dataset/images/3432.jpg,0.801967,,,,PENDING_MANUAL_REVIEW
+Q004,29584,evaluation/queries/29584.jpg,Indigo Nation Men Printed Black T-shirt,10,23212,Aneri Women Silver Moon Black Kurti,dataset/images/23212.jpg,0.79821,,,,PENDING_MANUAL_REVIEW
+Q005,53864,evaluation/queries/53864.jpg,Vishudh Women Brown Printed Kurta,1,34907,Fabindia Red Hand Printed Kota Dupatta,dataset/images/34907.jpg,0.851709,,,,PENDING_MANUAL_REVIEW
+Q005,53864,evaluation/queries/53864.jpg,Vishudh Women Brown Printed Kurta,2,40194,Mumbai Slang Women Mustard Kurti,dataset/images/40194.jpg,0.817708,,,,PENDING_MANUAL_REVIEW
+Q005,53864,evaluation/queries/53864.jpg,Vishudh Women Brown Printed Kurta,3,34939,Fabindia Off White Chanderi Dupatta,dataset/images/34939.jpg,0.816331,,,,PENDING_MANUAL_REVIEW
+Q005,53864,evaluation/queries/53864.jpg,Vishudh Women Brown Printed Kurta,4,34908,Fabindia Women Black Dupatta,dataset/images/34908.jpg,0.80518,,,,PENDING_MANUAL_REVIEW
+Q005,53864,evaluation/queries/53864.jpg,Vishudh Women Brown Printed Kurta,5,31326,Aurelia Women Rust Kurti,dataset/images/31326.jpg,0.801506,,,,PENDING_MANUAL_REVIEW
+Q005,53864,evaluation/queries/53864.jpg,Vishudh Women Brown Printed Kurta,6,57816,United Colors of Benetton Women Khaki Tunic,dataset/images/57816.jpg,0.797828,,,,PENDING_MANUAL_REVIEW
+Q005,53864,evaluation/queries/53864.jpg,Vishudh Women Brown Printed Kurta,7,34905,Fabindia Red Hand Printed Kota Dupatta,dataset/images/34905.jpg,0.797242,,,,PENDING_MANUAL_REVIEW
+Q005,53864,evaluation/queries/53864.jpg,Vishudh Women Brown Printed Kurta,8,11589,W Women Printed Red Kurta,dataset/images/11589.jpg,0.788103,,,,PENDING_MANUAL_REVIEW
+Q005,53864,evaluation/queries/53864.jpg,Vishudh Women Brown Printed Kurta,9,5111,Wrangler Women Ditsy Polka Blue Grey Shirt,dataset/images/5111.jpg,0.779997,,,,PENDING_MANUAL_REVIEW
+Q005,53864,evaluation/queries/53864.jpg,Vishudh Women Brown Printed Kurta,10,25830,Diva Women Printed Lavender Kurta,dataset/images/25830.jpg,0.778519,,,,PENDING_MANUAL_REVIEW
+Q006,33037,evaluation/queries/33037.jpg,Mother Earth Women Printed Black Kurta,1,30961,Fabindia Women Black Chanderi Tunic,dataset/images/30961.jpg,0.747717,,,,PENDING_MANUAL_REVIEW
+Q006,33037,evaluation/queries/33037.jpg,Mother Earth Women Printed Black Kurta,2,33044,Mother Earth Women Printed Blue Kurta,dataset/images/33044.jpg,0.731996,,,,PENDING_MANUAL_REVIEW
+Q006,33037,evaluation/queries/33037.jpg,Mother Earth Women Printed Black Kurta,3,28769,Aurelia Women Printed White & Red Kurti,dataset/images/28769.jpg,0.731346,,,,PENDING_MANUAL_REVIEW
+Q006,33037,evaluation/queries/33037.jpg,Mother Earth Women Printed Black Kurta,4,24360,Folklore Women Black Printed Kurta,dataset/images/24360.jpg,0.723092,,,,PENDING_MANUAL_REVIEW
+Q006,33037,evaluation/queries/33037.jpg,Mother Earth Women Printed Black Kurta,5,27292,Mother Earth Women Printed Navy Blue Kurta,dataset/images/27292.jpg,0.719107,,,,PENDING_MANUAL_REVIEW
+Q006,33037,evaluation/queries/33037.jpg,Mother Earth Women Printed Black Kurta,6,19337,United Colors of Benetton Men Stripes Black Jacket,dataset/images/19337.jpg,0.712535,,,,PENDING_MANUAL_REVIEW
+Q006,33037,evaluation/queries/33037.jpg,Mother Earth Women Printed Black Kurta,7,23483,Arrow Men Blue Check Scarf,dataset/images/23483.jpg,0.707925,,,,PENDING_MANUAL_REVIEW
+Q006,33037,evaluation/queries/33037.jpg,Mother Earth Women Printed Black Kurta,8,31879,Fabindia Women Grey Jacquard Silk Stole,dataset/images/31879.jpg,0.707038,,,,PENDING_MANUAL_REVIEW
+Q006,33037,evaluation/queries/33037.jpg,Mother Earth Women Printed Black Kurta,9,24380,Folklore Women Purple Printed Kurta,dataset/images/24380.jpg,0.706651,,,,PENDING_MANUAL_REVIEW
+Q006,33037,evaluation/queries/33037.jpg,Mother Earth Women Printed Black Kurta,10,31878,Fabindia Women Black Jacquard Silk Stole,dataset/images/31878.jpg,0.704865,,,,PENDING_MANUAL_REVIEW
+Q007,33762,evaluation/queries/33762.jpg,Vero Moda Women Viva Pink Top,1,7304,UCB Women's Short Sleeve Pink Top,dataset/images/7304.jpg,0.888228,,,,PENDING_MANUAL_REVIEW
+Q007,33762,evaluation/queries/33762.jpg,Vero Moda Women Viva Pink Top,2,16135,Tokyo Talkies Women Printed White Top,dataset/images/16135.jpg,0.845278,,,,PENDING_MANUAL_REVIEW
+Q007,33762,evaluation/queries/33762.jpg,Vero Moda Women Viva Pink Top,3,32569,ONLY Women Pink Top,dataset/images/32569.jpg,0.842365,,,,PENDING_MANUAL_REVIEW
+Q007,33762,evaluation/queries/33762.jpg,Vero Moda Women Viva Pink Top,4,41775,Remanika Women Lime Green Top,dataset/images/41775.jpg,0.833831,,,,PENDING_MANUAL_REVIEW
+Q007,33762,evaluation/queries/33762.jpg,Vero Moda Women Viva Pink Top,5,8442,Jealous 21 Women Jealous Edna Grey Top Grey Tops,dataset/images/8442.jpg,0.815048,,,,PENDING_MANUAL_REVIEW
+Q007,33762,evaluation/queries/33762.jpg,Vero Moda Women Viva Pink Top,6,49784,Little Miss Intimates White Printed Pyjama Set,dataset/images/49784.jpg,0.814665,,,,PENDING_MANUAL_REVIEW
+Q007,33762,evaluation/queries/33762.jpg,Vero Moda Women Viva Pink Top,7,49779,Little Miss Intimates White Printed Pyjama Set,dataset/images/49779.jpg,0.808071,,,,PENDING_MANUAL_REVIEW
+Q007,33762,evaluation/queries/33762.jpg,Vero Moda Women Viva Pink Top,8,33183,Sepia Women Blue Tunic,dataset/images/33183.jpg,0.8078,,,,PENDING_MANUAL_REVIEW
+Q007,33762,evaluation/queries/33762.jpg,Vero Moda Women Viva Pink Top,9,59971,Avirate Multicoloured Dress,dataset/images/59971.jpg,0.802396,,,,PENDING_MANUAL_REVIEW
+Q007,33762,evaluation/queries/33762.jpg,Vero Moda Women Viva Pink Top,10,16136,Tokyo Talkies Women Printed Blue Top,dataset/images/16136.jpg,0.801786,,,,PENDING_MANUAL_REVIEW
+Q008,34146,evaluation/queries/34146.jpg,Reid & Taylor Men White T-shirt,1,37781,John Players Men White Striped Shirt,dataset/images/37781.jpg,0.890005,,,,PENDING_MANUAL_REVIEW
+Q008,34146,evaluation/queries/34146.jpg,Reid & Taylor Men White T-shirt,2,6192,UCB Men's Lion Logo White T-shirt,dataset/images/6192.jpg,0.883539,,,,PENDING_MANUAL_REVIEW
+Q008,34146,evaluation/queries/34146.jpg,Reid & Taylor Men White T-shirt,3,19396,ADIDAS Men Printed White Tshirt,dataset/images/19396.jpg,0.871442,,,,PENDING_MANUAL_REVIEW
+Q008,34146,evaluation/queries/34146.jpg,Reid & Taylor Men White T-shirt,4,30349,Myntra Men Diet Off White T-shirt,dataset/images/30349.jpg,0.87039,,,,PENDING_MANUAL_REVIEW
+Q008,34146,evaluation/queries/34146.jpg,Reid & Taylor Men White T-shirt,5,4299,Tantra Men's Friends Olive Green T-shirt,dataset/images/4299.jpg,0.8642,,,,PENDING_MANUAL_REVIEW
+Q008,34146,evaluation/queries/34146.jpg,Reid & Taylor Men White T-shirt,6,53269,Locomotive Men White Shirt,dataset/images/53269.jpg,0.864122,,,,PENDING_MANUAL_REVIEW
+Q008,34146,evaluation/queries/34146.jpg,Reid & Taylor Men White T-shirt,7,19733,United Colors of Benetton Men Solid Green Shirt,dataset/images/19733.jpg,0.864033,,,,PENDING_MANUAL_REVIEW
+Q008,34146,evaluation/queries/34146.jpg,Reid & Taylor Men White T-shirt,8,20143,Wrangler Men Bull Classic Striped White Shirt,dataset/images/20143.jpg,0.854336,,,,PENDING_MANUAL_REVIEW
+Q008,34146,evaluation/queries/34146.jpg,Reid & Taylor Men White T-shirt,9,6732,Locomotive Men's MidLand White T-shirt,dataset/images/6732.jpg,0.851479,,,,PENDING_MANUAL_REVIEW
+Q008,34146,evaluation/queries/34146.jpg,Reid & Taylor Men White T-shirt,10,34420,Myntra Men Blue Gamer T-shirt,dataset/images/34420.jpg,0.850139,,,,PENDING_MANUAL_REVIEW
+Q009,19649,evaluation/queries/19649.jpg,United Colors of Benetton Women Solid Magenta Top,1,20305,Jealous 21 Women Solid Magenta Sweater,dataset/images/20305.jpg,0.894029,,,,PENDING_MANUAL_REVIEW
+Q009,19649,evaluation/queries/19649.jpg,United Colors of Benetton Women Solid Magenta Top,2,26371,Arrow Woman Check Pink Shirt,dataset/images/26371.jpg,0.880098,,,,PENDING_MANUAL_REVIEW
+Q009,19649,evaluation/queries/19649.jpg,United Colors of Benetton Women Solid Magenta Top,3,41775,Remanika Women Lime Green Top,dataset/images/41775.jpg,0.87506,,,,PENDING_MANUAL_REVIEW
+Q009,19649,evaluation/queries/19649.jpg,United Colors of Benetton Women Solid Magenta Top,4,7304,UCB Women's Short Sleeve Pink Top,dataset/images/7304.jpg,0.871338,,,,PENDING_MANUAL_REVIEW
+Q009,19649,evaluation/queries/19649.jpg,United Colors of Benetton Women Solid Magenta Top,5,16135,Tokyo Talkies Women Printed White Top,dataset/images/16135.jpg,0.860237,,,,PENDING_MANUAL_REVIEW
+Q009,19649,evaluation/queries/19649.jpg,United Colors of Benetton Women Solid Magenta Top,6,19750,Levi's Men Solid Black Tshirt,dataset/images/19750.jpg,0.851949,,,,PENDING_MANUAL_REVIEW
+Q009,19649,evaluation/queries/19649.jpg,United Colors of Benetton Women Solid Magenta Top,7,12728,Timberland Men Printed Maroon Tshirts,dataset/images/12728.jpg,0.849141,,,,PENDING_MANUAL_REVIEW
+Q009,19649,evaluation/queries/19649.jpg,United Colors of Benetton Women Solid Magenta Top,8,21888,BIBA Women Solid Green Kurta,dataset/images/21888.jpg,0.846088,,,,PENDING_MANUAL_REVIEW
+Q009,19649,evaluation/queries/19649.jpg,United Colors of Benetton Women Solid Magenta Top,9,9140,Scullers For Her Women Viscose Tunics Magenta Tunics,dataset/images/9140.jpg,0.845171,,,,PENDING_MANUAL_REVIEW
+Q009,19649,evaluation/queries/19649.jpg,United Colors of Benetton Women Solid Magenta Top,10,16830,Little Miss Women Printed Off White T-shirt,dataset/images/16830.jpg,0.842005,,,,PENDING_MANUAL_REVIEW
+Q010,10809,evaluation/queries/10809.jpg,Wrangler Men Mark Rodeo Riveted Black Shirts,1,19527,United Colors of Benetton Men Solid Olive Sweater,dataset/images/19527.jpg,0.902351,,,,PENDING_MANUAL_REVIEW
+Q010,10809,evaluation/queries/10809.jpg,Wrangler Men Mark Rodeo Riveted Black Shirts,2,26303,Proline Men Blue Striped Polo T-shirt,dataset/images/26303.jpg,0.890547,,,,PENDING_MANUAL_REVIEW
+Q010,10809,evaluation/queries/10809.jpg,Wrangler Men Mark Rodeo Riveted Black Shirts,3,9791,Classic Polo Men Ikon Brown Polo Tshirts,dataset/images/9791.jpg,0.88403,,,,PENDING_MANUAL_REVIEW
+Q010,10809,evaluation/queries/10809.jpg,Wrangler Men Mark Rodeo Riveted Black Shirts,4,19733,United Colors of Benetton Men Solid Green Shirt,dataset/images/19733.jpg,0.881095,,,,PENDING_MANUAL_REVIEW
+Q010,10809,evaluation/queries/10809.jpg,Wrangler Men Mark Rodeo Riveted Black Shirts,5,13093,ADIDAS Men Badge P/O Black Sweaters,dataset/images/13093.jpg,0.88059,,,,PENDING_MANUAL_REVIEW
+Q010,10809,evaluation/queries/10809.jpg,Wrangler Men Mark Rodeo Riveted Black Shirts,6,7801,Proline Men Navy Polo T-shirt,dataset/images/7801.jpg,0.87597,,,,PENDING_MANUAL_REVIEW
+Q010,10809,evaluation/queries/10809.jpg,Wrangler Men Mark Rodeo Riveted Black Shirts,7,33551,Wrangler Men Atlanta Dark Base Striped Blue Shirt,dataset/images/33551.jpg,0.867127,,,,PENDING_MANUAL_REVIEW
+Q010,10809,evaluation/queries/10809.jpg,Wrangler Men Mark Rodeo Riveted Black Shirts,8,18973,United Colors of Benetton Men Blue Check Shirt,dataset/images/18973.jpg,0.865513,,,,PENDING_MANUAL_REVIEW
+Q010,10809,evaluation/queries/10809.jpg,Wrangler Men Mark Rodeo Riveted Black Shirts,9,31654,Indigo Nation Men Black Shirt,dataset/images/31654.jpg,0.864453,,,,PENDING_MANUAL_REVIEW
+Q010,10809,evaluation/queries/10809.jpg,Wrangler Men Mark Rodeo Riveted Black Shirts,10,13827,Indigo Nation Men Solid Black Sweaters,dataset/images/13827.jpg,0.861862,,,,PENDING_MANUAL_REVIEW
+Q011,29765,evaluation/queries/29765.jpg,Wrangler Men Griffith White Shirt,1,53269,Locomotive Men White Shirt,dataset/images/53269.jpg,0.921614,,,,PENDING_MANUAL_REVIEW
+Q011,29765,evaluation/queries/29765.jpg,Wrangler Men Griffith White Shirt,2,32502,Scullers Men Striped Brown Shirt,dataset/images/32502.jpg,0.915356,,,,PENDING_MANUAL_REVIEW
+Q011,29765,evaluation/queries/29765.jpg,Wrangler Men Griffith White Shirt,3,20143,Wrangler Men Bull Classic Striped White Shirt,dataset/images/20143.jpg,0.909628,,,,PENDING_MANUAL_REVIEW
+Q011,29765,evaluation/queries/29765.jpg,Wrangler Men Griffith White Shirt,4,29773,Wrangler Men Green Striped Shirt,dataset/images/29773.jpg,0.909627,,,,PENDING_MANUAL_REVIEW
+Q011,29765,evaluation/queries/29765.jpg,Wrangler Men Griffith White Shirt,5,20168,Wrangler Men Calgary Grey Shirt,dataset/images/20168.jpg,0.900101,,,,PENDING_MANUAL_REVIEW
+Q011,29765,evaluation/queries/29765.jpg,Wrangler Men Griffith White Shirt,6,37781,John Players Men White Striped Shirt,dataset/images/37781.jpg,0.899132,,,,PENDING_MANUAL_REVIEW
+Q011,29765,evaluation/queries/29765.jpg,Wrangler Men Griffith White Shirt,7,16909,Status Quo Men Solid Grey Sweatshirt,dataset/images/16909.jpg,0.898519,,,,PENDING_MANUAL_REVIEW
+Q011,29765,evaluation/queries/29765.jpg,Wrangler Men Griffith White Shirt,8,14643,Probase Men Classic White White Shirts,dataset/images/14643.jpg,0.897154,,,,PENDING_MANUAL_REVIEW
+Q011,29765,evaluation/queries/29765.jpg,Wrangler Men Griffith White Shirt,9,37945,Mineral Women Soild White Tunic,dataset/images/37945.jpg,0.869137,,,,PENDING_MANUAL_REVIEW
+Q011,29765,evaluation/queries/29765.jpg,Wrangler Men Griffith White Shirt,10,6192,UCB Men's Lion Logo White T-shirt,dataset/images/6192.jpg,0.867218,,,,PENDING_MANUAL_REVIEW
+Q012,20206,evaluation/queries/20206.jpg,Wrangler Women Ann Black Sweatshirt,1,16606,Jealous 21 Women Solid Purple Knit Top,dataset/images/16606.jpg,0.894265,,,,PENDING_MANUAL_REVIEW
+Q012,20206,evaluation/queries/20206.jpg,Wrangler Women Ann Black Sweatshirt,2,16908,Status Quo Men Solid Black Sweatshirt,dataset/images/16908.jpg,0.879161,,,,PENDING_MANUAL_REVIEW
+Q012,20206,evaluation/queries/20206.jpg,Wrangler Women Ann Black Sweatshirt,3,31654,Indigo Nation Men Black Shirt,dataset/images/31654.jpg,0.86718,,,,PENDING_MANUAL_REVIEW
+Q012,20206,evaluation/queries/20206.jpg,Wrangler Women Ann Black Sweatshirt,4,23047,Arrow Woman Charcoal Solid Sweater,dataset/images/23047.jpg,0.864222,,,,PENDING_MANUAL_REVIEW
+Q012,20206,evaluation/queries/20206.jpg,Wrangler Women Ann Black Sweatshirt,5,14633,United Colors of Benetton Women Printed Green Tops,dataset/images/14633.jpg,0.859184,,,,PENDING_MANUAL_REVIEW
+Q012,20206,evaluation/queries/20206.jpg,Wrangler Women Ann Black Sweatshirt,6,19527,United Colors of Benetton Men Solid Olive Sweater,dataset/images/19527.jpg,0.857201,,,,PENDING_MANUAL_REVIEW
+Q012,20206,evaluation/queries/20206.jpg,Wrangler Women Ann Black Sweatshirt,7,34479,Van Heusen Woman Blue Tunic,dataset/images/34479.jpg,0.85579,,,,PENDING_MANUAL_REVIEW
+Q012,20206,evaluation/queries/20206.jpg,Wrangler Women Ann Black Sweatshirt,8,5111,Wrangler Women Ditsy Polka Blue Grey Shirt,dataset/images/5111.jpg,0.855479,,,,PENDING_MANUAL_REVIEW
+Q012,20206,evaluation/queries/20206.jpg,Wrangler Women Ann Black Sweatshirt,9,22053,Vishudh Women Printed Purple Kurta,dataset/images/22053.jpg,0.844398,,,,PENDING_MANUAL_REVIEW
+Q012,20206,evaluation/queries/20206.jpg,Wrangler Women Ann Black Sweatshirt,10,7801,Proline Men Navy Polo T-shirt,dataset/images/7801.jpg,0.839121,,,,PENDING_MANUAL_REVIEW
+Q013,5453,evaluation/queries/5453.jpg,Nike Men's Vapor Knit Grey Short,1,31110,Gini and Jony Boys Washed Grey Jeans,dataset/images/31110.jpg,0.852512,,,,PENDING_MANUAL_REVIEW
+Q013,5453,evaluation/queries/5453.jpg,Nike Men's Vapor Knit Grey Short,2,15613,Nike Men Runng Black Shorts,dataset/images/15613.jpg,0.852194,,,,PENDING_MANUAL_REVIEW
+Q013,5453,evaluation/queries/5453.jpg,Nike Men's Vapor Knit Grey Short,3,30609,Nike Men Black Shorts,dataset/images/30609.jpg,0.844765,,,,PENDING_MANUAL_REVIEW
+Q013,5453,evaluation/queries/5453.jpg,Nike Men's Vapor Knit Grey Short,4,46733,Gini and Jony Girls Navy Blue Capris,dataset/images/46733.jpg,0.844342,,,,PENDING_MANUAL_REVIEW
+Q013,5453,evaluation/queries/5453.jpg,Nike Men's Vapor Knit Grey Short,5,27204,Doodle Kids Boy Washed Blue Jeans,dataset/images/27204.jpg,0.837593,,,,PENDING_MANUAL_REVIEW
+Q013,5453,evaluation/queries/5453.jpg,Nike Men's Vapor Knit Grey Short,6,33280,Gini and Jony Kids Unisex Blue Jeans,dataset/images/33280.jpg,0.837177,,,,PENDING_MANUAL_REVIEW
+Q013,5453,evaluation/queries/5453.jpg,Nike Men's Vapor Knit Grey Short,7,1591,Kipsta Men Red Shorts,dataset/images/1591.jpg,0.826322,,,,PENDING_MANUAL_REVIEW
+Q013,5453,evaluation/queries/5453.jpg,Nike Men's Vapor Knit Grey Short,8,31162,Gini and Jony Kids Unisex Blue Jeans,dataset/images/31162.jpg,0.825696,,,,PENDING_MANUAL_REVIEW
+Q013,5453,evaluation/queries/5453.jpg,Nike Men's Vapor Knit Grey Short,9,31458,Nike Men Running Grey Shorts,dataset/images/31458.jpg,0.823815,,,,PENDING_MANUAL_REVIEW
+Q013,5453,evaluation/queries/5453.jpg,Nike Men's Vapor Knit Grey Short,10,30603,Nike Boys Basketball Red Shorts,dataset/images/30603.jpg,0.82006,,,,PENDING_MANUAL_REVIEW
+Q014,23453,evaluation/queries/23453.jpg,Deni Yo Men Black Washed Slim Fit Jeans,1,16920,Spykar Men Washed Navy Blue Jeans,dataset/images/16920.jpg,0.84136,,,,PENDING_MANUAL_REVIEW
+Q014,23453,evaluation/queries/23453.jpg,Deni Yo Men Black Washed Slim Fit Jeans,2,21586,Locomotive Men Washed Grey Jeans,dataset/images/21586.jpg,0.83687,,,,PENDING_MANUAL_REVIEW
+Q014,23453,evaluation/queries/23453.jpg,Deni Yo Men Black Washed Slim Fit Jeans,3,28821,Denizen Men Navy Blue Jeans,dataset/images/28821.jpg,0.823148,,,,PENDING_MANUAL_REVIEW
+Q014,23453,evaluation/queries/23453.jpg,Deni Yo Men Black Washed Slim Fit Jeans,4,15561,Spykar Men Washed Blue Jeans,dataset/images/15561.jpg,0.820994,,,,PENDING_MANUAL_REVIEW
+Q014,23453,evaluation/queries/23453.jpg,Deni Yo Men Black Washed Slim Fit Jeans,5,23457,Deni Yo Men Blue Washed Slim Fit Jeans,dataset/images/23457.jpg,0.814051,,,,PENDING_MANUAL_REVIEW
+Q014,23453,evaluation/queries/23453.jpg,Deni Yo Men Black Washed Slim Fit Jeans,6,8948,Indigo Nation Men ID Printed Navy Blue Trousers,dataset/images/8948.jpg,0.808333,,,,PENDING_MANUAL_REVIEW
+Q014,23453,evaluation/queries/23453.jpg,Deni Yo Men Black Washed Slim Fit Jeans,7,27182,Mark Taylor Men Striped Brown Trousers,dataset/images/27182.jpg,0.802796,,,,PENDING_MANUAL_REVIEW
+Q014,23453,evaluation/queries/23453.jpg,Deni Yo Men Black Washed Slim Fit Jeans,8,16020,Turtle Solid Men Grey Trouser,dataset/images/16020.jpg,0.798741,,,,PENDING_MANUAL_REVIEW
+Q014,23453,evaluation/queries/23453.jpg,Deni Yo Men Black Washed Slim Fit Jeans,9,7707,Jealous 21 Women's Abbie Black Jegging,dataset/images/7707.jpg,0.797992,,,,PENDING_MANUAL_REVIEW
+Q014,23453,evaluation/queries/23453.jpg,Deni Yo Men Black Washed Slim Fit Jeans,10,20353,Spykar Women Washed Blue Jeans,dataset/images/20353.jpg,0.79774,,,,PENDING_MANUAL_REVIEW
+Q015,24555,evaluation/queries/24555.jpg,Jealous 21 Women Black Top,1,9155,Jealous 21 Women Jealous Black Tops,dataset/images/9155.jpg,0.951303,,,,PENDING_MANUAL_REVIEW
+Q015,24555,evaluation/queries/24555.jpg,Jealous 21 Women Black Top,2,23212,Aneri Women Silver Moon Black Kurti,dataset/images/23212.jpg,0.888675,,,,PENDING_MANUAL_REVIEW
+Q015,24555,evaluation/queries/24555.jpg,Jealous 21 Women Black Top,3,34473,Van Heusen Woman Navy Blue Dress,dataset/images/34473.jpg,0.873229,,,,PENDING_MANUAL_REVIEW
+Q015,24555,evaluation/queries/24555.jpg,Jealous 21 Women Black Top,4,35266,Lee Women Kylie Navy Blue Top,dataset/images/35266.jpg,0.861186,,,,PENDING_MANUAL_REVIEW
+Q015,24555,evaluation/queries/24555.jpg,Jealous 21 Women Black Top,5,40641,Span Women Green Kurta,dataset/images/40641.jpg,0.849724,,,,PENDING_MANUAL_REVIEW
+Q015,24555,evaluation/queries/24555.jpg,Jealous 21 Women Black Top,6,9800,Scullers For Her Women Scullers Purple Tunics,dataset/images/9800.jpg,0.848608,,,,PENDING_MANUAL_REVIEW
+Q015,24555,evaluation/queries/24555.jpg,Jealous 21 Women Black Top,7,26929,Jealous 21 Women Dark Grey Tunic,dataset/images/26929.jpg,0.847405,,,,PENDING_MANUAL_REVIEW
+Q015,24555,evaluation/queries/24555.jpg,Jealous 21 Women Black Top,8,7160,Scullers For Her Women Fashion Summer Lite Aubergine Tunics,dataset/images/7160.jpg,0.84565,,,,PENDING_MANUAL_REVIEW
+Q015,24555,evaluation/queries/24555.jpg,Jealous 21 Women Black Top,9,45724,Folklore Women Maroon Kurta,dataset/images/45724.jpg,0.844389,,,,PENDING_MANUAL_REVIEW
+Q015,24555,evaluation/queries/24555.jpg,Jealous 21 Women Black Top,10,53824,Ayaanay_Women_New_2013_Tunics_Size_Chart.jpg,dataset/images/53824.jpg,0.843047,,,,PENDING_MANUAL_REVIEW
+Q016,59596,evaluation/queries/59596.jpg,FNF Brown Wedding Collection Sari,1,52893,FNF Red Printed Sari,dataset/images/52893.jpg,0.744195,,,,PENDING_MANUAL_REVIEW
+Q016,59596,evaluation/queries/59596.jpg,FNF Brown Wedding Collection Sari,2,59644,FNF Cream & Red Wedding Collection Sari,dataset/images/59644.jpg,0.73288,,,,PENDING_MANUAL_REVIEW
+Q016,59596,evaluation/queries/59596.jpg,FNF Brown Wedding Collection Sari,3,7428,W Women V Neck Kaftan Sleeve Red Top,dataset/images/7428.jpg,0.711113,,,,PENDING_MANUAL_REVIEW
+Q016,59596,evaluation/queries/59596.jpg,FNF Brown Wedding Collection Sari,4,39141,Aneri Women Magenta Salwar Suit,dataset/images/39141.jpg,0.710813,,,,PENDING_MANUAL_REVIEW
+Q016,59596,evaluation/queries/59596.jpg,FNF Brown Wedding Collection Sari,5,56805,Aneri Women Magenta Salwar Suit,dataset/images/56805.jpg,0.709044,,,,PENDING_MANUAL_REVIEW
+Q016,59596,evaluation/queries/59596.jpg,FNF Brown Wedding Collection Sari,6,59668,FNF Green Printed Evening Wear Sari,dataset/images/59668.jpg,0.707565,,,,PENDING_MANUAL_REVIEW
+Q016,59596,evaluation/queries/59596.jpg,FNF Brown Wedding Collection Sari,7,21912,Biba Women Orange & Purple Churidar Kurta with Dupatta,dataset/images/21912.jpg,0.707304,,,,PENDING_MANUAL_REVIEW
+Q016,59596,evaluation/queries/59596.jpg,FNF Brown Wedding Collection Sari,8,59647,FNF Yellow Evening Wear Sari,dataset/images/59647.jpg,0.704169,,,,PENDING_MANUAL_REVIEW
+Q016,59596,evaluation/queries/59596.jpg,FNF Brown Wedding Collection Sari,9,39134,Aneri Women Multi Coloured Salwar Suit,dataset/images/39134.jpg,0.703823,,,,PENDING_MANUAL_REVIEW
+Q016,59596,evaluation/queries/59596.jpg,FNF Brown Wedding Collection Sari,10,49780,Little Miss Intimates Yellow Pyjama Set,dataset/images/49780.jpg,0.700981,,,,PENDING_MANUAL_REVIEW
+Q017,7635,evaluation/queries/7635.jpg,Puma Men Black Track Pant,1,15622,Nike Men AD Breakline OH Black Track Pants,dataset/images/15622.jpg,0.955868,,,,PENDING_MANUAL_REVIEW
+Q017,7635,evaluation/queries/7635.jpg,Puma Men Black Track Pant,2,8388,ADIDAS Women Wo Basic Black Track Pants,dataset/images/8388.jpg,0.937068,,,,PENDING_MANUAL_REVIEW
+Q017,7635,evaluation/queries/7635.jpg,Puma Men Black Track Pant,3,11125,Urban Yoga Women Solid Black Track Pants,dataset/images/11125.jpg,0.935187,,,,PENDING_MANUAL_REVIEW
+Q017,7635,evaluation/queries/7635.jpg,Puma Men Black Track Pant,4,8954,Indigo Nation Men PV stretch Brown Trousers,dataset/images/8954.jpg,0.925909,,,,PENDING_MANUAL_REVIEW
+Q017,7635,evaluation/queries/7635.jpg,Puma Men Black Track Pant,5,30616,Nike Women Black Track Pants,dataset/images/30616.jpg,0.922587,,,,PENDING_MANUAL_REVIEW
+Q017,7635,evaluation/queries/7635.jpg,Puma Men Black Track Pant,6,53743,ADIDAS Women Black Track Pant,dataset/images/53743.jpg,0.917999,,,,PENDING_MANUAL_REVIEW
+Q017,7635,evaluation/queries/7635.jpg,Puma Men Black Track Pant,7,7932,Puma Women's Jersey Black Track Pant,dataset/images/7932.jpg,0.917212,,,,PENDING_MANUAL_REVIEW
+Q017,7635,evaluation/queries/7635.jpg,Puma Men Black Track Pant,8,10258,John Miller Men Line Navy Blue Trousers,dataset/images/10258.jpg,0.913888,,,,PENDING_MANUAL_REVIEW
+Q017,7635,evaluation/queries/7635.jpg,Puma Men Black Track Pant,9,7187,Jealous 21 Women Supper Zipped Ankle Black Jeans,dataset/images/7187.jpg,0.908665,,,,PENDING_MANUAL_REVIEW
+Q017,7635,evaluation/queries/7635.jpg,Puma Men Black Track Pant,10,7767,Nike Men's As Vapor Wove Black Track Pants,dataset/images/7767.jpg,0.903738,,,,PENDING_MANUAL_REVIEW
+Q018,40442,evaluation/queries/40442.jpg,La Emotio Women Grey Dress,1,39235,Femella Women Peach Crepe Front Zipper Dress Dress,dataset/images/39235.jpg,0.8612,,,,PENDING_MANUAL_REVIEW
+Q018,40442,evaluation/queries/40442.jpg,La Emotio Women Grey Dress,2,31326,Aurelia Women Rust Kurti,dataset/images/31326.jpg,0.841723,,,,PENDING_MANUAL_REVIEW
+Q018,40442,evaluation/queries/40442.jpg,La Emotio Women Grey Dress,3,44944,United Colors of Benetton Women Navy Blue Dress,dataset/images/44944.jpg,0.833946,,,,PENDING_MANUAL_REVIEW
+Q018,40442,evaluation/queries/40442.jpg,La Emotio Women Grey Dress,4,37943,Mineral Women Beige Tunic,dataset/images/37943.jpg,0.821084,,,,PENDING_MANUAL_REVIEW
+Q018,40442,evaluation/queries/40442.jpg,La Emotio Women Grey Dress,5,42198,Sepia Women Beige Tunic,dataset/images/42198.jpg,0.813324,,,,PENDING_MANUAL_REVIEW
+Q018,40442,evaluation/queries/40442.jpg,La Emotio Women Grey Dress,6,48463,French Connection Teal & Brown Printed Dress,dataset/images/48463.jpg,0.800544,,,,PENDING_MANUAL_REVIEW
+Q018,40442,evaluation/queries/40442.jpg,La Emotio Women Grey Dress,7,18302,Aneri Women Kavita Green Kurti,dataset/images/18302.jpg,0.800027,,,,PENDING_MANUAL_REVIEW
+Q018,40442,evaluation/queries/40442.jpg,La Emotio Women Grey Dress,8,41324,Aurelia Women Cream Dupatta,dataset/images/41324.jpg,0.798756,,,,PENDING_MANUAL_REVIEW
+Q018,40442,evaluation/queries/40442.jpg,La Emotio Women Grey Dress,9,40405,Tonga Women Black Dress,dataset/images/40405.jpg,0.79813,,,,PENDING_MANUAL_REVIEW
+Q018,40442,evaluation/queries/40442.jpg,La Emotio Women Grey Dress,10,5767,Jealous 21 Women Sleevless Black V Nech Top,dataset/images/5767.jpg,0.792505,,,,PENDING_MANUAL_REVIEW
+Q019,19005,evaluation/queries/19005.jpg,ADIDAS Originals Women F Sleek Trf Grey Sweatshirt,1,15018,ADIDAS Men Printed Grey Sweatshirts,dataset/images/15018.jpg,0.85213,,,,PENDING_MANUAL_REVIEW
+Q019,19005,evaluation/queries/19005.jpg,ADIDAS Originals Women F Sleek Trf Grey Sweatshirt,2,19634,United Colors of Benetton Women Solid Black Top,dataset/images/19634.jpg,0.848843,,,,PENDING_MANUAL_REVIEW
+Q019,19005,evaluation/queries/19005.jpg,ADIDAS Originals Women F Sleek Trf Grey Sweatshirt,3,24289,Quiksilver Men Black Sweatshirt,dataset/images/24289.jpg,0.832377,,,,PENDING_MANUAL_REVIEW
+Q019,19005,evaluation/queries/19005.jpg,ADIDAS Originals Women F Sleek Trf Grey Sweatshirt,4,20091,United Colors of Benetton Women Grey Sweater,dataset/images/20091.jpg,0.830695,,,,PENDING_MANUAL_REVIEW
+Q019,19005,evaluation/queries/19005.jpg,ADIDAS Originals Women F Sleek Trf Grey Sweatshirt,5,52045,Just Natural Unisex Black and Grey Reversible Rain Jacket,dataset/images/52045.jpg,0.827995,,,,PENDING_MANUAL_REVIEW
+Q019,19005,evaluation/queries/19005.jpg,ADIDAS Originals Women F Sleek Trf Grey Sweatshirt,6,52026,Just Natural Unisex Grey Rain Jacket,dataset/images/52026.jpg,0.81837,,,,PENDING_MANUAL_REVIEW
+Q019,19005,evaluation/queries/19005.jpg,ADIDAS Originals Women F Sleek Trf Grey Sweatshirt,7,17514,Jealous 21 Women Solid Black Sweater,dataset/images/17514.jpg,0.813285,,,,PENDING_MANUAL_REVIEW
+Q019,19005,evaluation/queries/19005.jpg,ADIDAS Originals Women F Sleek Trf Grey Sweatshirt,8,23047,Arrow Woman Charcoal Solid Sweater,dataset/images/23047.jpg,0.807992,,,,PENDING_MANUAL_REVIEW
+Q019,19005,evaluation/queries/19005.jpg,ADIDAS Originals Women F Sleek Trf Grey Sweatshirt,9,52031,Just Natural Unisex Black Rain Jacket,dataset/images/52031.jpg,0.806085,,,,PENDING_MANUAL_REVIEW
+Q019,19005,evaluation/queries/19005.jpg,ADIDAS Originals Women F Sleek Trf Grey Sweatshirt,10,15015,ADIDAS Men Printed Black Sweatshirts,dataset/images/15015.jpg,0.802817,,,,PENDING_MANUAL_REVIEW
+Q020,52901,evaluation/queries/52901.jpg,FNF Multi Coloured Printed Sari,1,42326,Prafful Red Georgette Printed Sari,dataset/images/42326.jpg,0.80553,,,,PENDING_MANUAL_REVIEW
+Q020,52901,evaluation/queries/52901.jpg,FNF Multi Coloured Printed Sari,2,52894,FNF Red Printed Sari,dataset/images/52894.jpg,0.786071,,,,PENDING_MANUAL_REVIEW
+Q020,52901,evaluation/queries/52901.jpg,FNF Multi Coloured Printed Sari,3,52895,FNF Green Printed Sari,dataset/images/52895.jpg,0.776863,,,,PENDING_MANUAL_REVIEW
+Q020,52901,evaluation/queries/52901.jpg,FNF Multi Coloured Printed Sari,4,51088,Satya Paul White Saree,dataset/images/51088.jpg,0.771738,,,,PENDING_MANUAL_REVIEW
+Q020,52901,evaluation/queries/52901.jpg,FNF Multi Coloured Printed Sari,5,56805,Aneri Women Magenta Salwar Suit,dataset/images/56805.jpg,0.760352,,,,PENDING_MANUAL_REVIEW
+Q020,52901,evaluation/queries/52901.jpg,FNF Multi Coloured Printed Sari,6,53000,FNF Multi Coloured Printed Sari,dataset/images/53000.jpg,0.760069,,,,PENDING_MANUAL_REVIEW
+Q020,52901,evaluation/queries/52901.jpg,FNF Multi Coloured Printed Sari,7,21917,Biba Women Red Printed Churidar Kurta with Dupatta,dataset/images/21917.jpg,0.75786,,,,PENDING_MANUAL_REVIEW
+Q020,52901,evaluation/queries/52901.jpg,FNF Multi Coloured Printed Sari,8,59652,FNF Mustard & Purple Evening Wear Sari,dataset/images/59652.jpg,0.755076,,,,PENDING_MANUAL_REVIEW
+Q020,52901,evaluation/queries/52901.jpg,FNF Multi Coloured Printed Sari,9,59673,FNF Red Bridal Collection Lehenga Choli,dataset/images/59673.jpg,0.75398,,,,PENDING_MANUAL_REVIEW
+Q020,52901,evaluation/queries/52901.jpg,FNF Multi Coloured Printed Sari,10,45990,Fabindia Pink Mangalagiri Sari,dataset/images/45990.jpg,0.750112,,,,PENDING_MANUAL_REVIEW
+Q021,50893,evaluation/queries/50893.jpg,Prafful Yellow & Blue Sari,1,50860,Prafful White & Pink Printed Sari,dataset/images/50860.jpg,0.740064,,,,PENDING_MANUAL_REVIEW
+Q021,50893,evaluation/queries/50893.jpg,Prafful Yellow & Blue Sari,2,52945,FNF Printed Black Sari,dataset/images/52945.jpg,0.736229,,,,PENDING_MANUAL_REVIEW
+Q021,50893,evaluation/queries/50893.jpg,Prafful Yellow & Blue Sari,3,51081,Satya Paul Yellow & Black Saree,dataset/images/51081.jpg,0.713342,,,,PENDING_MANUAL_REVIEW
+Q021,50893,evaluation/queries/50893.jpg,Prafful Yellow & Blue Sari,4,59669,FNF Yellow & Green Evening Wear Sari,dataset/images/59669.jpg,0.709651,,,,PENDING_MANUAL_REVIEW
+Q021,50893,evaluation/queries/50893.jpg,Prafful Yellow & Blue Sari,5,18736,Arrow Woman Rima Red Dress,dataset/images/18736.jpg,0.69984,,,,PENDING_MANUAL_REVIEW
+Q021,50893,evaluation/queries/50893.jpg,Prafful Yellow & Blue Sari,6,53027,FNF Multi Coloured Printed Sari,dataset/images/53027.jpg,0.694602,,,,PENDING_MANUAL_REVIEW
+Q021,50893,evaluation/queries/50893.jpg,Prafful Yellow & Blue Sari,7,59672,FNF Brown & Gold Bridal Collection Lehenga Choli,dataset/images/59672.jpg,0.6934,,,,PENDING_MANUAL_REVIEW
+Q021,50893,evaluation/queries/50893.jpg,Prafful Yellow & Blue Sari,8,57971,Prafful Rust Printed Sari,dataset/images/57971.jpg,0.690943,,,,PENDING_MANUAL_REVIEW
+Q021,50893,evaluation/queries/50893.jpg,Prafful Yellow & Blue Sari,9,50902,Prafful Pink & Green Crepe Sari,dataset/images/50902.jpg,0.687359,,,,PENDING_MANUAL_REVIEW
+Q021,50893,evaluation/queries/50893.jpg,Prafful Yellow & Blue Sari,10,52940,FNF Yellow Sari,dataset/images/52940.jpg,0.685322,,,,PENDING_MANUAL_REVIEW
+Q022,21583,evaluation/queries/21583.jpg,Locomotive Men Washed Black Jeans,1,28821,Denizen Men Navy Blue Jeans,dataset/images/28821.jpg,0.922463,,,,PENDING_MANUAL_REVIEW
+Q022,21583,evaluation/queries/21583.jpg,Locomotive Men Washed Black Jeans,2,16382,Peter England Men Solid Grey Trouser,dataset/images/16382.jpg,0.907082,,,,PENDING_MANUAL_REVIEW
+Q022,21583,evaluation/queries/21583.jpg,Locomotive Men Washed Black Jeans,3,26155,John Miller Men Striped Grey Trousers,dataset/images/26155.jpg,0.897849,,,,PENDING_MANUAL_REVIEW
+Q022,21583,evaluation/queries/21583.jpg,Locomotive Men Washed Black Jeans,4,27182,Mark Taylor Men Striped Brown Trousers,dataset/images/27182.jpg,0.896778,,,,PENDING_MANUAL_REVIEW
+Q022,21583,evaluation/queries/21583.jpg,Locomotive Men Washed Black Jeans,5,16222,Puma Men Heroes Black Track Pant,dataset/images/16222.jpg,0.896758,,,,PENDING_MANUAL_REVIEW
+Q022,21583,evaluation/queries/21583.jpg,Locomotive Men Washed Black Jeans,6,15111,Arrow Men Stripes Coffee Brown Trousers,dataset/images/15111.jpg,0.888871,,,,PENDING_MANUAL_REVIEW
+Q022,21583,evaluation/queries/21583.jpg,Locomotive Men Washed Black Jeans,7,12220,Basics Men Solid Black Trousers,dataset/images/12220.jpg,0.888767,,,,PENDING_MANUAL_REVIEW
+Q022,21583,evaluation/queries/21583.jpg,Locomotive Men Washed Black Jeans,8,26162,John Miller Men Black Trousers,dataset/images/26162.jpg,0.885858,,,,PENDING_MANUAL_REVIEW
+Q022,21583,evaluation/queries/21583.jpg,Locomotive Men Washed Black Jeans,9,28825,Denizen Men Navy Blue Jeans,dataset/images/28825.jpg,0.885275,,,,PENDING_MANUAL_REVIEW
+Q022,21583,evaluation/queries/21583.jpg,Locomotive Men Washed Black Jeans,10,17992,Puma Women Essential Skinny Black Track Pant,dataset/images/17992.jpg,0.88264,,,,PENDING_MANUAL_REVIEW
+Q023,31870,evaluation/queries/31870.jpg,Fabindia Women Blue Chanderi Dupatta,1,34282,Fabindia Women Pink Dupatta,dataset/images/34282.jpg,0.878861,,,,PENDING_MANUAL_REVIEW
+Q023,31870,evaluation/queries/31870.jpg,Fabindia Women Blue Chanderi Dupatta,2,34291,Fabindia Women Green Chanderi Dupatta,dataset/images/34291.jpg,0.873746,,,,PENDING_MANUAL_REVIEW
+Q023,31870,evaluation/queries/31870.jpg,Fabindia Women Blue Chanderi Dupatta,3,34284,Fabindia Women Blue Dupatta,dataset/images/34284.jpg,0.863894,,,,PENDING_MANUAL_REVIEW
+Q023,31870,evaluation/queries/31870.jpg,Fabindia Women Blue Chanderi Dupatta,4,34268,Fabindia Women Printed Purple Dupatta,dataset/images/34268.jpg,0.862012,,,,PENDING_MANUAL_REVIEW
+Q023,31870,evaluation/queries/31870.jpg,Fabindia Women Blue Chanderi Dupatta,5,34269,Fabindia Women Mauve Silk Dupatta,dataset/images/34269.jpg,0.857893,,,,PENDING_MANUAL_REVIEW
+Q023,31870,evaluation/queries/31870.jpg,Fabindia Women Blue Chanderi Dupatta,6,34283,Fabindia Women Red Dupatta,dataset/images/34283.jpg,0.845371,,,,PENDING_MANUAL_REVIEW
+Q023,31870,evaluation/queries/31870.jpg,Fabindia Women Blue Chanderi Dupatta,7,34279,Fabindia Women Kota Silk Tepchi Orange Dupatta,dataset/images/34279.jpg,0.830623,,,,PENDING_MANUAL_REVIEW
+Q023,31870,evaluation/queries/31870.jpg,Fabindia Women Blue Chanderi Dupatta,8,31070,Fabindia Women Green Silk Dupatta,dataset/images/31070.jpg,0.818613,,,,PENDING_MANUAL_REVIEW
+Q023,31870,evaluation/queries/31870.jpg,Fabindia Women Blue Chanderi Dupatta,9,31063,Fabindia Women Pink Silk Dupatta,dataset/images/31063.jpg,0.812821,,,,PENDING_MANUAL_REVIEW
+Q023,31870,evaluation/queries/31870.jpg,Fabindia Women Blue Chanderi Dupatta,10,34968,Fabindia Women Printed Blue Chanderi Stole,dataset/images/34968.jpg,0.811073,,,,PENDING_MANUAL_REVIEW
+Q024,35917,evaluation/queries/35917.jpg,Peperone Women Red Handbag,1,29740,Kiara Women Leatherette Peach Handbag,dataset/images/29740.jpg,0.768555,,,,PENDING_MANUAL_REVIEW
+Q024,35917,evaluation/queries/35917.jpg,Peperone Women Red Handbag,2,38473,Baggit Women White Hippo Fakir Handbag,dataset/images/38473.jpg,0.767607,,,,PENDING_MANUAL_REVIEW
+Q024,35917,evaluation/queries/35917.jpg,Peperone Women Red Handbag,3,25165,Lino Perros Women Leatherite Black Handbag,dataset/images/25165.jpg,0.762992,,,,PENDING_MANUAL_REVIEW
+Q024,35917,evaluation/queries/35917.jpg,Peperone Women Red Handbag,4,51905,Nyk Women Blue Pacifier Handbag,dataset/images/51905.jpg,0.760158,,,,PENDING_MANUAL_REVIEW
+Q024,35917,evaluation/queries/35917.jpg,Peperone Women Red Handbag,5,26441,Spice Art Women Leatherette Grey Handbag,dataset/images/26441.jpg,0.758171,,,,PENDING_MANUAL_REVIEW
+Q024,35917,evaluation/queries/35917.jpg,Peperone Women Red Handbag,6,20489,Baggit Women Zanzeel Taj Black Handbag,dataset/images/20489.jpg,0.742534,,,,PENDING_MANUAL_REVIEW
+Q024,35917,evaluation/queries/35917.jpg,Peperone Women Red Handbag,7,25267,Lino Perros Women Leatherette Red Handbag,dataset/images/25267.jpg,0.740577,,,,PENDING_MANUAL_REVIEW
+Q024,35917,evaluation/queries/35917.jpg,Peperone Women Red Handbag,8,51948,Yelloe Unisex Black Laptop Bag,dataset/images/51948.jpg,0.738753,,,,PENDING_MANUAL_REVIEW
+Q024,35917,evaluation/queries/35917.jpg,Peperone Women Red Handbag,9,25173,Lino Perros Women Leatherette Brown Handbag,dataset/images/25173.jpg,0.737038,,,,PENDING_MANUAL_REVIEW
+Q024,35917,evaluation/queries/35917.jpg,Peperone Women Red Handbag,10,27704,Murcia Women Purple Handbag,dataset/images/27704.jpg,0.733268,,,,PENDING_MANUAL_REVIEW
+Q025,27061,evaluation/queries/27061.jpg,Yelloe Pink Laptop Pocket Handbag,1,25295,Lino Perros Women Sporty Purple Handbag,dataset/images/25295.jpg,0.772214,,,,PENDING_MANUAL_REVIEW
+Q025,27061,evaluation/queries/27061.jpg,Yelloe Pink Laptop Pocket Handbag,2,21830,Skybags Unisex Green Duffle Bag,dataset/images/21830.jpg,0.771227,,,,PENDING_MANUAL_REVIEW
+Q025,27061,evaluation/queries/27061.jpg,Yelloe Pink Laptop Pocket Handbag,3,38736,Nike Unisex Multi Coloured Metropolis Messenger Bag,dataset/images/38736.jpg,0.770197,,,,PENDING_MANUAL_REVIEW
+Q025,27061,evaluation/queries/27061.jpg,Yelloe Pink Laptop Pocket Handbag,4,51948,Yelloe Unisex Black Laptop Bag,dataset/images/51948.jpg,0.767431,,,,PENDING_MANUAL_REVIEW
+Q025,27061,evaluation/queries/27061.jpg,Yelloe Pink Laptop Pocket Handbag,5,20521,Baggit Women Brown Map Taj Handbag,dataset/images/20521.jpg,0.742563,,,,PENDING_MANUAL_REVIEW
+Q025,27061,evaluation/queries/27061.jpg,Yelloe Pink Laptop Pocket Handbag,6,25165,Lino Perros Women Leatherite Black Handbag,dataset/images/25165.jpg,0.738587,,,,PENDING_MANUAL_REVIEW
+Q025,27061,evaluation/queries/27061.jpg,Yelloe Pink Laptop Pocket Handbag,7,39516,Peter England Unisex Orange Laptop Bag,dataset/images/39516.jpg,0.737851,,,,PENDING_MANUAL_REVIEW
+Q025,27061,evaluation/queries/27061.jpg,Yelloe Pink Laptop Pocket Handbag,8,29740,Kiara Women Leatherette Peach Handbag,dataset/images/29740.jpg,0.737446,,,,PENDING_MANUAL_REVIEW
+Q025,27061,evaluation/queries/27061.jpg,Yelloe Pink Laptop Pocket Handbag,9,33228,New Hide Unisex Black Leather Laptop Bag,dataset/images/33228.jpg,0.735771,,,,PENDING_MANUAL_REVIEW
+Q025,27061,evaluation/queries/27061.jpg,Yelloe Pink Laptop Pocket Handbag,10,21254,Skybags Unisex Maroon Duffle Bag,dataset/images/21254.jpg,0.729138,,,,PENDING_MANUAL_REVIEW
+Q026,38188,evaluation/queries/38188.jpg,Polaroid Men Grey Sunglasses,1,29870,Mayhem Men Aviator Sunglasses 1023-201,dataset/images/29870.jpg,0.885563,,,,PENDING_MANUAL_REVIEW
+Q026,38188,evaluation/queries/38188.jpg,Polaroid Men Grey Sunglasses,2,40002,Park Avenue Men Sunglasses,dataset/images/40002.jpg,0.878046,,,,PENDING_MANUAL_REVIEW
+Q026,38188,evaluation/queries/38188.jpg,Polaroid Men Grey Sunglasses,3,8661,Fastrack Unisex Hip Hop Brown Sunglasses,dataset/images/8661.jpg,0.865304,,,,PENDING_MANUAL_REVIEW
+Q026,38188,evaluation/queries/38188.jpg,Polaroid Men Grey Sunglasses,4,23739,Ray-Ban Women Cats 5000 Sunglasses,dataset/images/23739.jpg,0.854311,,,,PENDING_MANUAL_REVIEW
+Q026,38188,evaluation/queries/38188.jpg,Polaroid Men Grey Sunglasses,5,28365,IDEE Men Brown Sunglasses,dataset/images/28365.jpg,0.848203,,,,PENDING_MANUAL_REVIEW
+Q026,38188,evaluation/queries/38188.jpg,Polaroid Men Grey Sunglasses,6,38203,Polaroid Men Sunglasses,dataset/images/38203.jpg,0.831952,,,,PENDING_MANUAL_REVIEW
+Q026,38188,evaluation/queries/38188.jpg,Polaroid Men Grey Sunglasses,7,28422,IDEE Men Brown Sunglasses,dataset/images/28422.jpg,0.831745,,,,PENDING_MANUAL_REVIEW
+Q026,38188,evaluation/queries/38188.jpg,Polaroid Men Grey Sunglasses,8,28377,Idee Men Brown Sunglasses,dataset/images/28377.jpg,0.825001,,,,PENDING_MANUAL_REVIEW
+Q026,38188,evaluation/queries/38188.jpg,Polaroid Men Grey Sunglasses,9,51723,Allen Solly Men Brown Sunglasses AS232-C3,dataset/images/51723.jpg,0.822331,,,,PENDING_MANUAL_REVIEW
+Q026,38188,evaluation/queries/38188.jpg,Polaroid Men Grey Sunglasses,10,51730,Allen Solly Women Purple Sunglass,dataset/images/51730.jpg,0.8211,,,,PENDING_MANUAL_REVIEW
+Q027,33436,evaluation/queries/33436.jpg,Baggit Women Selection Jack Yellow Sling Bag,1,33454,Baggit Women Beige Selection Camo Sling Bag,dataset/images/33454.jpg,0.758653,,,,PENDING_MANUAL_REVIEW
+Q027,33436,evaluation/queries/33436.jpg,Baggit Women Selection Jack Yellow Sling Bag,2,20580,Baggit Women Angel Rosy Pink Mobile Pouch,dataset/images/20580.jpg,0.717891,,,,PENDING_MANUAL_REVIEW
+Q027,33436,evaluation/queries/33436.jpg,Baggit Women Selection Jack Yellow Sling Bag,3,27741,Murcia Women Red Sling Bag,dataset/images/27741.jpg,0.712106,,,,PENDING_MANUAL_REVIEW
+Q027,33436,evaluation/queries/33436.jpg,Baggit Women Selection Jack Yellow Sling Bag,4,43294,Murcia Women Maroon Elektra Sling Bag,dataset/images/43294.jpg,0.692678,,,,PENDING_MANUAL_REVIEW
+Q027,33436,evaluation/queries/33436.jpg,Baggit Women Selection Jack Yellow Sling Bag,5,7073,Wildcraft Unisex Orange & White Printed Backpack,dataset/images/7073.jpg,0.689749,,,,PENDING_MANUAL_REVIEW
+Q027,33436,evaluation/queries/33436.jpg,Baggit Women Selection Jack Yellow Sling Bag,6,29189,United Colors of Benetton Men Casual Black Laptop Bag,dataset/images/29189.jpg,0.669277,,,,PENDING_MANUAL_REVIEW
+Q027,33436,evaluation/queries/33436.jpg,Baggit Women Selection Jack Yellow Sling Bag,7,21987,Murcia Women Casual Brown Handbag,dataset/images/21987.jpg,0.662724,,,,PENDING_MANUAL_REVIEW
+Q027,33436,evaluation/queries/33436.jpg,Baggit Women Selection Jack Yellow Sling Bag,8,34464,ADIDAS Unisex Red Organizer Bag,dataset/images/34464.jpg,0.662236,,,,PENDING_MANUAL_REVIEW
+Q027,33436,evaluation/queries/33436.jpg,Baggit Women Selection Jack Yellow Sling Bag,9,8246,Fastrack Unisex Blue Bag,dataset/images/8246.jpg,0.661693,,,,PENDING_MANUAL_REVIEW
+Q027,33436,evaluation/queries/33436.jpg,Baggit Women Selection Jack Yellow Sling Bag,10,25427,Lee Unisex Casual Olive Bag,dataset/images/25427.jpg,0.65598,,,,PENDING_MANUAL_REVIEW
+Q028,51165,evaluation/queries/51165.jpg,Raymond Men Navy Blue Socks,1,51346,Raymond Men Charcoal Socks,dataset/images/51346.jpg,0.938598,,,,PENDING_MANUAL_REVIEW
+Q028,51165,evaluation/queries/51165.jpg,Raymond Men Navy Blue Socks,2,51185,Raymond Men Navy Blue Socks,dataset/images/51185.jpg,0.884581,,,,PENDING_MANUAL_REVIEW
+Q028,51165,evaluation/queries/51165.jpg,Raymond Men Navy Blue Socks,3,51182,Raymond Men Grey Socks,dataset/images/51182.jpg,0.881476,,,,PENDING_MANUAL_REVIEW
+Q028,51165,evaluation/queries/51165.jpg,Raymond Men Navy Blue Socks,4,36391,Reid & Taylor Men Navy Blue Socks,dataset/images/36391.jpg,0.858753,,,,PENDING_MANUAL_REVIEW
+Q028,51165,evaluation/queries/51165.jpg,Raymond Men Navy Blue Socks,5,51337,Raymond Men Charcoal Socks,dataset/images/51337.jpg,0.853604,,,,PENDING_MANUAL_REVIEW
+Q028,51165,evaluation/queries/51165.jpg,Raymond Men Navy Blue Socks,6,36407,Reid & Taylor Men Black Socks,dataset/images/36407.jpg,0.836147,,,,PENDING_MANUAL_REVIEW
+Q028,51165,evaluation/queries/51165.jpg,Raymond Men Navy Blue Socks,7,36392,Reid & Taylor Men Grey Socks,dataset/images/36392.jpg,0.815685,,,,PENDING_MANUAL_REVIEW
+Q028,51165,evaluation/queries/51165.jpg,Raymond Men Navy Blue Socks,8,31990,Playboy Men Black Socks,dataset/images/31990.jpg,0.810213,,,,PENDING_MANUAL_REVIEW
+Q028,51165,evaluation/queries/51165.jpg,Raymond Men Navy Blue Socks,9,54346,Levis Men 3 Pair Of Socks,dataset/images/54346.jpg,0.809237,,,,PENDING_MANUAL_REVIEW
+Q028,51165,evaluation/queries/51165.jpg,Raymond Men Navy Blue Socks,10,30539,Nike Unisex Sports Black Socks,dataset/images/30539.jpg,0.791217,,,,PENDING_MANUAL_REVIEW
+Q029,51536,evaluation/queries/51536.jpg,Fastrack Women White Dial Watch 9827pp07,1,30011,Kenneth Cole Men Silver Dial Chronograph Watch,dataset/images/30011.jpg,0.82462,,,,PENDING_MANUAL_REVIEW
+Q029,51536,evaluation/queries/51536.jpg,Fastrack Women White Dial Watch 9827pp07,2,45928,Maxima Men Black Dial Watch,dataset/images/45928.jpg,0.806497,,,,PENDING_MANUAL_REVIEW
+Q029,51536,evaluation/queries/51536.jpg,Fastrack Women White Dial Watch 9827pp07,3,33878,Citizen Men Silver Dial Watch,dataset/images/33878.jpg,0.803894,,,,PENDING_MANUAL_REVIEW
+Q029,51536,evaluation/queries/51536.jpg,Fastrack Women White Dial Watch 9827pp07,4,45179,CASIO ENTICER Women White Dial Analogue Watch A593,dataset/images/45179.jpg,0.79447,,,,PENDING_MANUAL_REVIEW
+Q029,51536,evaluation/queries/51536.jpg,Fastrack Women White Dial Watch 9827pp07,5,49515,Police Men Black Dial Watch PL12897JS-02M,dataset/images/49515.jpg,0.792218,,,,PENDING_MANUAL_REVIEW
+Q029,51536,evaluation/queries/51536.jpg,Fastrack Women White Dial Watch 9827pp07,6,59254,Titan Men White Dial Watch,dataset/images/59254.jpg,0.790241,,,,PENDING_MANUAL_REVIEW
+Q029,51536,evaluation/queries/51536.jpg,Fastrack Women White Dial Watch 9827pp07,7,29498,Giordano Women Cream Dial Watch,dataset/images/29498.jpg,0.785305,,,,PENDING_MANUAL_REVIEW
+Q029,51536,evaluation/queries/51536.jpg,Fastrack Women White Dial Watch 9827pp07,8,31834,Titan Men White Dial Watch,dataset/images/31834.jpg,0.778745,,,,PENDING_MANUAL_REVIEW
+Q029,51536,evaluation/queries/51536.jpg,Fastrack Women White Dial Watch 9827pp07,9,29908,Police Men White Dial Watch PL12157JS,dataset/images/29908.jpg,0.770798,,,,PENDING_MANUAL_REVIEW
+Q029,51536,evaluation/queries/51536.jpg,Fastrack Women White Dial Watch 9827pp07,10,44975,Maxima Men Silver Dial Watch,dataset/images/44975.jpg,0.769465,,,,PENDING_MANUAL_REVIEW
+Q030,7090,evaluation/queries/7090.jpg,Wildcraft Unisex Blue Backpack,1,22671,Wildcraft Unisex Black & Grey Backpack,dataset/images/22671.jpg,0.778528,,,,PENDING_MANUAL_REVIEW
+Q030,7090,evaluation/queries/7090.jpg,Wildcraft Unisex Blue Backpack,2,47320,Baggit Women Green Backpack,dataset/images/47320.jpg,0.768265,,,,PENDING_MANUAL_REVIEW
+Q030,7090,evaluation/queries/7090.jpg,Wildcraft Unisex Blue Backpack,3,24327,ADIDAS Unisex Black Casual Backpack,dataset/images/24327.jpg,0.757864,,,,PENDING_MANUAL_REVIEW
+Q030,7090,evaluation/queries/7090.jpg,Wildcraft Unisex Blue Backpack,4,8373,Fastrack Men Navy Blue Backpack,dataset/images/8373.jpg,0.755371,,,,PENDING_MANUAL_REVIEW
+Q030,7090,evaluation/queries/7090.jpg,Wildcraft Unisex Blue Backpack,5,19905,Wildcraft Unisex Blue Backpack,dataset/images/19905.jpg,0.754552,,,,PENDING_MANUAL_REVIEW
+Q030,7090,evaluation/queries/7090.jpg,Wildcraft Unisex Blue Backpack,6,22679,Wildcraft Unisex Black Messenger Bag,dataset/images/22679.jpg,0.743977,,,,PENDING_MANUAL_REVIEW
+Q030,7090,evaluation/queries/7090.jpg,Wildcraft Unisex Blue Backpack,7,35191,Wildcraft Unisex Blue & Black Backpack,dataset/images/35191.jpg,0.742895,,,,PENDING_MANUAL_REVIEW
+Q030,7090,evaluation/queries/7090.jpg,Wildcraft Unisex Blue Backpack,8,43286,Murcia Women Maroon Satchel,dataset/images/43286.jpg,0.738988,,,,PENDING_MANUAL_REVIEW
+Q030,7090,evaluation/queries/7090.jpg,Wildcraft Unisex Blue Backpack,9,5256,Wildcraft Unisex Red & Grey Techpack 35 Rucksack,dataset/images/5256.jpg,0.734434,,,,PENDING_MANUAL_REVIEW
+Q030,7090,evaluation/queries/7090.jpg,Wildcraft Unisex Blue Backpack,10,4601,Wildcraft Unisex Blue & Grey Rucksack,dataset/images/4601.jpg,0.726209,,,,PENDING_MANUAL_REVIEW
+Q031,57459,evaluation/queries/57459.jpg,Pitaraa Women Red Clutch,1,57457,Pitaraa Women Mustard Clutch,dataset/images/57457.jpg,0.771266,,,,PENDING_MANUAL_REVIEW
+Q031,57459,evaluation/queries/57459.jpg,Pitaraa Women Red Clutch,2,12439,Timberland Unisex Casual Red Skull Caps,dataset/images/12439.jpg,0.705506,,,,PENDING_MANUAL_REVIEW
+Q031,57459,evaluation/queries/57459.jpg,Pitaraa Women Red Clutch,3,55200,Lakme Lip Love Charmer Lip Conditioner,dataset/images/55200.jpg,0.697128,,,,PENDING_MANUAL_REVIEW
+Q031,57459,evaluation/queries/57459.jpg,Pitaraa Women Red Clutch,4,55201,Lakme Lip Love Siren Lip Conditioner,dataset/images/55201.jpg,0.695405,,,,PENDING_MANUAL_REVIEW
+Q031,57459,evaluation/queries/57459.jpg,Pitaraa Women Red Clutch,5,38466,Baggit Women Red Mobile Pouch,dataset/images/38466.jpg,0.69259,,,,PENDING_MANUAL_REVIEW
+Q031,57459,evaluation/queries/57459.jpg,Pitaraa Women Red Clutch,6,24644,Reid & Taylor Men Bright Assorted Pink Cufflinks,dataset/images/24644.jpg,0.677888,,,,PENDING_MANUAL_REVIEW
+Q031,57459,evaluation/queries/57459.jpg,Pitaraa Women Red Clutch,7,38475,Baggit Women Red Wallet,dataset/images/38475.jpg,0.672285,,,,PENDING_MANUAL_REVIEW
+Q031,57459,evaluation/queries/57459.jpg,Pitaraa Women Red Clutch,8,27049,Yelloe Pink Girly And Fun Clutch,dataset/images/27049.jpg,0.665461,,,,PENDING_MANUAL_REVIEW
+Q031,57459,evaluation/queries/57459.jpg,Pitaraa Women Red Clutch,9,37557,Madagascar 3 Infant Girls White Mittens,dataset/images/37557.jpg,0.664591,,,,PENDING_MANUAL_REVIEW
+Q031,57459,evaluation/queries/57459.jpg,Pitaraa Women Red Clutch,10,52561,Mod'acc Women Light Grey Coin Purse,dataset/images/52561.jpg,0.661077,,,,PENDING_MANUAL_REVIEW
+Q032,23766,evaluation/queries/23766.jpg,Oakley Men Black Fast Jacket Sunglasses,1,17607,Cat Unisex Classic Steal Sunglasses,dataset/images/17607.jpg,0.872763,,,,PENDING_MANUAL_REVIEW
+Q032,23766,evaluation/queries/23766.jpg,Oakley Men Black Fast Jacket Sunglasses,2,17596,Cat Unisex Classic Black Sunglasses,dataset/images/17596.jpg,0.872184,,,,PENDING_MANUAL_REVIEW
+Q032,23766,evaluation/queries/23766.jpg,Oakley Men Black Fast Jacket Sunglasses,3,38223,Polaroid Women Sunglasses,dataset/images/38223.jpg,0.868536,,,,PENDING_MANUAL_REVIEW
+Q032,23766,evaluation/queries/23766.jpg,Oakley Men Black Fast Jacket Sunglasses,4,48222,United Colors of Benetton Women Black Sunglasses,dataset/images/48222.jpg,0.858976,,,,PENDING_MANUAL_REVIEW
+Q032,23766,evaluation/queries/23766.jpg,Oakley Men Black Fast Jacket Sunglasses,5,50210,Stoln Women Black Sunglasses,dataset/images/50210.jpg,0.856558,,,,PENDING_MANUAL_REVIEW
+Q032,23766,evaluation/queries/23766.jpg,Oakley Men Black Fast Jacket Sunglasses,6,21319,Louis Philippe Men Sunglasses LP045-C1,dataset/images/21319.jpg,0.853336,,,,PENDING_MANUAL_REVIEW
+Q032,23766,evaluation/queries/23766.jpg,Oakley Men Black Fast Jacket Sunglasses,7,23777,Oakley Men Fuel Cell Black Sunglasses,dataset/images/23777.jpg,0.850795,,,,PENDING_MANUAL_REVIEW
+Q032,23766,evaluation/queries/23766.jpg,Oakley Men Black Fast Jacket Sunglasses,8,29139,Vogue Women Black Sunglasses,dataset/images/29139.jpg,0.84461,,,,PENDING_MANUAL_REVIEW
+Q032,23766,evaluation/queries/23766.jpg,Oakley Men Black Fast Jacket Sunglasses,9,40173,Fastrack Men Black Polarized Sporty Wrap Sunglasses,dataset/images/40173.jpg,0.839367,,,,PENDING_MANUAL_REVIEW
+Q032,23766,evaluation/queries/23766.jpg,Oakley Men Black Fast Jacket Sunglasses,10,21298,Celine Dion Women Purple Frame Sunglasses,dataset/images/21298.jpg,0.833374,,,,PENDING_MANUAL_REVIEW
+Q033,31703,evaluation/queries/31703.jpg,Fabindia Women Ananya Silver Earrings,1,59557,Lucera Gold Plated Bangle,dataset/images/59557.jpg,0.836828,,,,PENDING_MANUAL_REVIEW
+Q033,31703,evaluation/queries/31703.jpg,Fabindia Women Ananya Silver Earrings,2,59778,Estelle Women Gold Bracelet,dataset/images/59778.jpg,0.831043,,,,PENDING_MANUAL_REVIEW
+Q033,31703,evaluation/queries/31703.jpg,Fabindia Women Ananya Silver Earrings,3,59559,Lucera Silver Bangle,dataset/images/59559.jpg,0.822335,,,,PENDING_MANUAL_REVIEW
+Q033,31703,evaluation/queries/31703.jpg,Fabindia Women Ananya Silver Earrings,4,49009,Lucera Women Silver Ring,dataset/images/49009.jpg,0.814751,,,,PENDING_MANUAL_REVIEW
+Q033,31703,evaluation/queries/31703.jpg,Fabindia Women Ananya Silver Earrings,5,42634,Estelle Women Bracelet,dataset/images/42634.jpg,0.810753,,,,PENDING_MANUAL_REVIEW
+Q033,31703,evaluation/queries/31703.jpg,Fabindia Women Ananya Silver Earrings,6,48589,Lucera Women Silver Bracelet,dataset/images/48589.jpg,0.805888,,,,PENDING_MANUAL_REVIEW
+Q033,31703,evaluation/queries/31703.jpg,Fabindia Women Ananya Silver Earrings,7,59782,Estelle Women Gold Bracelet,dataset/images/59782.jpg,0.805007,,,,PENDING_MANUAL_REVIEW
+Q033,31703,evaluation/queries/31703.jpg,Fabindia Women Ananya Silver Earrings,8,59777,Estelle Women Gold Bracelet,dataset/images/59777.jpg,0.800814,,,,PENDING_MANUAL_REVIEW
+Q033,31703,evaluation/queries/31703.jpg,Fabindia Women Ananya Silver Earrings,9,48587,Lucera Women Silver Bracelet,dataset/images/48587.jpg,0.7989,,,,PENDING_MANUAL_REVIEW
+Q033,31703,evaluation/queries/31703.jpg,Fabindia Women Ananya Silver Earrings,10,59780,Estelle Women Gold Bracelet,dataset/images/59780.jpg,0.791837,,,,PENDING_MANUAL_REVIEW
+Q034,54169,evaluation/queries/54169.jpg,Femella Brown Necklace,1,46139,Adrika Women Copper Necklace,dataset/images/46139.jpg,0.771937,,,,PENDING_MANUAL_REVIEW
+Q034,54169,evaluation/queries/54169.jpg,Femella Brown Necklace,2,46177,Adrika White Necklace,dataset/images/46177.jpg,0.769228,,,,PENDING_MANUAL_REVIEW
+Q034,54169,evaluation/queries/54169.jpg,Femella Brown Necklace,3,46039,Estelle Women Gold Earring & Pendant Set,dataset/images/46039.jpg,0.745178,,,,PENDING_MANUAL_REVIEW
+Q034,54169,evaluation/queries/54169.jpg,Femella Brown Necklace,4,46184,Adrika Green Teracotta  Jewellery Set,dataset/images/46184.jpg,0.71839,,,,PENDING_MANUAL_REVIEW
+Q034,54169,evaluation/queries/54169.jpg,Femella Brown Necklace,5,43705,Royal Diadem White Jewellery Set,dataset/images/43705.jpg,0.712241,,,,PENDING_MANUAL_REVIEW
+Q034,54169,evaluation/queries/54169.jpg,Femella Brown Necklace,6,54176,Femella Golden Necklace,dataset/images/54176.jpg,0.707627,,,,PENDING_MANUAL_REVIEW
+Q034,54169,evaluation/queries/54169.jpg,Femella Brown Necklace,7,43704,Royal Diadem Green Earring & Pendant Set,dataset/images/43704.jpg,0.70417,,,,PENDING_MANUAL_REVIEW
+Q034,54169,evaluation/queries/54169.jpg,Femella Brown Necklace,8,53090,Fabindia Silver Necklace,dataset/images/53090.jpg,0.699247,,,,PENDING_MANUAL_REVIEW
+Q034,54169,evaluation/queries/54169.jpg,Femella Brown Necklace,9,56220,Estelle Women Gold Jewellery Set,dataset/images/56220.jpg,0.695488,,,,PENDING_MANUAL_REVIEW
+Q034,54169,evaluation/queries/54169.jpg,Femella Brown Necklace,10,59498,Lucera Silver Tarika Necklace,dataset/images/59498.jpg,0.694872,,,,PENDING_MANUAL_REVIEW
+Q035,59765,evaluation/queries/59765.jpg,Estelle Women Gold Earrings,1,48917,Lucera Women Silver Pendant,dataset/images/48917.jpg,0.840208,,,,PENDING_MANUAL_REVIEW
+Q035,59765,evaluation/queries/59765.jpg,Estelle Women Gold Earrings,2,48606,Lucera Women Silver Earrings,dataset/images/48606.jpg,0.803962,,,,PENDING_MANUAL_REVIEW
+Q035,59765,evaluation/queries/59765.jpg,Estelle Women Gold Earrings,3,54160,Femella Heavy Beads Gold & Pink Necklace,dataset/images/54160.jpg,0.728508,,,,PENDING_MANUAL_REVIEW
+Q035,59765,evaluation/queries/59765.jpg,Estelle Women Gold Earrings,4,48836,Lucera Women Silver Pendant,dataset/images/48836.jpg,0.721561,,,,PENDING_MANUAL_REVIEW
+Q035,59765,evaluation/queries/59765.jpg,Estelle Women Gold Earrings,5,59505,Lucera Silver Pendant With Chain,dataset/images/59505.jpg,0.720172,,,,PENDING_MANUAL_REVIEW
+Q035,59765,evaluation/queries/59765.jpg,Estelle Women Gold Earrings,6,48907,Lucera Women Silver Pendant,dataset/images/48907.jpg,0.697677,,,,PENDING_MANUAL_REVIEW
+Q035,59765,evaluation/queries/59765.jpg,Estelle Women Gold Earrings,7,48902,Lucera Women Silver Pendant,dataset/images/48902.jpg,0.693515,,,,PENDING_MANUAL_REVIEW
+Q035,59765,evaluation/queries/59765.jpg,Estelle Women Gold Earrings,8,48788,Lucera Women Silver Pendant,dataset/images/48788.jpg,0.687627,,,,PENDING_MANUAL_REVIEW
+Q035,59765,evaluation/queries/59765.jpg,Estelle Women Gold Earrings,9,48911,Lucera Women Silver Pendant with Chain,dataset/images/48911.jpg,0.683133,,,,PENDING_MANUAL_REVIEW
+Q035,59765,evaluation/queries/59765.jpg,Estelle Women Gold Earrings,10,48347,Pitaraa Golden Necklace,dataset/images/48347.jpg,0.678614,,,,PENDING_MANUAL_REVIEW
+Q036,25873,evaluation/queries/25873.jpg,American Tourister Unisex Buzz Black Backpack,1,24327,ADIDAS Unisex Black Casual Backpack,dataset/images/24327.jpg,0.772263,,,,PENDING_MANUAL_REVIEW
+Q036,25873,evaluation/queries/25873.jpg,American Tourister Unisex Buzz Black Backpack,2,21261,Skybags Unisex Black Backpack,dataset/images/21261.jpg,0.760226,,,,PENDING_MANUAL_REVIEW
+Q036,25873,evaluation/queries/25873.jpg,American Tourister Unisex Buzz Black Backpack,3,5223,Wildcraft Unisex Grey waist pouch,dataset/images/5223.jpg,0.746113,,,,PENDING_MANUAL_REVIEW
+Q036,25873,evaluation/queries/25873.jpg,American Tourister Unisex Buzz Black Backpack,4,22671,Wildcraft Unisex Black & Grey Backpack,dataset/images/22671.jpg,0.745254,,,,PENDING_MANUAL_REVIEW
+Q036,25873,evaluation/queries/25873.jpg,American Tourister Unisex Buzz Black Backpack,5,5220,Wildcraft Unisex Black Corporate Backpack,dataset/images/5220.jpg,0.741783,,,,PENDING_MANUAL_REVIEW
+Q036,25873,evaluation/queries/25873.jpg,American Tourister Unisex Buzz Black Backpack,6,15923,ADIDAS Unisex ADP1810 Black Backpack,dataset/images/15923.jpg,0.740255,,,,PENDING_MANUAL_REVIEW
+Q036,25873,evaluation/queries/25873.jpg,American Tourister Unisex Buzz Black Backpack,7,22678,Wildcraft Unisex Black & Grey Gear for Life Laptop Messenger Bag,dataset/images/22678.jpg,0.740195,,,,PENDING_MANUAL_REVIEW
+Q036,25873,evaluation/queries/25873.jpg,American Tourister Unisex Buzz Black Backpack,8,41849,ADIDAS Unisex Black Backpack,dataset/images/41849.jpg,0.736588,,,,PENDING_MANUAL_REVIEW
+Q036,25873,evaluation/queries/25873.jpg,American Tourister Unisex Buzz Black Backpack,9,38967,Wildcraft Unisex Grey & Red Waist Pouch,dataset/images/38967.jpg,0.735519,,,,PENDING_MANUAL_REVIEW
+Q036,25873,evaluation/queries/25873.jpg,American Tourister Unisex Buzz Black Backpack,10,37698,American Tourister Unisex Black Backpack,dataset/images/37698.jpg,0.731496,,,,PENDING_MANUAL_REVIEW
+Q037,14171,evaluation/queries/14171.jpg,Belmonte Men Matt Finish Black Belts,1,37439,Turtle Men Black Belt,dataset/images/37439.jpg,0.928531,,,,PENDING_MANUAL_REVIEW
+Q037,14171,evaluation/queries/14171.jpg,Belmonte Men Matt Finish Black Belts,2,42958,French Connection Men Brown Belt,dataset/images/42958.jpg,0.923022,,,,PENDING_MANUAL_REVIEW
+Q037,14171,evaluation/queries/14171.jpg,Belmonte Men Matt Finish Black Belts,3,18831,Peter England Men Formal Brown Belt,dataset/images/18831.jpg,0.913286,,,,PENDING_MANUAL_REVIEW
+Q037,14171,evaluation/queries/14171.jpg,Belmonte Men Matt Finish Black Belts,4,38487,Baggit Women Black Spirit Taj Belt,dataset/images/38487.jpg,0.906105,,,,PENDING_MANUAL_REVIEW
+Q037,14171,evaluation/queries/14171.jpg,Belmonte Men Matt Finish Black Belts,5,48558,Levitate Men Black Belt,dataset/images/48558.jpg,0.903176,,,,PENDING_MANUAL_REVIEW
+Q037,14171,evaluation/queries/14171.jpg,Belmonte Men Matt Finish Black Belts,6,51765,Hidedge Men Black Belt,dataset/images/51765.jpg,0.902597,,,,PENDING_MANUAL_REVIEW
+Q037,14171,evaluation/queries/14171.jpg,Belmonte Men Matt Finish Black Belts,7,25014,United Colors of Benetton Men Leather Black Belt,dataset/images/25014.jpg,0.886022,,,,PENDING_MANUAL_REVIEW
+Q037,14171,evaluation/queries/14171.jpg,Belmonte Men Matt Finish Black Belts,8,27828,Bulchee Men Brown Leather Belt,dataset/images/27828.jpg,0.884481,,,,PENDING_MANUAL_REVIEW
+Q037,14171,evaluation/queries/14171.jpg,Belmonte Men Matt Finish Black Belts,9,19210,United Colors of Benetton Men Solid Brown Belt,dataset/images/19210.jpg,0.882733,,,,PENDING_MANUAL_REVIEW
+Q037,14171,evaluation/queries/14171.jpg,Belmonte Men Matt Finish Black Belts,10,27821,Bulchee Men Black Leather Belt,dataset/images/27821.jpg,0.87189,,,,PENDING_MANUAL_REVIEW
+Q038,33733,evaluation/queries/33733.jpg,Pieces Women Mauve Braided Belt,1,43756,Royal Diadem Set of 2 Golden Bangles,dataset/images/43756.jpg,0.702868,,,,PENDING_MANUAL_REVIEW
+Q038,33733,evaluation/queries/33733.jpg,Pieces Women Mauve Braided Belt,2,43755,Royal Diadem Set of 2 Golden Bangles,dataset/images/43755.jpg,0.684015,,,,PENDING_MANUAL_REVIEW
+Q038,33733,evaluation/queries/33733.jpg,Pieces Women Mauve Braided Belt,3,59782,Estelle Women Gold Bracelet,dataset/images/59782.jpg,0.656203,,,,PENDING_MANUAL_REVIEW
+Q038,33733,evaluation/queries/33733.jpg,Pieces Women Mauve Braided Belt,4,48587,Lucera Women Silver Bracelet,dataset/images/48587.jpg,0.654227,,,,PENDING_MANUAL_REVIEW
+Q038,33733,evaluation/queries/33733.jpg,Pieces Women Mauve Braided Belt,5,43744,Royal Diadem Set of 2 Turquoise Blue Bangles,dataset/images/43744.jpg,0.654218,,,,PENDING_MANUAL_REVIEW
+Q038,33733,evaluation/queries/33733.jpg,Pieces Women Mauve Braided Belt,6,48994,Lucera Women Silver Ring,dataset/images/48994.jpg,0.651101,,,,PENDING_MANUAL_REVIEW
+Q038,33733,evaluation/queries/33733.jpg,Pieces Women Mauve Braided Belt,7,42635,Estelle Women Bracelet,dataset/images/42635.jpg,0.645531,,,,PENDING_MANUAL_REVIEW
+Q038,33733,evaluation/queries/33733.jpg,Pieces Women Mauve Braided Belt,8,43721,Royal Diadem Set of 2 Golden Bangles,dataset/images/43721.jpg,0.641944,,,,PENDING_MANUAL_REVIEW
+Q038,33733,evaluation/queries/33733.jpg,Pieces Women Mauve Braided Belt,9,42904,French Connection Women Tan Belt,dataset/images/42904.jpg,0.638458,,,,PENDING_MANUAL_REVIEW
+Q038,33733,evaluation/queries/33733.jpg,Pieces Women Mauve Braided Belt,10,48589,Lucera Women Silver Bracelet,dataset/images/48589.jpg,0.638009,,,,PENDING_MANUAL_REVIEW
+Q039,36345,evaluation/queries/36345.jpg,Reid & Taylor Men Grey Tie,1,36350,Reid & Taylor Men Black Tie,dataset/images/36350.jpg,0.961493,,,,PENDING_MANUAL_REVIEW
+Q039,36345,evaluation/queries/36345.jpg,Reid & Taylor Men Grey Tie,2,50290,Parx Men Black Tie,dataset/images/50290.jpg,0.92016,,,,PENDING_MANUAL_REVIEW
+Q039,36345,evaluation/queries/36345.jpg,Reid & Taylor Men Grey Tie,3,49694,Park Avenue Men Blue Tie,dataset/images/49694.jpg,0.882999,,,,PENDING_MANUAL_REVIEW
+Q039,36345,evaluation/queries/36345.jpg,Reid & Taylor Men Grey Tie,4,50282,Parx Men Grey and Black Tie,dataset/images/50282.jpg,0.86259,,,,PENDING_MANUAL_REVIEW
+Q039,36345,evaluation/queries/36345.jpg,Reid & Taylor Men Grey Tie,5,50294,Parx Men Black Tie,dataset/images/50294.jpg,0.836358,,,,PENDING_MANUAL_REVIEW
+Q039,36345,evaluation/queries/36345.jpg,Reid & Taylor Men Grey Tie,6,58881,Hakashi Men Black Tie,dataset/images/58881.jpg,0.822932,,,,PENDING_MANUAL_REVIEW
+Q039,36345,evaluation/queries/36345.jpg,Reid & Taylor Men Grey Tie,7,49696,Park Avenue Blue Patterned Tie,dataset/images/49696.jpg,0.821215,,,,PENDING_MANUAL_REVIEW
+Q039,36345,evaluation/queries/36345.jpg,Reid & Taylor Men Grey Tie,8,40206,Provogue Men Black Tie,dataset/images/40206.jpg,0.800804,,,,PENDING_MANUAL_REVIEW
+Q039,36345,evaluation/queries/36345.jpg,Reid & Taylor Men Grey Tie,9,35088,Allen Solly Men Black Tie,dataset/images/35088.jpg,0.799409,,,,PENDING_MANUAL_REVIEW
+Q039,36345,evaluation/queries/36345.jpg,Reid & Taylor Men Grey Tie,10,49722,Park Avenue Men Black Tie,dataset/images/49722.jpg,0.787788,,,,PENDING_MANUAL_REVIEW
+Q040,27752,evaluation/queries/27752.jpg,Bulchee Men Black Wallet,1,27770,Bulchee Men Ufficio Black Wallet,dataset/images/27770.jpg,0.916808,,,,PENDING_MANUAL_REVIEW
+Q040,27752,evaluation/queries/27752.jpg,Bulchee Men Black Wallet,2,27762,Bulchee Men Dark Brown Wallet,dataset/images/27762.jpg,0.914143,,,,PENDING_MANUAL_REVIEW
+Q040,27752,evaluation/queries/27752.jpg,Bulchee Men Black Wallet,3,15942,Turtle Men Leather Black Wallets,dataset/images/15942.jpg,0.908977,,,,PENDING_MANUAL_REVIEW
+Q040,27752,evaluation/queries/27752.jpg,Bulchee Men Black Wallet,4,38363,Peter England Men Black Wallet,dataset/images/38363.jpg,0.903977,,,,PENDING_MANUAL_REVIEW
+Q040,27752,evaluation/queries/27752.jpg,Bulchee Men Black Wallet,5,51771,Hidedge Men Black Wallet,dataset/images/51771.jpg,0.903033,,,,PENDING_MANUAL_REVIEW
+Q040,27752,evaluation/queries/27752.jpg,Bulchee Men Black Wallet,6,18823,Peter England Men Statements Black Wallet,dataset/images/18823.jpg,0.89705,,,,PENDING_MANUAL_REVIEW
+Q040,27752,evaluation/queries/27752.jpg,Bulchee Men Black Wallet,7,42078,American Tourister Men Brown Leather Wallet,dataset/images/42078.jpg,0.894937,,,,PENDING_MANUAL_REVIEW
+Q040,27752,evaluation/queries/27752.jpg,Bulchee Men Black Wallet,8,52792,JAG Men Black Leather Wallet,dataset/images/52792.jpg,0.894802,,,,PENDING_MANUAL_REVIEW
+Q040,27752,evaluation/queries/27752.jpg,Bulchee Men Black Wallet,9,47156,Peter England Men Black Wallet,dataset/images/47156.jpg,0.884858,,,,PENDING_MANUAL_REVIEW
+Q040,27752,evaluation/queries/27752.jpg,Bulchee Men Black Wallet,10,12443,Timberland Men Casual Black Wallets,dataset/images/12443.jpg,0.882912,,,,PENDING_MANUAL_REVIEW
+Q041,59464,evaluation/queries/59464.jpg,Lucera Silver Ring,1,49012,Lucera Women Set of Two Silver Rings,dataset/images/49012.jpg,0.815414,,,,PENDING_MANUAL_REVIEW
+Q041,59464,evaluation/queries/59464.jpg,Lucera Silver Ring,2,49026,Lucera Women Silver Ring,dataset/images/49026.jpg,0.809977,,,,PENDING_MANUAL_REVIEW
+Q041,59464,evaluation/queries/59464.jpg,Lucera Silver Ring,3,49023,Lucera Women Set of Two Silver Rings,dataset/images/49023.jpg,0.797556,,,,PENDING_MANUAL_REVIEW
+Q041,59464,evaluation/queries/59464.jpg,Lucera Silver Ring,4,48927,Lucera Women Silver Ring,dataset/images/48927.jpg,0.795444,,,,PENDING_MANUAL_REVIEW
+Q041,59464,evaluation/queries/59464.jpg,Lucera Silver Ring,5,49019,Lucera Women Set of Two Silver Ring,dataset/images/49019.jpg,0.783956,,,,PENDING_MANUAL_REVIEW
+Q041,59464,evaluation/queries/59464.jpg,Lucera Silver Ring,6,49017,Lucera Women Set of Two Silver Ring,dataset/images/49017.jpg,0.771052,,,,PENDING_MANUAL_REVIEW
+Q041,59464,evaluation/queries/59464.jpg,Lucera Silver Ring,7,49024,Lucera Women Set of Two Silver Ring,dataset/images/49024.jpg,0.769342,,,,PENDING_MANUAL_REVIEW
+Q041,59464,evaluation/queries/59464.jpg,Lucera Silver Ring,8,59467,Lucera Silver Ring,dataset/images/59467.jpg,0.764057,,,,PENDING_MANUAL_REVIEW
+Q041,59464,evaluation/queries/59464.jpg,Lucera Silver Ring,9,49041,Lucera Women Silver Ring,dataset/images/49041.jpg,0.759484,,,,PENDING_MANUAL_REVIEW
+Q041,59464,evaluation/queries/59464.jpg,Lucera Silver Ring,10,49009,Lucera Women Silver Ring,dataset/images/49009.jpg,0.755856,,,,PENDING_MANUAL_REVIEW
+Q042,18812,evaluation/queries/18812.jpg,Peter England Men Casual Olive Belt,1,15935,Turtle Men Leather Black Belts,dataset/images/15935.jpg,0.819793,,,,PENDING_MANUAL_REVIEW
+Q042,18812,evaluation/queries/18812.jpg,Peter England Men Casual Olive Belt,2,18831,Peter England Men Formal Brown Belt,dataset/images/18831.jpg,0.809989,,,,PENDING_MANUAL_REVIEW
+Q042,18812,evaluation/queries/18812.jpg,Peter England Men Casual Olive Belt,3,34129,Turtle Men Reversible Leather Black Belt,dataset/images/34129.jpg,0.805885,,,,PENDING_MANUAL_REVIEW
+Q042,18812,evaluation/queries/18812.jpg,Peter England Men Casual Olive Belt,4,45315,Van Heusen Men Black & Brown Reversible Belt,dataset/images/45315.jpg,0.80555,,,,PENDING_MANUAL_REVIEW
+Q042,18812,evaluation/queries/18812.jpg,Peter England Men Casual Olive Belt,5,44590,Van Heusen Men Black and Brown Reversible Belt,dataset/images/44590.jpg,0.805107,,,,PENDING_MANUAL_REVIEW
+Q042,18812,evaluation/queries/18812.jpg,Peter England Men Casual Olive Belt,6,34131,Turtle Men Reversible Leather Black Belt,dataset/images/34131.jpg,0.798341,,,,PENDING_MANUAL_REVIEW
+Q042,18812,evaluation/queries/18812.jpg,Peter England Men Casual Olive Belt,7,49575,Reid & Taylor Men Black & Brown Reversible Belt,dataset/images/49575.jpg,0.79788,,,,PENDING_MANUAL_REVIEW
+Q042,18812,evaluation/queries/18812.jpg,Peter England Men Casual Olive Belt,8,46075,Lino Perros Men Black Leather Belt,dataset/images/46075.jpg,0.79776,,,,PENDING_MANUAL_REVIEW
+Q042,18812,evaluation/queries/18812.jpg,Peter England Men Casual Olive Belt,9,50834,New Hide Men Black Belt,dataset/images/50834.jpg,0.7887,,,,PENDING_MANUAL_REVIEW
+Q042,18812,evaluation/queries/18812.jpg,Peter England Men Casual Olive Belt,10,37061,Lino Perros Women Purple Belt,dataset/images/37061.jpg,0.788337,,,,PENDING_MANUAL_REVIEW
+Q043,51665,evaluation/queries/51665.jpg,Louis Philippe Men Brown Sunglasses,1,40002,Park Avenue Men Sunglasses,dataset/images/40002.jpg,0.843402,,,,PENDING_MANUAL_REVIEW
+Q043,51665,evaluation/queries/51665.jpg,Louis Philippe Men Brown Sunglasses,2,29870,Mayhem Men Aviator Sunglasses 1023-201,dataset/images/29870.jpg,0.84318,,,,PENDING_MANUAL_REVIEW
+Q043,51665,evaluation/queries/51665.jpg,Louis Philippe Men Brown Sunglasses,3,49670,United Colors of Benetton Men Sunglass,dataset/images/49670.jpg,0.813057,,,,PENDING_MANUAL_REVIEW
+Q043,51665,evaluation/queries/51665.jpg,Louis Philippe Men Brown Sunglasses,4,21334,Louis Philippe Men Black Frame Sunglasses,dataset/images/21334.jpg,0.79364,,,,PENDING_MANUAL_REVIEW
+Q043,51665,evaluation/queries/51665.jpg,Louis Philippe Men Brown Sunglasses,5,28169,Ray-Ban Men Aviator Gold Sunglasses,dataset/images/28169.jpg,0.791897,,,,PENDING_MANUAL_REVIEW
+Q043,51665,evaluation/queries/51665.jpg,Louis Philippe Men Brown Sunglasses,6,8661,Fastrack Unisex Hip Hop Brown Sunglasses,dataset/images/8661.jpg,0.784904,,,,PENDING_MANUAL_REVIEW
+Q043,51665,evaluation/queries/51665.jpg,Louis Philippe Men Brown Sunglasses,7,23739,Ray-Ban Women Cats 5000 Sunglasses,dataset/images/23739.jpg,0.782095,,,,PENDING_MANUAL_REVIEW
+Q043,51665,evaluation/queries/51665.jpg,Louis Philippe Men Brown Sunglasses,8,28365,IDEE Men Brown Sunglasses,dataset/images/28365.jpg,0.771573,,,,PENDING_MANUAL_REVIEW
+Q043,51665,evaluation/queries/51665.jpg,Louis Philippe Men Brown Sunglasses,9,28422,IDEE Men Brown Sunglasses,dataset/images/28422.jpg,0.769969,,,,PENDING_MANUAL_REVIEW
+Q043,51665,evaluation/queries/51665.jpg,Louis Philippe Men Brown Sunglasses,10,38203,Polaroid Men Sunglasses,dataset/images/38203.jpg,0.761763,,,,PENDING_MANUAL_REVIEW
+Q044,58023,evaluation/queries/58023.jpg,Rreverie Silver Earrings,1,48902,Lucera Women Silver Pendant,dataset/images/48902.jpg,0.731412,,,,PENDING_MANUAL_REVIEW
+Q044,58023,evaluation/queries/58023.jpg,Rreverie Silver Earrings,2,35311,Fabindia Women Anusuya Silver Earrings,dataset/images/35311.jpg,0.724193,,,,PENDING_MANUAL_REVIEW
+Q044,58023,evaluation/queries/58023.jpg,Rreverie Silver Earrings,3,48917,Lucera Women Silver Pendant,dataset/images/48917.jpg,0.705755,,,,PENDING_MANUAL_REVIEW
+Q044,58023,evaluation/queries/58023.jpg,Rreverie Silver Earrings,4,48911,Lucera Women Silver Pendant with Chain,dataset/images/48911.jpg,0.693631,,,,PENDING_MANUAL_REVIEW
+Q044,58023,evaluation/queries/58023.jpg,Rreverie Silver Earrings,5,43705,Royal Diadem White Jewellery Set,dataset/images/43705.jpg,0.690949,,,,PENDING_MANUAL_REVIEW
+Q044,58023,evaluation/queries/58023.jpg,Rreverie Silver Earrings,6,59775,Estelle Women Gold Bracelet,dataset/images/59775.jpg,0.685003,,,,PENDING_MANUAL_REVIEW
+Q044,58023,evaluation/queries/58023.jpg,Rreverie Silver Earrings,7,48766,Miki Pearl Women Ivory Jewellery Set,dataset/images/48766.jpg,0.673499,,,,PENDING_MANUAL_REVIEW
+Q044,58023,evaluation/queries/58023.jpg,Rreverie Silver Earrings,8,48836,Lucera Women Silver Pendant,dataset/images/48836.jpg,0.65737,,,,PENDING_MANUAL_REVIEW
+Q044,58023,evaluation/queries/58023.jpg,Rreverie Silver Earrings,9,48778,Lucera Women Silver Pendant with Chain,dataset/images/48778.jpg,0.653385,,,,PENDING_MANUAL_REVIEW
+Q044,58023,evaluation/queries/58023.jpg,Rreverie Silver Earrings,10,46042,Estelle Women Gold Jewellery Set,dataset/images/46042.jpg,0.648865,,,,PENDING_MANUAL_REVIEW
+Q045,54643,evaluation/queries/54643.jpg,Fastrack Men Green Dial Watch,1,11000,Puma Men Slick 3HD Yellow Black Watches,dataset/images/11000.jpg,0.681667,,,,PENDING_MANUAL_REVIEW
+Q045,54643,evaluation/queries/54643.jpg,Fastrack Men Green Dial Watch,2,29926,Police Men Black Dial Watch PL12778MSU-61,dataset/images/29926.jpg,0.680634,,,,PENDING_MANUAL_REVIEW
+Q045,54643,evaluation/queries/54643.jpg,Fastrack Men Green Dial Watch,3,53619,Q&Q Unisex Blue Digital Watch,dataset/images/53619.jpg,0.672425,,,,PENDING_MANUAL_REVIEW
+Q045,54643,evaluation/queries/54643.jpg,Fastrack Men Green Dial Watch,4,53599,Q&Q Men Black Digital Watch,dataset/images/53599.jpg,0.671592,,,,PENDING_MANUAL_REVIEW
+Q045,54643,evaluation/queries/54643.jpg,Fastrack Men Green Dial Watch,5,45894,Maxima Men Black Dial Watch,dataset/images/45894.jpg,0.671538,,,,PENDING_MANUAL_REVIEW
+Q045,54643,evaluation/queries/54643.jpg,Fastrack Men Green Dial Watch,6,4695,ADIDAS Unisex Response Analogue Black Watch,dataset/images/4695.jpg,0.660958,,,,PENDING_MANUAL_REVIEW
+Q045,54643,evaluation/queries/54643.jpg,Fastrack Men Green Dial Watch,7,45020,Maxima Aqua Men White Dial Watch,dataset/images/45020.jpg,0.640096,,,,PENDING_MANUAL_REVIEW
+Q045,54643,evaluation/queries/54643.jpg,Fastrack Men Green Dial Watch,8,22932,Fastrack Unisex Black Dial Watch 9912PP13,dataset/images/22932.jpg,0.635115,,,,PENDING_MANUAL_REVIEW
+Q045,54643,evaluation/queries/54643.jpg,Fastrack Men Green Dial Watch,9,45239,CASIO Baby-G Women Black Dial Analogue & Digital Watch BX004,dataset/images/45239.jpg,0.615497,,,,PENDING_MANUAL_REVIEW
+Q045,54643,evaluation/queries/54643.jpg,Fastrack Men Green Dial Watch,10,53596,Q&Q Men Navy Blue Digital Watch,dataset/images/53596.jpg,0.615331,,,,PENDING_MANUAL_REVIEW
+Q046,29578,evaluation/queries/29578.jpg,ADIDAS Unisex Boston Celtics Green Backpack,1,15923,ADIDAS Unisex ADP1810 Black Backpack,dataset/images/15923.jpg,0.761347,,,,PENDING_MANUAL_REVIEW
+Q046,29578,evaluation/queries/29578.jpg,ADIDAS Unisex Boston Celtics Green Backpack,2,15927,ADIDAS Unisex ADP1810 Red Backpack,dataset/images/15927.jpg,0.752149,,,,PENDING_MANUAL_REVIEW
+Q046,29578,evaluation/queries/29578.jpg,ADIDAS Unisex Boston Celtics Green Backpack,3,7080,Wildcraft Wiki 3 Unisex Black Backpack,dataset/images/7080.jpg,0.751196,,,,PENDING_MANUAL_REVIEW
+Q046,29578,evaluation/queries/29578.jpg,ADIDAS Unisex Boston Celtics Green Backpack,4,3475,ADIDAS Men Tiro Black Red Backpack,dataset/images/3475.jpg,0.749328,,,,PENDING_MANUAL_REVIEW
+Q046,29578,evaluation/queries/29578.jpg,ADIDAS Unisex Boston Celtics Green Backpack,5,4677,ADIDAS Men F50 Black Metsilver Backpack,dataset/images/4677.jpg,0.743972,,,,PENDING_MANUAL_REVIEW
+Q046,29578,evaluation/queries/29578.jpg,ADIDAS Unisex Boston Celtics Green Backpack,6,6514,Nike Unisex Medium Black Backpack,dataset/images/6514.jpg,0.741499,,,,PENDING_MANUAL_REVIEW
+Q046,29578,evaluation/queries/29578.jpg,ADIDAS Unisex Boston Celtics Green Backpack,7,15918,ADIDAS Unisex BP Cable Black Backpack,dataset/images/15918.jpg,0.735432,,,,PENDING_MANUAL_REVIEW
+Q046,29578,evaluation/queries/29578.jpg,ADIDAS Unisex Boston Celtics Green Backpack,8,35206,Wildcraft Unisex Grey & Black Backpack,dataset/images/35206.jpg,0.732405,,,,PENDING_MANUAL_REVIEW
+Q046,29578,evaluation/queries/29578.jpg,ADIDAS Unisex Boston Celtics Green Backpack,9,30200,Nike Unisex Casual Blue Backpack,dataset/images/30200.jpg,0.730071,,,,PENDING_MANUAL_REVIEW
+Q046,29578,evaluation/queries/29578.jpg,ADIDAS Unisex Boston Celtics Green Backpack,10,5223,Wildcraft Unisex Grey waist pouch,dataset/images/5223.jpg,0.729169,,,,PENDING_MANUAL_REVIEW
+Q047,56011,evaluation/queries/56011.jpg,Colorbar Soft Touch Rhinestone Lipstick 045,1,56015,Colorbar Soft Touch Amber Lipstick 041,dataset/images/56015.jpg,0.987989,,,,PENDING_MANUAL_REVIEW
+Q047,56011,evaluation/queries/56011.jpg,Colorbar Soft Touch Rhinestone Lipstick 045,2,56038,Colorbar Soft Touch E-Rose Lipstick 004,dataset/images/56038.jpg,0.967197,,,,PENDING_MANUAL_REVIEW
+Q047,56011,evaluation/queries/56011.jpg,Colorbar Soft Touch Rhinestone Lipstick 045,3,56012,Colorbar Soft Touch Garnet Lipstick 044,dataset/images/56012.jpg,0.962163,,,,PENDING_MANUAL_REVIEW
+Q047,56011,evaluation/queries/56011.jpg,Colorbar Soft Touch Rhinestone Lipstick 045,4,56022,Colorbar Flamingo Soft Touch Lipstick 033,dataset/images/56022.jpg,0.960001,,,,PENDING_MANUAL_REVIEW
+Q047,56011,evaluation/queries/56011.jpg,Colorbar Soft Touch Rhinestone Lipstick 045,5,56021,Colorbar Soft Touch Venus Lipstick 034,dataset/images/56021.jpg,0.958514,,,,PENDING_MANUAL_REVIEW
+Q047,56011,evaluation/queries/56011.jpg,Colorbar Soft Touch Rhinestone Lipstick 045,6,56014,Colorbar Soft Touch Amethyst Lipstick 042,dataset/images/56014.jpg,0.957958,,,,PENDING_MANUAL_REVIEW
+Q047,56011,evaluation/queries/56011.jpg,Colorbar Soft Touch Rhinestone Lipstick 045,7,56025,Colorbar Soft Touch Drama Lipstick 027,dataset/images/56025.jpg,0.955518,,,,PENDING_MANUAL_REVIEW
+Q047,56011,evaluation/queries/56011.jpg,Colorbar Soft Touch Rhinestone Lipstick 045,8,56029,Colorbar Soft Touch Coral Crush Lipstick 022,dataset/images/56029.jpg,0.953307,,,,PENDING_MANUAL_REVIEW
+Q047,56011,evaluation/queries/56011.jpg,Colorbar Soft Touch Rhinestone Lipstick 045,9,56031,Colorbar Soft Touch Rougemarie Lipstick 016,dataset/images/56031.jpg,0.950918,,,,PENDING_MANUAL_REVIEW
+Q047,56011,evaluation/queries/56011.jpg,Colorbar Soft Touch Rhinestone Lipstick 045,10,55965,ColorBar Velvet Matte Oh My Magenta 1 Lipstick 85V,dataset/images/55965.jpg,0.938519,,,,PENDING_MANUAL_REVIEW
+Q048,44382,evaluation/queries/44382.jpg,ADIDAS Men Pure Game Deo,1,27306,ADIDAS Men Dynamic Pulse Deo,dataset/images/27306.jpg,0.85325,,,,PENDING_MANUAL_REVIEW
+Q048,44382,evaluation/queries/44382.jpg,ADIDAS Men Pure Game Deo,2,27307,ADIDAS Men Team Force Deo,dataset/images/27307.jpg,0.820245,,,,PENDING_MANUAL_REVIEW
+Q048,44382,evaluation/queries/44382.jpg,ADIDAS Men Pure Game Deo,3,54967,Rasasi Men Olympic Flame Deo,dataset/images/54967.jpg,0.819219,,,,PENDING_MANUAL_REVIEW
+Q048,44382,evaluation/queries/44382.jpg,ADIDAS Men Pure Game Deo,4,54969,Rasasi Men Dynamic Energy Deo,dataset/images/54969.jpg,0.810339,,,,PENDING_MANUAL_REVIEW
+Q048,44382,evaluation/queries/44382.jpg,ADIDAS Men Pure Game Deo,5,44955,Kama Sutra Men Rush Deo,dataset/images/44955.jpg,0.801749,,,,PENDING_MANUAL_REVIEW
+Q048,44382,evaluation/queries/44382.jpg,ADIDAS Men Pure Game Deo,6,26737,Reebok Men Reesport Deo,dataset/images/26737.jpg,0.783087,,,,PENDING_MANUAL_REVIEW
+Q048,44382,evaluation/queries/44382.jpg,ADIDAS Men Pure Game Deo,7,28267,Gatsby Men Original Deo,dataset/images/28267.jpg,0.782844,,,,PENDING_MANUAL_REVIEW
+Q048,44382,evaluation/queries/44382.jpg,ADIDAS Men Pure Game Deo,8,23527,Hugo Boss XY Men Deo,dataset/images/23527.jpg,0.777248,,,,PENDING_MANUAL_REVIEW
+Q048,44382,evaluation/queries/44382.jpg,ADIDAS Men Pure Game Deo,9,26746,Reebok Men Reeload Deo,dataset/images/26746.jpg,0.774956,,,,PENDING_MANUAL_REVIEW
+Q048,44382,evaluation/queries/44382.jpg,ADIDAS Men Pure Game Deo,10,54968,Rasasi Men Skill Power Deo,dataset/images/54968.jpg,0.772406,,,,PENDING_MANUAL_REVIEW
+Q049,57632,evaluation/queries/57632.jpg,Lotus Herbals Women Pink Lustre Nail Polish 954,1,57668,Lotus Herbals Crimson Red Nail Polish 912,dataset/images/57668.jpg,0.975137,,,,PENDING_MANUAL_REVIEW
+Q049,57632,evaluation/queries/57632.jpg,Lotus Herbals Women Pink Lustre Nail Polish 954,2,57651,Lotus Herbals Colour Dew Brownie Glaze Nail Polish 84,dataset/images/57651.jpg,0.898082,,,,PENDING_MANUAL_REVIEW
+Q049,57632,evaluation/queries/57632.jpg,Lotus Herbals Women Pink Lustre Nail Polish 954,3,57647,Lotus Herbals Colour Dew Dark Champagne Nail Polish 88,dataset/images/57647.jpg,0.880203,,,,PENDING_MANUAL_REVIEW
+Q049,57632,evaluation/queries/57632.jpg,Lotus Herbals Women Pink Lustre Nail Polish 954,4,57661,Lotus Herbals Gold Mist Nail Polish 972,dataset/images/57661.jpg,0.845204,,,,PENDING_MANUAL_REVIEW
+Q049,57632,evaluation/queries/57632.jpg,Lotus Herbals Women Pink Lustre Nail Polish 954,5,56172,Colorbar Color Intense Blue Lagoon Liquid Eye Liner 007,dataset/images/56172.jpg,0.829325,,,,PENDING_MANUAL_REVIEW
+Q049,57632,evaluation/queries/57632.jpg,Lotus Herbals Women Pink Lustre Nail Polish 954,6,56171,Colorbar Blue Color Intense Eye Liner,dataset/images/56171.jpg,0.821355,,,,PENDING_MANUAL_REVIEW
+Q049,57632,evaluation/queries/57632.jpg,Lotus Herbals Women Pink Lustre Nail Polish 954,7,57667,Lotus Herbals Rose Petal Nail Polish 920,dataset/images/57667.jpg,0.820466,,,,PENDING_MANUAL_REVIEW
+Q049,57632,evaluation/queries/57632.jpg,Lotus Herbals Women Pink Lustre Nail Polish 954,8,56177,Colorbar Color Intense Mignight Sky Liquid Eye Liner 001,dataset/images/56177.jpg,0.808316,,,,PENDING_MANUAL_REVIEW
+Q049,57632,evaluation/queries/57632.jpg,Lotus Herbals Women Pink Lustre Nail Polish 954,9,57660,Lotus Herbals Copper Gold Nail Polish 973,dataset/images/57660.jpg,0.804617,,,,PENDING_MANUAL_REVIEW
+Q049,57632,evaluation/queries/57632.jpg,Lotus Herbals Women Pink Lustre Nail Polish 954,10,56559,Streetwear Pink Rose Lip Gloss 51,dataset/images/56559.jpg,0.795002,,,,PENDING_MANUAL_REVIEW
+Q050,44123,evaluation/queries/44123.jpg,Hugo Women Pure Purple Perfume,1,56583,Streetwear Crystal Shine Face Brightener,dataset/images/56583.jpg,0.795404,,,,PENDING_MANUAL_REVIEW
+Q050,44123,evaluation/queries/44123.jpg,Hugo Women Pure Purple Perfume,2,57690,Lotus Herbals Acne Gel,dataset/images/57690.jpg,0.787183,,,,PENDING_MANUAL_REVIEW
+Q050,44123,evaluation/queries/44123.jpg,Hugo Women Pure Purple Perfume,3,56627,Olay Total Effects 7 in One Anti-Ageing Day Cream,dataset/images/56627.jpg,0.784889,,,,PENDING_MANUAL_REVIEW
+Q050,44123,evaluation/queries/44123.jpg,Hugo Women Pure Purple Perfume,4,28225,Playboy Women Play It Lovely Deo 150 ml,dataset/images/28225.jpg,0.782587,,,,PENDING_MANUAL_REVIEW
+Q050,44123,evaluation/queries/44123.jpg,Hugo Women Pure Purple Perfume,5,44114,BOSS Men Fragrance Gift Set,dataset/images/44114.jpg,0.780443,,,,PENDING_MANUAL_REVIEW
+Q050,44123,evaluation/queries/44123.jpg,Hugo Women Pure Purple Perfume,6,59004,Brut Men Identity Deo,dataset/images/59004.jpg,0.779563,,,,PENDING_MANUAL_REVIEW
+Q050,44123,evaluation/queries/44123.jpg,Hugo Women Pure Purple Perfume,7,55850,Colorbar Pro Sunset Nail Lacquer 0380,dataset/images/55850.jpg,0.779137,,,,PENDING_MANUAL_REVIEW
+Q050,44123,evaluation/queries/44123.jpg,Hugo Women Pure Purple Perfume,8,55122,Lakme Truewear Color Crush 18 Nail Polish,dataset/images/55122.jpg,0.778439,,,,PENDING_MANUAL_REVIEW
+Q050,44123,evaluation/queries/44123.jpg,Hugo Women Pure Purple Perfume,9,55239,Lakme Invisible Finish Foundation 02 Foundation,dataset/images/55239.jpg,0.773488,,,,PENDING_MANUAL_REVIEW
+Q050,44123,evaluation/queries/44123.jpg,Hugo Women Pure Purple Perfume,10,55124,Lakme Truewear Color Crush Nail Polish 16,dataset/images/55124.jpg,0.771192,,,,PENDING_MANUAL_REVIEW
+Q051,56001,evaluation/queries/56001.jpg,Colorbar Velvet Matte Honey Dew Lipstick 14 BR,1,55997,Colorbar Velvet Matte Temptation Lipstick 24MA,dataset/images/55997.jpg,0.981312,,,,PENDING_MANUAL_REVIEW
+Q051,56001,evaluation/queries/56001.jpg,Colorbar Velvet Matte Honey Dew Lipstick 14 BR,2,55983,Colorbar Velvet Matte Forever Mauve Lipstick 50MA,dataset/images/55983.jpg,0.979837,,,,PENDING_MANUAL_REVIEW
+Q051,56001,evaluation/queries/56001.jpg,Colorbar Velvet Matte Honey Dew Lipstick 14 BR,3,55993,Colorbar Velvet Matte Summer Rain Lipstick 34 BR,dataset/images/55993.jpg,0.977597,,,,PENDING_MANUAL_REVIEW
+Q051,56001,evaluation/queries/56001.jpg,Colorbar Velvet Matte Honey Dew Lipstick 14 BR,4,55965,ColorBar Velvet Matte Oh My Magenta 1 Lipstick 85V,dataset/images/55965.jpg,0.972099,,,,PENDING_MANUAL_REVIEW
+Q051,56001,evaluation/queries/56001.jpg,Colorbar Velvet Matte Honey Dew Lipstick 14 BR,5,56005,Colorbar Velvet Matte Sultry Pink Lipstick 08P,dataset/images/56005.jpg,0.971191,,,,PENDING_MANUAL_REVIEW
+Q051,56001,evaluation/queries/56001.jpg,Colorbar Velvet Matte Honey Dew Lipstick 14 BR,6,55986,ColorBar Velvet Matte Addictive Magenta Lipstick 46 P,dataset/images/55986.jpg,0.969789,,,,PENDING_MANUAL_REVIEW
+Q051,56001,evaluation/queries/56001.jpg,Colorbar Velvet Matte Honey Dew Lipstick 14 BR,7,56010,Colorbar Velvet Matte Hot Hot Hot Red Lipstick 01R,dataset/images/56010.jpg,0.966897,,,,PENDING_MANUAL_REVIEW
+Q051,56001,evaluation/queries/56001.jpg,Colorbar Velvet Matte Honey Dew Lipstick 14 BR,8,55976,Colorbar Velvet Matte Secretly Pink Lipstick 62P,dataset/images/55976.jpg,0.966278,,,,PENDING_MANUAL_REVIEW
+Q051,56001,evaluation/queries/56001.jpg,Colorbar Velvet Matte Honey Dew Lipstick 14 BR,9,56003,Colorbar Maroon Velvet Matte Pure Innocence Lipstick 12 BR,dataset/images/56003.jpg,0.961239,,,,PENDING_MANUAL_REVIEW
+Q051,56001,evaluation/queries/56001.jpg,Colorbar Velvet Matte Honey Dew Lipstick 14 BR,10,56029,Colorbar Soft Touch Coral Crush Lipstick 022,dataset/images/56029.jpg,0.950706,,,,PENDING_MANUAL_REVIEW
+Q052,44158,evaluation/queries/44158.jpg,Nike Men Extreme Perfume,1,56489,Streetwear Ash Nail Polish # 31,dataset/images/56489.jpg,0.761591,,,,PENDING_MANUAL_REVIEW
+Q052,44158,evaluation/queries/44158.jpg,Nike Men Extreme Perfume,2,18456,Nautica White Sail Men Perfumes,dataset/images/18456.jpg,0.750619,,,,PENDING_MANUAL_REVIEW
+Q052,44158,evaluation/queries/44158.jpg,Nike Men Extreme Perfume,3,46933,York Men Silver Aqua Perfume,dataset/images/46933.jpg,0.739369,,,,PENDING_MANUAL_REVIEW
+Q052,44158,evaluation/queries/44158.jpg,Nike Men Extreme Perfume,4,18463,David Beckham Instinct Men Perfumes,dataset/images/18463.jpg,0.730035,,,,PENDING_MANUAL_REVIEW
+Q052,44158,evaluation/queries/44158.jpg,Nike Men Extreme Perfume,5,56464,Streetwear Pink Petals Nail Polish 34,dataset/images/56464.jpg,0.699093,,,,PENDING_MANUAL_REVIEW
+Q052,44158,evaluation/queries/44158.jpg,Nike Men Extreme Perfume,6,55352,Revlon Extra Fast Nail Polish Remover,dataset/images/55352.jpg,0.698039,,,,PENDING_MANUAL_REVIEW
+Q052,44158,evaluation/queries/44158.jpg,Nike Men Extreme Perfume,7,49072,Deborah 7 Days Long Nail Polish 836,dataset/images/49072.jpg,0.696105,,,,PENDING_MANUAL_REVIEW
+Q052,44158,evaluation/queries/44158.jpg,Nike Men Extreme Perfume,8,56493,Streetwear Quick Dry Metallic Mauve Nail Polish 13,dataset/images/56493.jpg,0.695761,,,,PENDING_MANUAL_REVIEW
+Q052,44158,evaluation/queries/44158.jpg,Nike Men Extreme Perfume,9,37907,RNC Unisex Vetiver Perfume,dataset/images/37907.jpg,0.693773,,,,PENDING_MANUAL_REVIEW
+Q052,44158,evaluation/queries/44158.jpg,Nike Men Extreme Perfume,10,23572,Boss Men Perfume,dataset/images/23572.jpg,0.692132,,,,PENDING_MANUAL_REVIEW
+Q053,44951,evaluation/queries/44951.jpg,Kama Sutra Women Maya Deo,1,27381,Jovan Women White Musk Deo,dataset/images/27381.jpg,0.856508,,,,PENDING_MANUAL_REVIEW
+Q053,44951,evaluation/queries/44951.jpg,Kama Sutra Women Maya Deo,2,56545,Streetwear Blue Mascara 02,dataset/images/56545.jpg,0.85574,,,,PENDING_MANUAL_REVIEW
+Q053,44951,evaluation/queries/44951.jpg,Kama Sutra Women Maya Deo,3,45768,Lomani Women Deo,dataset/images/45768.jpg,0.843085,,,,PENDING_MANUAL_REVIEW
+Q053,44951,evaluation/queries/44951.jpg,Kama Sutra Women Maya Deo,4,44178,Nike Fragrances Women Spicy Love Deo,dataset/images/44178.jpg,0.838125,,,,PENDING_MANUAL_REVIEW
+Q053,44951,evaluation/queries/44951.jpg,Kama Sutra Women Maya Deo,5,57616,Lotus Herbals Intensive Sunblock Spray,dataset/images/57616.jpg,0.834241,,,,PENDING_MANUAL_REVIEW
+Q053,44951,evaluation/queries/44951.jpg,Kama Sutra Women Maya Deo,6,46628,Rasasi Women Blue Lady Deo,dataset/images/46628.jpg,0.832492,,,,PENDING_MANUAL_REVIEW
+Q053,44951,evaluation/queries/44951.jpg,Kama Sutra Women Maya Deo,7,57864,Biotique Bio Sandalwood Face & Body Sunscreen Lotion,dataset/images/57864.jpg,0.826931,,,,PENDING_MANUAL_REVIEW
+Q053,44951,evaluation/queries/44951.jpg,Kama Sutra Women Maya Deo,8,26186,Tabac Original Men Deo,dataset/images/26186.jpg,0.826489,,,,PENDING_MANUAL_REVIEW
+Q053,44951,evaluation/queries/44951.jpg,Kama Sutra Women Maya Deo,9,55198,Lakme Absolute Bi-Phased Make-Up Remover,dataset/images/55198.jpg,0.825999,,,,PENDING_MANUAL_REVIEW
+Q053,44951,evaluation/queries/44951.jpg,Kama Sutra Women Maya Deo,10,45760,Lomani Men Desired Deo,dataset/images/45760.jpg,0.824226,,,,PENDING_MANUAL_REVIEW
+Q054,55421,evaluation/queries/55421.jpg,Revlon Moisture Stay Spice Lipstick 31,1,55006,Lakme Sheer Satin Lip Gloss 51,dataset/images/55006.jpg,0.786849,,,,PENDING_MANUAL_REVIEW
+Q054,55421,evaluation/queries/55421.jpg,Revlon Moisture Stay Spice Lipstick 31,2,55009,Lakme Sheer Satin Lip Gloss 23,dataset/images/55009.jpg,0.783474,,,,PENDING_MANUAL_REVIEW
+Q054,55421,evaluation/queries/55421.jpg,Revlon Moisture Stay Spice Lipstick 31,3,56506,Streetwear Shine Divine Nude Silk Lip Gloss,dataset/images/56506.jpg,0.770412,,,,PENDING_MANUAL_REVIEW
+Q054,55421,evaluation/queries/55421.jpg,Revlon Moisture Stay Spice Lipstick 31,4,55008,Lakme Sheer Satin Lip Gloss 41,dataset/images/55008.jpg,0.754649,,,,PENDING_MANUAL_REVIEW
+Q054,55421,evaluation/queries/55421.jpg,Revlon Moisture Stay Spice Lipstick 31,5,55491,Revlon Gold Dust Poussiere Doree Colorburst Lip Gloss 024,dataset/images/55491.jpg,0.748472,,,,PENDING_MANUAL_REVIEW
+Q054,55421,evaluation/queries/55421.jpg,Revlon Moisture Stay Spice Lipstick 31,6,55488,Revlon Bronze Shimmer Colorburst Lip Gloss 30,dataset/images/55488.jpg,0.74281,,,,PENDING_MANUAL_REVIEW
+Q054,55421,evaluation/queries/55421.jpg,Revlon Moisture Stay Spice Lipstick 31,7,57721,Lotus Herbals Seduction Berry Blush Lip Gloss 36,dataset/images/57721.jpg,0.741141,,,,PENDING_MANUAL_REVIEW
+Q054,55421,evaluation/queries/55421.jpg,Revlon Moisture Stay Spice Lipstick 31,8,55419,Revlon Toffee Moisture Stay Lipstick 06,dataset/images/55419.jpg,0.735548,,,,PENDING_MANUAL_REVIEW
+Q054,55421,evaluation/queries/55421.jpg,Revlon Moisture Stay Spice Lipstick 31,9,49151,Deborah Extra Lip Liner 04,dataset/images/49151.jpg,0.724042,,,,PENDING_MANUAL_REVIEW
+Q054,55421,evaluation/queries/55421.jpg,Revlon Moisture Stay Spice Lipstick 31,10,49150,Deborah Extra Lip Liner 03,dataset/images/49150.jpg,0.722625,,,,PENDING_MANUAL_REVIEW
+Q055,41900,evaluation/queries/41900.jpg,Playboy Men Malibu Perfume Buy 1 Get 1 free,1,41910,Playboy Men New York Fragrance Gift Set,dataset/images/41910.jpg,0.828521,,,,PENDING_MANUAL_REVIEW
+Q055,41900,evaluation/queries/41900.jpg,Playboy Men Malibu Perfume Buy 1 Get 1 free,2,18456,Nautica White Sail Men Perfumes,dataset/images/18456.jpg,0.803256,,,,PENDING_MANUAL_REVIEW
+Q055,41900,evaluation/queries/41900.jpg,Playboy Men Malibu Perfume Buy 1 Get 1 free,3,32533,Playboy Men Hollywood Fragrance Gift Set,dataset/images/32533.jpg,0.79216,,,,PENDING_MANUAL_REVIEW
+Q055,41900,evaluation/queries/41900.jpg,Playboy Men Malibu Perfume Buy 1 Get 1 free,4,18463,David Beckham Instinct Men Perfumes,dataset/images/18463.jpg,0.781209,,,,PENDING_MANUAL_REVIEW
+Q055,41900,evaluation/queries/41900.jpg,Playboy Men Malibu Perfume Buy 1 Get 1 free,5,32536,Playboy Men Malibu Fragrance Gift Set,dataset/images/32536.jpg,0.778463,,,,PENDING_MANUAL_REVIEW
+Q055,41900,evaluation/queries/41900.jpg,Playboy Men Malibu Perfume Buy 1 Get 1 free,6,41909,Playboy London For Men Fragrance Gift Set,dataset/images/41909.jpg,0.777665,,,,PENDING_MANUAL_REVIEW
+Q055,41900,evaluation/queries/41900.jpg,Playboy Men Malibu Perfume Buy 1 Get 1 free,7,56489,Streetwear Ash Nail Polish # 31,dataset/images/56489.jpg,0.768758,,,,PENDING_MANUAL_REVIEW
+Q055,41900,evaluation/queries/41900.jpg,Playboy Men Malibu Perfume Buy 1 Get 1 free,8,44114,BOSS Men Fragrance Gift Set,dataset/images/44114.jpg,0.765095,,,,PENDING_MANUAL_REVIEW
+Q055,41900,evaluation/queries/41900.jpg,Playboy Men Malibu Perfume Buy 1 Get 1 free,9,32538,Playboy Men Ibiza Perfume,dataset/images/32538.jpg,0.76186,,,,PENDING_MANUAL_REVIEW
+Q055,41900,evaluation/queries/41900.jpg,Playboy Men Malibu Perfume Buy 1 Get 1 free,10,36703,Yves Saint Laurent Men Body Kouros Perfume,dataset/images/36703.jpg,0.761021,,,,PENDING_MANUAL_REVIEW
+Q056,57670,evaluation/queries/57670.jpg,Lotus Herbals Colour Dew Toffee Nail Polish 910,1,57647,Lotus Herbals Colour Dew Dark Champagne Nail Polish 88,dataset/images/57647.jpg,0.957491,,,,PENDING_MANUAL_REVIEW
+Q056,57670,evaluation/queries/57670.jpg,Lotus Herbals Colour Dew Toffee Nail Polish 910,2,57651,Lotus Herbals Colour Dew Brownie Glaze Nail Polish 84,dataset/images/57651.jpg,0.900617,,,,PENDING_MANUAL_REVIEW
+Q056,57670,evaluation/queries/57670.jpg,Lotus Herbals Colour Dew Toffee Nail Polish 910,3,57661,Lotus Herbals Gold Mist Nail Polish 972,dataset/images/57661.jpg,0.898479,,,,PENDING_MANUAL_REVIEW
+Q056,57670,evaluation/queries/57670.jpg,Lotus Herbals Colour Dew Toffee Nail Polish 910,4,57668,Lotus Herbals Crimson Red Nail Polish 912,dataset/images/57668.jpg,0.886221,,,,PENDING_MANUAL_REVIEW
+Q056,57670,evaluation/queries/57670.jpg,Lotus Herbals Colour Dew Toffee Nail Polish 910,5,57660,Lotus Herbals Copper Gold Nail Polish 973,dataset/images/57660.jpg,0.86818,,,,PENDING_MANUAL_REVIEW
+Q056,57670,evaluation/queries/57670.jpg,Lotus Herbals Colour Dew Toffee Nail Polish 910,6,57644,Lotus Herbals Colour Dew Nutty Love Nail Polish 97,dataset/images/57644.jpg,0.836422,,,,PENDING_MANUAL_REVIEW
+Q056,57670,evaluation/queries/57670.jpg,Lotus Herbals Colour Dew Toffee Nail Polish 910,7,57673,Lotus Herbals Colour Dew Transparent Nail Polish 901,dataset/images/57673.jpg,0.82983,,,,PENDING_MANUAL_REVIEW
+Q056,57670,evaluation/queries/57670.jpg,Lotus Herbals Colour Dew Toffee Nail Polish 910,8,49103,Deborah Chocolate Volume Lip Plumper 05,dataset/images/49103.jpg,0.816401,,,,PENDING_MANUAL_REVIEW
+Q056,57670,evaluation/queries/57670.jpg,Lotus Herbals Colour Dew Toffee Nail Polish 910,9,49102,Deborah Burgundy Volume Lip Plumper 03,dataset/images/49102.jpg,0.803334,,,,PENDING_MANUAL_REVIEW
+Q056,57670,evaluation/queries/57670.jpg,Lotus Herbals Colour Dew Toffee Nail Polish 910,10,56563,Streetwear Jelly Lip Gloss 17,dataset/images/56563.jpg,0.791213,,,,PENDING_MANUAL_REVIEW
+Q057,28214,evaluation/queries/28214.jpg,YARDLEY Women English Lavender Deo,1,57860,Biotique Bio Cucumber Pore Tightening Freshener,dataset/images/57860.jpg,0.825528,,,,PENDING_MANUAL_REVIEW
+Q057,28214,evaluation/queries/28214.jpg,YARDLEY Women English Lavender Deo,2,46629,Rasasi Men Deo,dataset/images/46629.jpg,0.822588,,,,PENDING_MANUAL_REVIEW
+Q057,28214,evaluation/queries/28214.jpg,YARDLEY Women English Lavender Deo,3,46628,Rasasi Women Blue Lady Deo,dataset/images/46628.jpg,0.820709,,,,PENDING_MANUAL_REVIEW
+Q057,28214,evaluation/queries/28214.jpg,YARDLEY Women English Lavender Deo,4,46657,Rasasi Women Pearl Deo,dataset/images/46657.jpg,0.813379,,,,PENDING_MANUAL_REVIEW
+Q057,28214,evaluation/queries/28214.jpg,YARDLEY Women English Lavender Deo,5,57691,Lotus Herbals Fairness Gel,dataset/images/57691.jpg,0.811565,,,,PENDING_MANUAL_REVIEW
+Q057,28214,evaluation/queries/28214.jpg,YARDLEY Women English Lavender Deo,6,27381,Jovan Women White Musk Deo,dataset/images/27381.jpg,0.810157,,,,PENDING_MANUAL_REVIEW
+Q057,28214,evaluation/queries/28214.jpg,YARDLEY Women English Lavender Deo,7,55571,Revlon Women Deo,dataset/images/55571.jpg,0.80276,,,,PENDING_MANUAL_REVIEW
+Q057,28214,evaluation/queries/28214.jpg,YARDLEY Women English Lavender Deo,8,45712,4711 Vapo Men Perfume,dataset/images/45712.jpg,0.795018,,,,PENDING_MANUAL_REVIEW
+Q057,28214,evaluation/queries/28214.jpg,YARDLEY Women English Lavender Deo,9,57867,Biotique Women Bio Aloevera SPF 30 Sunscreen Lotion,dataset/images/57867.jpg,0.792376,,,,PENDING_MANUAL_REVIEW
+Q057,28214,evaluation/queries/28214.jpg,YARDLEY Women English Lavender Deo,10,57627,Lotus Herbals Safe Sun Sunscreen Gel,dataset/images/57627.jpg,0.790488,,,,PENDING_MANUAL_REVIEW
+Q058,49147,evaluation/queries/49147.jpg,Deborah 7 Days Long Violet Nail Polish 831,1,56470,Streetwear Magenta Nail Polish 59,dataset/images/56470.jpg,0.861618,,,,PENDING_MANUAL_REVIEW
+Q058,49147,evaluation/queries/49147.jpg,Deborah 7 Days Long Violet Nail Polish 831,2,56432,Streetwear Nail Color Remover,dataset/images/56432.jpg,0.859288,,,,PENDING_MANUAL_REVIEW
+Q058,49147,evaluation/queries/49147.jpg,Deborah 7 Days Long Violet Nail Polish 831,3,55197,Lakme Nail Colour Remover,dataset/images/55197.jpg,0.85089,,,,PENDING_MANUAL_REVIEW
+Q058,49147,evaluation/queries/49147.jpg,Deborah 7 Days Long Violet Nail Polish 831,4,57608,Lotus Herbals Rosetone Facial Skin Toner,dataset/images/57608.jpg,0.850651,,,,PENDING_MANUAL_REVIEW
+Q058,49147,evaluation/queries/49147.jpg,Deborah 7 Days Long Violet Nail Polish 831,5,55122,Lakme Truewear Color Crush 18 Nail Polish,dataset/images/55122.jpg,0.848791,,,,PENDING_MANUAL_REVIEW
+Q058,49147,evaluation/queries/49147.jpg,Deborah 7 Days Long Violet Nail Polish 831,6,56493,Streetwear Quick Dry Metallic Mauve Nail Polish 13,dataset/images/56493.jpg,0.834315,,,,PENDING_MANUAL_REVIEW
+Q058,49147,evaluation/queries/49147.jpg,Deborah 7 Days Long Violet Nail Polish 831,7,56466,Streetwear Nothing Nail Polish # 4,dataset/images/56466.jpg,0.834141,,,,PENDING_MANUAL_REVIEW
+Q058,49147,evaluation/queries/49147.jpg,Deborah 7 Days Long Violet Nail Polish 831,8,56436,Streetwear Shine Divine Red Nail Polish 07,dataset/images/56436.jpg,0.830523,,,,PENDING_MANUAL_REVIEW
+Q058,49147,evaluation/queries/49147.jpg,Deborah 7 Days Long Violet Nail Polish 831,9,55836,Colorbar Nail Polish Remover,dataset/images/55836.jpg,0.830034,,,,PENDING_MANUAL_REVIEW
+Q058,49147,evaluation/queries/49147.jpg,Deborah 7 Days Long Violet Nail Polish 831,10,56489,Streetwear Ash Nail Polish # 31,dataset/images/56489.jpg,0.826552,,,,PENDING_MANUAL_REVIEW
+Q059,56167,evaluation/queries/56167.jpg,Colorbar Precision Waterproof Eye Liner,1,55556,Revlon ColorStay Black Beauty Liquid Eye Liner,dataset/images/55556.jpg,0.942183,,,,PENDING_MANUAL_REVIEW
+Q059,56167,evaluation/queries/56167.jpg,Colorbar Precision Waterproof Eye Liner,2,49105,Deborah Precisione Waterproof Black Eye Liner,dataset/images/49105.jpg,0.859977,,,,PENDING_MANUAL_REVIEW
+Q059,56167,evaluation/queries/56167.jpg,Colorbar Precision Waterproof Eye Liner,3,55558,Revlon Baked Bronze Liquid Eye Liner 02,dataset/images/55558.jpg,0.837735,,,,PENDING_MANUAL_REVIEW
+Q059,56167,evaluation/queries/56167.jpg,Colorbar Precision Waterproof Eye Liner,4,57780,Lotus Herbals Make-Up Hypnotica Eye Contour Definer Onyx 14,dataset/images/57780.jpg,0.820988,,,,PENDING_MANUAL_REVIEW
+Q059,56167,evaluation/queries/56167.jpg,Colorbar Precision Waterproof Eye Liner,5,55015,Lakme 3 in 1 Aqua Shine Truffle Lip Color,dataset/images/55015.jpg,0.804543,,,,PENDING_MANUAL_REVIEW
+Q059,56167,evaluation/queries/56167.jpg,Colorbar Precision Waterproof Eye Liner,6,55218,Lakme Absolute Forever Silk Expresso Lip Liner 06,dataset/images/55218.jpg,0.800978,,,,PENDING_MANUAL_REVIEW
+Q059,56167,evaluation/queries/56167.jpg,Colorbar Precision Waterproof Eye Liner,7,49137,Deborah 24 Ore Eye Pencil 267,dataset/images/49137.jpg,0.786196,,,,PENDING_MANUAL_REVIEW
+Q059,56167,evaluation/queries/56167.jpg,Colorbar Precision Waterproof Eye Liner,8,56171,Colorbar Blue Color Intense Eye Liner,dataset/images/56171.jpg,0.785459,,,,PENDING_MANUAL_REVIEW
+Q059,56167,evaluation/queries/56167.jpg,Colorbar Precision Waterproof Eye Liner,9,49135,Deborah 24 Ore Eye Pencil 266,dataset/images/49135.jpg,0.784392,,,,PENDING_MANUAL_REVIEW
+Q059,56167,evaluation/queries/56167.jpg,Colorbar Precision Waterproof Eye Liner,10,55018,Lakme 3 in 1 Orchid  Aqua Shine Lip Color,dataset/images/55018.jpg,0.77944,,,,PENDING_MANUAL_REVIEW
+Q060,44534,evaluation/queries/44534.jpg,Coolers Men White Sandals,1,13483,Rocia Women White & Black Flats,dataset/images/13483.jpg,0.812192,,,,PENDING_MANUAL_REVIEW
+Q060,44534,evaluation/queries/44534.jpg,Coolers Men White Sandals,2,44553,Coolers Men Brown Sandals,dataset/images/44553.jpg,0.804955,,,,PENDING_MANUAL_REVIEW
+Q060,44534,evaluation/queries/44534.jpg,Coolers Men White Sandals,3,42725,Rocia Women Black Sandals,dataset/images/42725.jpg,0.797161,,,,PENDING_MANUAL_REVIEW
+Q060,44534,evaluation/queries/44534.jpg,Coolers Men White Sandals,4,30243,Numero Uno Men Black Flip Flops,dataset/images/30243.jpg,0.782374,,,,PENDING_MANUAL_REVIEW
+Q060,44534,evaluation/queries/44534.jpg,Coolers Men White Sandals,5,32513,Franco Leone Men Brown Sandals,dataset/images/32513.jpg,0.781276,,,,PENDING_MANUAL_REVIEW
+Q060,44534,evaluation/queries/44534.jpg,Coolers Men White Sandals,6,35590,Gliders Men Grey Sports Sandals,dataset/images/35590.jpg,0.778148,,,,PENDING_MANUAL_REVIEW
+Q060,44534,evaluation/queries/44534.jpg,Coolers Men White Sandals,7,48528,Calvin Klein Men Red Flip Flops,dataset/images/48528.jpg,0.76981,,,,PENDING_MANUAL_REVIEW
+Q060,44534,evaluation/queries/44534.jpg,Coolers Men White Sandals,8,56913,HM Women Yellow Flats,dataset/images/56913.jpg,0.761154,,,,PENDING_MANUAL_REVIEW
+Q060,44534,evaluation/queries/44534.jpg,Coolers Men White Sandals,9,56942,HM Women Beige Flats,dataset/images/56942.jpg,0.759785,,,,PENDING_MANUAL_REVIEW
+Q060,44534,evaluation/queries/44534.jpg,Coolers Men White Sandals,10,12889,Puma Men Furure Cat White Sports Shoes,dataset/images/12889.jpg,0.758839,,,,PENDING_MANUAL_REVIEW
+Q061,13642,evaluation/queries/13642.jpg,Carlton London Brown  Casual Shoe,1,16159,Enroute Men Leather Brown Formal Shoes,dataset/images/16159.jpg,0.943131,,,,PENDING_MANUAL_REVIEW
+Q061,13642,evaluation/queries/13642.jpg,Carlton London Brown  Casual Shoe,2,12860,Lee Cooper Men Formal Black Shoes,dataset/images/12860.jpg,0.915419,,,,PENDING_MANUAL_REVIEW
+Q061,13642,evaluation/queries/13642.jpg,Carlton London Brown  Casual Shoe,3,44427,Gliders Men Black Derby Formal Shoes,dataset/images/44427.jpg,0.913547,,,,PENDING_MANUAL_REVIEW
+Q061,13642,evaluation/queries/13642.jpg,Carlton London Brown  Casual Shoe,4,11897,Franco Leone Men Formal Brown Formal Shoes,dataset/images/11897.jpg,0.909971,,,,PENDING_MANUAL_REVIEW
+Q061,13642,evaluation/queries/13642.jpg,Carlton London Brown  Casual Shoe,5,59166,Fortune Men Brown Shoes,dataset/images/59166.jpg,0.909077,,,,PENDING_MANUAL_REVIEW
+Q061,13642,evaluation/queries/13642.jpg,Carlton London Brown  Casual Shoe,6,58820,Skechers Men Brown Sandals,dataset/images/58820.jpg,0.905304,,,,PENDING_MANUAL_REVIEW
+Q061,13642,evaluation/queries/13642.jpg,Carlton London Brown  Casual Shoe,7,16183,Enroute Men Leather Black Formal Shoes,dataset/images/16183.jpg,0.903681,,,,PENDING_MANUAL_REVIEW
+Q061,13642,evaluation/queries/13642.jpg,Carlton London Brown  Casual Shoe,8,21107,Clarks Men Aston Mind Black Formal Shoe,dataset/images/21107.jpg,0.898008,,,,PENDING_MANUAL_REVIEW
+Q061,13642,evaluation/queries/13642.jpg,Carlton London Brown  Casual Shoe,9,12481,Clarks Men Leather Black Formal Shoes,dataset/images/12481.jpg,0.894066,,,,PENDING_MANUAL_REVIEW
+Q061,13642,evaluation/queries/13642.jpg,Carlton London Brown  Casual Shoe,10,12478,Clarks Men Black Leather Formal Shoes,dataset/images/12478.jpg,0.892917,,,,PENDING_MANUAL_REVIEW
+Q062,29063,evaluation/queries/29063.jpg,Converse Unisex Navy Blue White Casual Shoes,1,23619,Converse Unisex Green Tongue Triple Color Casual Shoes,dataset/images/23619.jpg,0.848439,,,,PENDING_MANUAL_REVIEW
+Q062,29063,evaluation/queries/29063.jpg,Converse Unisex Navy Blue White Casual Shoes,2,54065,ADIDAS Men Blue Shoes,dataset/images/54065.jpg,0.819339,,,,PENDING_MANUAL_REVIEW
+Q062,29063,evaluation/queries/29063.jpg,Converse Unisex Navy Blue White Casual Shoes,3,15246,ADIDAS Originals Men Gazelle 2 White Casual Shoes,dataset/images/15246.jpg,0.805431,,,,PENDING_MANUAL_REVIEW
+Q062,29063,evaluation/queries/29063.jpg,Converse Unisex Navy Blue White Casual Shoes,4,6345,Converse Unisex Brick Purple Shoe,dataset/images/6345.jpg,0.795522,,,,PENDING_MANUAL_REVIEW
+Q062,29063,evaluation/queries/29063.jpg,Converse Unisex Navy Blue White Casual Shoes,5,32179,ADIDAS Men Neptune Navy Blue Sports Shoes,dataset/images/32179.jpg,0.790265,,,,PENDING_MANUAL_REVIEW
+Q062,29063,evaluation/queries/29063.jpg,Converse Unisex Navy Blue White Casual Shoes,6,17838,Nike Women Steady VIII White Casual Shoe,dataset/images/17838.jpg,0.786067,,,,PENDING_MANUAL_REVIEW
+Q062,29063,evaluation/queries/29063.jpg,Converse Unisex Navy Blue White Casual Shoes,7,42147,Nike Unisex Sweet Classic Leather White Casual Shoes,dataset/images/42147.jpg,0.785297,,,,PENDING_MANUAL_REVIEW
+Q062,29063,evaluation/queries/29063.jpg,Converse Unisex Navy Blue White Casual Shoes,8,23943,Lotto Men Black Acro Sports Shoes,dataset/images/23943.jpg,0.781244,,,,PENDING_MANUAL_REVIEW
+Q062,29063,evaluation/queries/29063.jpg,Converse Unisex Navy Blue White Casual Shoes,9,32191,ADIDAS Men Phantom Blue Sports Shoes,dataset/images/32191.jpg,0.780713,,,,PENDING_MANUAL_REVIEW
+Q062,29063,evaluation/queries/29063.jpg,Converse Unisex Navy Blue White Casual Shoes,10,23940,Lotto Men White Porteo Sports Shoes,dataset/images/23940.jpg,0.7792,,,,PENDING_MANUAL_REVIEW
+Q063,35588,evaluation/queries/35588.jpg,Gliders Men Black Sandals,1,44440,Gliders Men Black Davis Sports Sandals,dataset/images/44440.jpg,0.846274,,,,PENDING_MANUAL_REVIEW
+Q063,35588,evaluation/queries/35588.jpg,Gliders Men Black Sandals,2,38550,Puma Men Black Sandals,dataset/images/38550.jpg,0.836234,,,,PENDING_MANUAL_REVIEW
+Q063,35588,evaluation/queries/35588.jpg,Gliders Men Black Sandals,3,17965,Puma Women Black Sandal,dataset/images/17965.jpg,0.834071,,,,PENDING_MANUAL_REVIEW
+Q063,35588,evaluation/queries/35588.jpg,Gliders Men Black Sandals,4,35720,Force 10 Men Moser Black Sandals,dataset/images/35720.jpg,0.826501,,,,PENDING_MANUAL_REVIEW
+Q063,35588,evaluation/queries/35588.jpg,Gliders Men Black Sandals,5,38551,Puma Men Black Sandals,dataset/images/38551.jpg,0.825772,,,,PENDING_MANUAL_REVIEW
+Q063,35588,evaluation/queries/35588.jpg,Gliders Men Black Sandals,6,39898,ADIDAS Men Black Sandals,dataset/images/39898.jpg,0.825589,,,,PENDING_MANUAL_REVIEW
+Q063,35588,evaluation/queries/35588.jpg,Gliders Men Black Sandals,7,17975,Puma Women Navy Blue Sandal,dataset/images/17975.jpg,0.820798,,,,PENDING_MANUAL_REVIEW
+Q063,35588,evaluation/queries/35588.jpg,Gliders Men Black Sandals,8,59311,Gliders Men Black Sandals,dataset/images/59311.jpg,0.816325,,,,PENDING_MANUAL_REVIEW
+Q063,35588,evaluation/queries/35588.jpg,Gliders Men Black Sandals,9,19139,Lotto Men Sting  Black Sandals,dataset/images/19139.jpg,0.81412,,,,PENDING_MANUAL_REVIEW
+Q063,35588,evaluation/queries/35588.jpg,Gliders Men Black Sandals,10,16971,Puma Men Navy Blue & Orange Comfort Sandals,dataset/images/16971.jpg,0.794138,,,,PENDING_MANUAL_REVIEW
+Q064,3136,evaluation/queries/3136.jpg,Catwalk Women Black Flats,1,39898,ADIDAS Men Black Sandals,dataset/images/39898.jpg,0.786407,,,,PENDING_MANUAL_REVIEW
+Q064,3136,evaluation/queries/3136.jpg,Catwalk Women Black Flats,2,17975,Puma Women Navy Blue Sandal,dataset/images/17975.jpg,0.770436,,,,PENDING_MANUAL_REVIEW
+Q064,3136,evaluation/queries/3136.jpg,Catwalk Women Black Flats,3,17749,ADIDAS Women Hispana Sandal,dataset/images/17749.jpg,0.768891,,,,PENDING_MANUAL_REVIEW
+Q064,3136,evaluation/queries/3136.jpg,Catwalk Women Black Flats,4,33832,Puma Men Black Roque Sandals,dataset/images/33832.jpg,0.766598,,,,PENDING_MANUAL_REVIEW
+Q064,3136,evaluation/queries/3136.jpg,Catwalk Women Black Flats,5,10114,Reebok Unisex Black Sports Sandals,dataset/images/10114.jpg,0.766392,,,,PENDING_MANUAL_REVIEW
+Q064,3136,evaluation/queries/3136.jpg,Catwalk Women Black Flats,6,36694,Spalding Men Navy Blue Sandals,dataset/images/36694.jpg,0.765235,,,,PENDING_MANUAL_REVIEW
+Q064,3136,evaluation/queries/3136.jpg,Catwalk Women Black Flats,7,21825,Spalding Men Casual Navy Blue Flip Flops,dataset/images/21825.jpg,0.763653,,,,PENDING_MANUAL_REVIEW
+Q064,3136,evaluation/queries/3136.jpg,Catwalk Women Black Flats,8,44440,Gliders Men Black Davis Sports Sandals,dataset/images/44440.jpg,0.761749,,,,PENDING_MANUAL_REVIEW
+Q064,3136,evaluation/queries/3136.jpg,Catwalk Women Black Flats,9,3503,ADIDAS Men Navy Blue Sandals,dataset/images/3503.jpg,0.759436,,,,PENDING_MANUAL_REVIEW
+Q064,3136,evaluation/queries/3136.jpg,Catwalk Women Black Flats,10,38550,Puma Men Black Sandals,dataset/images/38550.jpg,0.749767,,,,PENDING_MANUAL_REVIEW
+Q065,59173,evaluation/queries/59173.jpg,Fortune Men Black Formal Shoes,1,35233,Fortune Men Black Formal Shoes,dataset/images/35233.jpg,0.920429,,,,PENDING_MANUAL_REVIEW
+Q065,59173,evaluation/queries/59173.jpg,Fortune Men Black Formal Shoes,2,47226,Franco Leone Men Brown Formal Shoes,dataset/images/47226.jpg,0.9191,,,,PENDING_MANUAL_REVIEW
+Q065,59173,evaluation/queries/59173.jpg,Fortune Men Black Formal Shoes,3,45609,Arrow Men Black Formal Shoes,dataset/images/45609.jpg,0.917065,,,,PENDING_MANUAL_REVIEW
+Q065,59173,evaluation/queries/59173.jpg,Fortune Men Black Formal Shoes,4,33336,Homme Men Black Formal Shoes,dataset/images/33336.jpg,0.914159,,,,PENDING_MANUAL_REVIEW
+Q065,59173,evaluation/queries/59173.jpg,Fortune Men Black Formal Shoes,5,47212,Franco Leone Men Brown Formal Shoes,dataset/images/47212.jpg,0.908521,,,,PENDING_MANUAL_REVIEW
+Q065,59173,evaluation/queries/59173.jpg,Fortune Men Black Formal Shoes,6,45612,Arrow Men Brown Shoes,dataset/images/45612.jpg,0.907039,,,,PENDING_MANUAL_REVIEW
+Q065,59173,evaluation/queries/59173.jpg,Fortune Men Black Formal Shoes,7,33342,Homme Men Black Formal Shoes,dataset/images/33342.jpg,0.902253,,,,PENDING_MANUAL_REVIEW
+Q065,59173,evaluation/queries/59173.jpg,Fortune Men Black Formal Shoes,8,44436,Gliders Men Grey Shoes,dataset/images/44436.jpg,0.897019,,,,PENDING_MANUAL_REVIEW
+Q065,59173,evaluation/queries/59173.jpg,Fortune Men Black Formal Shoes,9,23248,Arrow Men Formal Brown Shoe,dataset/images/23248.jpg,0.894819,,,,PENDING_MANUAL_REVIEW
+Q065,59173,evaluation/queries/59173.jpg,Fortune Men Black Formal Shoes,10,12521,Red Tape Men Formal Black Formal Shoes,dataset/images/12521.jpg,0.892847,,,,PENDING_MANUAL_REVIEW
+Q066,4518,evaluation/queries/4518.jpg,Puma Men's Tazon White Navy Silver Shoe,1,26613,Puma Men Complete Itana 2 Grey Sports Shoes,dataset/images/26613.jpg,0.839055,,,,PENDING_MANUAL_REVIEW
+Q066,4518,evaluation/queries/4518.jpg,Puma Men's Tazon White Navy Silver Shoe,2,42138,Nike Men Black Air Dictate Sports Shoes,dataset/images/42138.jpg,0.825803,,,,PENDING_MANUAL_REVIEW
+Q066,4518,evaluation/queries/4518.jpg,Puma Men's Tazon White Navy Silver Shoe,3,4448,Nike Men's Down Shift Black Grey Shoe,dataset/images/4448.jpg,0.792267,,,,PENDING_MANUAL_REVIEW
+Q066,4518,evaluation/queries/4518.jpg,Puma Men's Tazon White Navy Silver Shoe,4,15246,ADIDAS Originals Men Gazelle 2 White Casual Shoes,dataset/images/15246.jpg,0.786851,,,,PENDING_MANUAL_REVIEW
+Q066,4518,evaluation/queries/4518.jpg,Puma Men's Tazon White Navy Silver Shoe,5,5933,ADIDAS Men's Terrace Casual Low White Shoe,dataset/images/5933.jpg,0.786487,,,,PENDING_MANUAL_REVIEW
+Q066,4518,evaluation/queries/4518.jpg,Puma Men's Tazon White Navy Silver Shoe,6,39656,Lotto Men Black Shoes,dataset/images/39656.jpg,0.780821,,,,PENDING_MANUAL_REVIEW
+Q066,4518,evaluation/queries/4518.jpg,Puma Men's Tazon White Navy Silver Shoe,7,54065,ADIDAS Men Blue Shoes,dataset/images/54065.jpg,0.780312,,,,PENDING_MANUAL_REVIEW
+Q066,4518,evaluation/queries/4518.jpg,Puma Men's Tazon White Navy Silver Shoe,8,23940,Lotto Men White Porteo Sports Shoes,dataset/images/23940.jpg,0.773471,,,,PENDING_MANUAL_REVIEW
+Q066,4518,evaluation/queries/4518.jpg,Puma Men's Tazon White Navy Silver Shoe,9,27640,Reebok Men Grey Premier Trinity Sports Shoes,dataset/images/27640.jpg,0.770323,,,,PENDING_MANUAL_REVIEW
+Q066,4518,evaluation/queries/4518.jpg,Puma Men's Tazon White Navy Silver Shoe,10,39682,Lotto Men White Sports Shoes,dataset/images/39682.jpg,0.768268,,,,PENDING_MANUAL_REVIEW
+Q067,25140,evaluation/queries/25140.jpg,Lino Perros Gunmetal-Toned Clutch,1,25143,Lino Perros Women Silver Clutch,dataset/images/25143.jpg,0.841423,,,,PENDING_MANUAL_REVIEW
+Q067,25140,evaluation/queries/25140.jpg,Lino Perros Gunmetal-Toned Clutch,2,25142,Lino Perros Women Red Clutch,dataset/images/25142.jpg,0.696301,,,,PENDING_MANUAL_REVIEW
+Q067,25140,evaluation/queries/25140.jpg,Lino Perros Gunmetal-Toned Clutch,3,52561,Mod'acc Women Light Grey Coin Purse,dataset/images/52561.jpg,0.684795,,,,PENDING_MANUAL_REVIEW
+Q067,25140,evaluation/queries/25140.jpg,Lino Perros Gunmetal-Toned Clutch,4,25118,Lino Perros Women Beaded Black Clutch,dataset/images/25118.jpg,0.649987,,,,PENDING_MANUAL_REVIEW
+Q067,25140,evaluation/queries/25140.jpg,Lino Perros Gunmetal-Toned Clutch,5,36988,Lino Perros Women Black Clutch,dataset/images/36988.jpg,0.649032,,,,PENDING_MANUAL_REVIEW
+Q067,25140,evaluation/queries/25140.jpg,Lino Perros Gunmetal-Toned Clutch,6,25126,Lino Perros Women Black Clutch,dataset/images/25126.jpg,0.635348,,,,PENDING_MANUAL_REVIEW
+Q067,25140,evaluation/queries/25140.jpg,Lino Perros Gunmetal-Toned Clutch,7,16750,Spice Art Women Gun Metal Leatherette Metallic Clutch,dataset/images/16750.jpg,0.634476,,,,PENDING_MANUAL_REVIEW
+Q067,25140,evaluation/queries/25140.jpg,Lino Perros Gunmetal-Toned Clutch,8,25125,Lino Perros Women Sequins Gold Clutch,dataset/images/25125.jpg,0.627154,,,,PENDING_MANUAL_REVIEW
+Q067,25140,evaluation/queries/25140.jpg,Lino Perros Gunmetal-Toned Clutch,9,58854,Hakashi Men Steel Cufflinks,dataset/images/58854.jpg,0.621853,,,,PENDING_MANUAL_REVIEW
+Q067,25140,evaluation/queries/25140.jpg,Lino Perros Gunmetal-Toned Clutch,10,58261,Baggit Women Brown Purse,dataset/images/58261.jpg,0.619613,,,,PENDING_MANUAL_REVIEW
+Q068,51079,evaluation/queries/51079.jpg,Satya Paul Blue Saree,1,51118,Satya Paul Green Saree,dataset/images/51118.jpg,0.853541,,,,PENDING_MANUAL_REVIEW
+Q068,51079,evaluation/queries/51079.jpg,Satya Paul Blue Saree,2,58494,Tonga Women Purple Dress,dataset/images/58494.jpg,0.834982,,,,PENDING_MANUAL_REVIEW
+Q068,51079,evaluation/queries/51079.jpg,Satya Paul Blue Saree,3,52986,FNF Multi Coloured Sari,dataset/images/52986.jpg,0.79675,,,,PENDING_MANUAL_REVIEW
+Q068,51079,evaluation/queries/51079.jpg,Satya Paul Blue Saree,4,54714,Shree Women Charcoal Grey & Sea Green Printed Salwar Suit with Dupatta,dataset/images/54714.jpg,0.784363,,,,PENDING_MANUAL_REVIEW
+Q068,51079,evaluation/queries/51079.jpg,Satya Paul Blue Saree,5,51108,Satya Paul Blue Saree,dataset/images/51108.jpg,0.777019,,,,PENDING_MANUAL_REVIEW
+Q068,51079,evaluation/queries/51079.jpg,Satya Paul Blue Saree,6,39136,Aneri Women Blue & White Printed Salwar Suit,dataset/images/39136.jpg,0.772104,,,,PENDING_MANUAL_REVIEW
+Q068,51079,evaluation/queries/51079.jpg,Satya Paul Blue Saree,7,51090,Satya Paul Red & Grey Saree,dataset/images/51090.jpg,0.771753,,,,PENDING_MANUAL_REVIEW
+Q068,51079,evaluation/queries/51079.jpg,Satya Paul Blue Saree,8,21878,BIBA Women Purple Printed Kurta,dataset/images/21878.jpg,0.746927,,,,PENDING_MANUAL_REVIEW
+Q068,51079,evaluation/queries/51079.jpg,Satya Paul Blue Saree,9,52883,FNF Printed Blue Sari,dataset/images/52883.jpg,0.738634,,,,PENDING_MANUAL_REVIEW
+Q068,51079,evaluation/queries/51079.jpg,Satya Paul Blue Saree,10,37204,United Colors of Benetton Women Printed Teal Jumpsuit,dataset/images/37204.jpg,0.737446,,,,PENDING_MANUAL_REVIEW
+Q069,44965,evaluation/queries/44965.jpg,Maxima Men White Dial Watch,1,44966,Maxima Men Gold Dial Watch,dataset/images/44966.jpg,0.892119,,,,PENDING_MANUAL_REVIEW
+Q069,44965,evaluation/queries/44965.jpg,Maxima Men White Dial Watch,2,36777,Maxima Men White Dial Watch,dataset/images/36777.jpg,0.842428,,,,PENDING_MANUAL_REVIEW
+Q069,44965,evaluation/queries/44965.jpg,Maxima Men White Dial Watch,3,44969,Maxima Men Gold Dial Watch,dataset/images/44969.jpg,0.826435,,,,PENDING_MANUAL_REVIEW
+Q069,44965,evaluation/queries/44965.jpg,Maxima Men White Dial Watch,4,44975,Maxima Men Silver Dial Watch,dataset/images/44975.jpg,0.805262,,,,PENDING_MANUAL_REVIEW
+Q069,44965,evaluation/queries/44965.jpg,Maxima Men White Dial Watch,5,45179,CASIO ENTICER Women White Dial Analogue Watch A593,dataset/images/45179.jpg,0.792378,,,,PENDING_MANUAL_REVIEW
+Q069,44965,evaluation/queries/44965.jpg,Maxima Men White Dial Watch,6,30011,Kenneth Cole Men Silver Dial Chronograph Watch,dataset/images/30011.jpg,0.77652,,,,PENDING_MANUAL_REVIEW
+Q069,44965,evaluation/queries/44965.jpg,Maxima Men White Dial Watch,7,49515,Police Men Black Dial Watch PL12897JS-02M,dataset/images/49515.jpg,0.769833,,,,PENDING_MANUAL_REVIEW
+Q069,44965,evaluation/queries/44965.jpg,Maxima Men White Dial Watch,8,33878,Citizen Men Silver Dial Watch,dataset/images/33878.jpg,0.766199,,,,PENDING_MANUAL_REVIEW
+Q069,44965,evaluation/queries/44965.jpg,Maxima Men White Dial Watch,9,36764,Maxima Men Green Dial Watch,dataset/images/36764.jpg,0.762545,,,,PENDING_MANUAL_REVIEW
+Q069,44965,evaluation/queries/44965.jpg,Maxima Men White Dial Watch,10,45928,Maxima Men Black Dial Watch,dataset/images/45928.jpg,0.756189,,,,PENDING_MANUAL_REVIEW
+Q070,49706,evaluation/queries/49706.jpg,Park Avenue Men Blue Printed Tie,1,49747,Park Avenue Men Red Printed Broad Tie,dataset/images/49747.jpg,0.70796,,,,PENDING_MANUAL_REVIEW
+Q070,49706,evaluation/queries/49706.jpg,Park Avenue Men Blue Printed Tie,2,36346,Reid & Taylor Men Maroon Checked Tie,dataset/images/36346.jpg,0.643106,,,,PENDING_MANUAL_REVIEW
+Q070,49706,evaluation/queries/49706.jpg,Park Avenue Men Blue Printed Tie,3,12463,Basics Men Blue Checked Stoles,dataset/images/12463.jpg,0.613812,,,,PENDING_MANUAL_REVIEW
+Q070,49706,evaluation/queries/49706.jpg,Park Avenue Men Blue Printed Tie,4,18998,ADIDAS Originals Unisex Black Scarf,dataset/images/18998.jpg,0.589017,,,,PENDING_MANUAL_REVIEW
+Q070,49706,evaluation/queries/49706.jpg,Park Avenue Men Blue Printed Tie,5,13804,Proline Grey Checked Muffler,dataset/images/13804.jpg,0.587335,,,,PENDING_MANUAL_REVIEW
+Q070,49706,evaluation/queries/49706.jpg,Park Avenue Men Blue Printed Tie,6,16013,Turtle Check Men Navy Blue Scarf,dataset/images/16013.jpg,0.562096,,,,PENDING_MANUAL_REVIEW
+Q070,49706,evaluation/queries/49706.jpg,Park Avenue Men Blue Printed Tie,7,45718,Reebok Men Avengers Captain America Deo,dataset/images/45718.jpg,0.552713,,,,PENDING_MANUAL_REVIEW
+Q070,49706,evaluation/queries/49706.jpg,Park Avenue Men Blue Printed Tie,8,23476,Lino Perros Men Grey Check Scarf,dataset/images/23476.jpg,0.547139,,,,PENDING_MANUAL_REVIEW
+Q070,49706,evaluation/queries/49706.jpg,Park Avenue Men Blue Printed Tie,9,16016,Turtle Check Men White Scarf,dataset/images/16016.jpg,0.505634,,,,PENDING_MANUAL_REVIEW
+Q070,49706,evaluation/queries/49706.jpg,Park Avenue Men Blue Printed Tie,10,49525,Rocia Women Red Clutch,dataset/images/49525.jpg,0.503711,,,,PENDING_MANUAL_REVIEW

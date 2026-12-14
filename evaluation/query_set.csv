@@ -1,0 +1,71 @@
+﻿query_id,product_id,query_image,productDisplayName,masterCategory,subCategory,articleType,baseColour,gender,image_sha256
+Q001,24906,evaluation/queries/24906.jpg,United Colors of Benetton Kids Boys Pink Printed T-shirt,Apparel,Topwear,Tshirts,Pink,Boys,b73d9fe8f0d09abde3f9a8bb086097a5b9e2b2f1b5f057ffb06002f21bcc92f3
+Q002,45735,evaluation/queries/45735.jpg,Folklore Women Cream Kurta,Apparel,Topwear,Kurtas,Cream,Women,0d012ba4a9ac3c028abdcaa5a1cf176fe1729c1c1825574250f81cdb0dd5293f
+Q003,8759,evaluation/queries/8759.jpg,Indigo Nation Men Checks Shirt Red Shirts,Apparel,Topwear,Shirts,Red,Men,06761364dc06969bb86814438f636b4ac8e12a42e3dce60197c94d42b5082819
+Q004,29584,evaluation/queries/29584.jpg,Indigo Nation Men Printed Black T-shirt,Apparel,Topwear,Tshirts,Black,Men,349c00e81e6314ecf3d32ebcabe61c718b49a8de98766527ecd6b8ad7c8b07e9
+Q005,53864,evaluation/queries/53864.jpg,Vishudh Women Brown Printed Kurta,Apparel,Topwear,Kurtas,Brown,Women,fbe8e996cb208dbc57a4a882b7d87f442b7211383bd53c6c3f4140fb96d1b06b
+Q006,33037,evaluation/queries/33037.jpg,Mother Earth Women Printed Black Kurta,Apparel,Topwear,Kurtas,Black,Women,b4417d1cceb9d3186a1c49b397e15127ff06f0ea2ac92c6ae461b3233f6b53e0
+Q007,33762,evaluation/queries/33762.jpg,Vero Moda Women Viva Pink Top,Apparel,Topwear,Tops,Pink,Women,864ca91044c4c6f6ff9685e988f4437f6c6fff0f5fccf74067cd68c68edfadcd
+Q008,34146,evaluation/queries/34146.jpg,Reid & Taylor Men White T-shirt,Apparel,Topwear,Tshirts,White,Men,8efff15cec3598fa8aee7f051cfa4631c61162782c75fa907f78c16172c7f85b
+Q009,19649,evaluation/queries/19649.jpg,United Colors of Benetton Women Solid Magenta Top,Apparel,Topwear,Tops,Magenta,Women,8173a3f02b56607d4175700f3c511abdba9d0574e0202a01e65eaf604ce0a511
+Q010,10809,evaluation/queries/10809.jpg,Wrangler Men Mark Rodeo Riveted Black Shirts,Apparel,Topwear,Shirts,Black,Men,a463173824d1952da1e3db3c9168428884bf4855f826a959c4bc091cdf3b28b5
+Q011,29765,evaluation/queries/29765.jpg,Wrangler Men Griffith White Shirt,Apparel,Topwear,Shirts,White,Men,607c0f9b99532c975320bc895126a143c88e22069edc27a8df26e61ee6b4fa51
+Q012,20206,evaluation/queries/20206.jpg,Wrangler Women Ann Black Sweatshirt,Apparel,Topwear,Sweatshirts,Black,Women,b84ce89a15654cfa7f31456e4ab7b338215231ab6c5394587986e6bbfed64106
+Q013,5453,evaluation/queries/5453.jpg,Nike Men's Vapor Knit Grey Short,Apparel,Bottomwear,Shorts,Grey,Men,9ded0b2153e08a3a2592bfbb6b5877b7ef95062e102d575f7b77a791e17f2500
+Q014,23453,evaluation/queries/23453.jpg,Deni Yo Men Black Washed Slim Fit Jeans,Apparel,Bottomwear,Jeans,Black,Men,499ff6a47e3a4aa6c2cf38557aa534baaa2851d510704401742784ae7efff649
+Q015,24555,evaluation/queries/24555.jpg,Jealous 21 Women Black Top,Apparel,Topwear,Tops,Black,Women,07d61c843819adb15bcaa54c89a341a572bd2090488c9952dd87bfb57402e425
+Q016,59596,evaluation/queries/59596.jpg,FNF Brown Wedding Collection Sari,Apparel,Saree,Sarees,Brown,Women,b86da889e2635cbd1de0ca26c6146d9d2019567acb98769df4d0d49efa359ed1
+Q017,7635,evaluation/queries/7635.jpg,Puma Men Black Track Pant,Apparel,Bottomwear,Track Pants,Black,Men,edc42bcf3aaae900deafa27c501c62de009c93538600b6e0f752c898f6e3b0f7
+Q018,40442,evaluation/queries/40442.jpg,La Emotio Women Grey Dress,Apparel,Dress,Dresses,Grey,Women,b3c507f6d74557585d391562c32687fabdd8f748c167ced1a710124a70e268d1
+Q019,19005,evaluation/queries/19005.jpg,ADIDAS Originals Women F Sleek Trf Grey Sweatshirt,Apparel,Topwear,Sweatshirts,Grey,Women,f463e35266401d61eb52b5b42f285594a71796aea31abf011144948bbf0a2fc0
+Q020,52901,evaluation/queries/52901.jpg,FNF Multi Coloured Printed Sari,Apparel,Saree,Sarees,Multi,Women,dc9e778a013c9fe20322e43bcc794cc609a371c64d4d8ec6fe28a09ee2431f25
+Q021,50893,evaluation/queries/50893.jpg,Prafful Yellow & Blue Sari,Apparel,Saree,Sarees,Blue,Women,575b6428cfdf7033cb91d664aab847129864c75d996709d08df2e539125435f6
+Q022,21583,evaluation/queries/21583.jpg,Locomotive Men Washed Black Jeans,Apparel,Bottomwear,Jeans,Black,Men,351bbe489b8c0cbd01308396f3bfcc86a1c7ef9f913f1f9334aa7456aaaf2675
+Q023,31870,evaluation/queries/31870.jpg,Fabindia Women Blue Chanderi Dupatta,Apparel,Topwear,Dupatta,Blue,Women,9ff7e21d32f27918e833cfe74052c8d20587ddeda51e979b17e9c0c9afaa99b9
+Q024,35917,evaluation/queries/35917.jpg,Peperone Women Red Handbag,Accessories,Bags,Handbags,Red,Women,2bda3ce28271d4f586d037230fdfa1a2a120350413b0b76b18232d5ec4bfc5d9
+Q025,27061,evaluation/queries/27061.jpg,Yelloe Pink Laptop Pocket Handbag,Accessories,Bags,Handbags,Pink,Women,2c5eca04ee67ff6a9434b1a67269d4465da262cf5f8f0aac02fb3e602210e7c2
+Q026,38188,evaluation/queries/38188.jpg,Polaroid Men Grey Sunglasses,Accessories,Eyewear,Sunglasses,Grey,Men,2777aacf0ea7b2a473466bcc2cb142e3f6b7bc6fea16b9bb80f0034746a94540
+Q027,33436,evaluation/queries/33436.jpg,Baggit Women Selection Jack Yellow Sling Bag,Accessories,Bags,Handbags,Yellow,Women,c8d77a9fde1bd7a90afcc9e32bf26aa8816af89fa3654ca114387f4de31cb026
+Q028,51165,evaluation/queries/51165.jpg,Raymond Men Navy Blue Socks,Accessories,Socks,Socks,Navy Blue,Men,75045dc3542dca626e1467ab83c998de9d83605fb425ccb363b85957c901054d
+Q029,51536,evaluation/queries/51536.jpg,Fastrack Women White Dial Watch 9827pp07,Accessories,Watches,Watches,White,Women,6b6bfda8ea757043de7e6a1c60a7712d35e0066b56ea99f55d55fecca3fd92b9
+Q030,7090,evaluation/queries/7090.jpg,Wildcraft Unisex Blue Backpack,Accessories,Bags,Backpacks,Blue,Unisex,d6d96bd647bfde334e30fdd19dae99e75edca19303b3b7f78c14e71057ef4be5
+Q031,57459,evaluation/queries/57459.jpg,Pitaraa Women Red Clutch,Accessories,Bags,Clutches,Red,Women,0cde1b04d7415cf9335570d90c12efa13546be2fe6dc9f604367efff0ab5ff16
+Q032,23766,evaluation/queries/23766.jpg,Oakley Men Black Fast Jacket Sunglasses,Accessories,Eyewear,Sunglasses,Black,Men,f726827f62eec5823e649748765b67da062baaa934c65e9230d3bd00a9ed16e6
+Q033,31703,evaluation/queries/31703.jpg,Fabindia Women Ananya Silver Earrings,Accessories,Jewellery,Earrings,Silver,Women,2665aeda9ce5c2af432d7ab74e9044e6df77f2194364fb54dbc6dbc424a26c98
+Q034,54169,evaluation/queries/54169.jpg,Femella Brown Necklace,Accessories,Jewellery,Necklace and Chains,Brown,Women,5b623afc1ace1566e4c5abb6a7cf35331763df87e293f3636e0e7a25f641055e
+Q035,59765,evaluation/queries/59765.jpg,Estelle Women Gold Earrings,Accessories,Jewellery,Earrings,Gold,Women,d1701606d88cabb1b9f95666bcc6f737887be822ea28266c1f356aa6f88dc006
+Q036,25873,evaluation/queries/25873.jpg,American Tourister Unisex Buzz Black Backpack,Accessories,Bags,Backpacks,Black,Unisex,d7867c6635e57c0464fc77522d53f5015835fe48016fae63619fcdafb8ed3840
+Q037,14171,evaluation/queries/14171.jpg,Belmonte Men Matt Finish Black Belts,Accessories,Belts,Belts,Black,Men,e324d4e963fca76057e89240fddbdbc84edb2d99f6eaa5d46c981ff1c640819a
+Q038,33733,evaluation/queries/33733.jpg,Pieces Women Mauve Braided Belt,Accessories,Belts,Belts,Mauve,Women,ea2c6b975927c310721b8e6c9006255feaec083d2faf7ea43d7fab11d912ffc4
+Q039,36345,evaluation/queries/36345.jpg,Reid & Taylor Men Grey Tie,Accessories,Ties,Ties,Grey,Men,afecfdafac1d9b92deb8da19c40bcf7d4acf15dceaf7d3d4ef185f144a1ba54f
+Q040,27752,evaluation/queries/27752.jpg,Bulchee Men Black Wallet,Accessories,Wallets,Wallets,Black,Men,194a7a47ce190e1c546ce33b756fdfd19c055b25df882c710395677a50e5b2e8
+Q041,59464,evaluation/queries/59464.jpg,Lucera Silver Ring,Accessories,Jewellery,Ring,Silver,Women,b9534bfff144c93a1047d8c58721435bece1f4692b5387eeb161285f3b101e8b
+Q042,18812,evaluation/queries/18812.jpg,Peter England Men Casual Olive Belt,Accessories,Belts,Belts,Olive,Men,6446014bdf2e74bac014f5d75b6e7d808ead24b3ee3d265f00378528cb789a6e
+Q043,51665,evaluation/queries/51665.jpg,Louis Philippe Men Brown Sunglasses,Accessories,Eyewear,Sunglasses,Brown,Men,c63dccb84dc77f67dc6c98b4caf89f61eb06f79d266124b91afa9c7610347fa7
+Q044,58023,evaluation/queries/58023.jpg,Rreverie Silver Earrings,Accessories,Jewellery,Earrings,Silver,Women,b44f484cca3fcc340ac472ca542da86336bbcfb119b478553f30f2555afbcb00
+Q045,54643,evaluation/queries/54643.jpg,Fastrack Men Green Dial Watch,Accessories,Watches,Watches,Green,Men,45c91767020ea1c06ce830c1747b80368eda19c7bc1dfbff10e362f4d4df3ef1
+Q046,29578,evaluation/queries/29578.jpg,ADIDAS Unisex Boston Celtics Green Backpack,Accessories,Bags,Backpacks,Green,Unisex,b02be19ea0c78399167bf96526f10f4b3883c3b52d6d1062062bb338121fad3c
+Q047,56011,evaluation/queries/56011.jpg,Colorbar Soft Touch Rhinestone Lipstick 045,Personal Care,Lips,Lipstick,Burgundy,Women,208727bd2b775952091483061c52d4754945e56fc4ed54d3404ff3a7d16b99ed
+Q048,44382,evaluation/queries/44382.jpg,ADIDAS Men Pure Game Deo,Personal Care,Fragrance,Deodorant,Green,Men,3d79b4c7c1f7ef23d124491574b27946918a907cad0cb9713c36fba01a0e07f8
+Q049,57632,evaluation/queries/57632.jpg,Lotus Herbals Women Pink Lustre Nail Polish 954,Personal Care,Nails,Nail Polish,Pink,Women,d1c05f8f486f44aa02e9ee9c2c5eae657ca4c2954eae8248dd2e8b6dddf075f7
+Q050,44123,evaluation/queries/44123.jpg,Hugo Women Pure Purple Perfume,Personal Care,Fragrance,Perfume and Body Mist,Purple,Women,715bd55bacb516cb5f85756783c76f95d7a36851f58f9c4048cd1ca42acdc197
+Q051,56001,evaluation/queries/56001.jpg,Colorbar Velvet Matte Honey Dew Lipstick 14 BR,Personal Care,Lips,Lipstick,Brown,Women,adf05adfd1600a40d3d8b2e126cc3a04286b6d3ba5ad160f9d9573f9de70b053
+Q052,44158,evaluation/queries/44158.jpg,Nike Men Extreme Perfume,Personal Care,Fragrance,Perfume and Body Mist,Red,Men,615ec7283effd3187bc6cc7fa9f7cc1a4b446d1e9587a89ca5982d0db91461ea
+Q053,44951,evaluation/queries/44951.jpg,Kama Sutra Women Maya Deo,Personal Care,Fragrance,Deodorant,White,Women,b4af470b11c9b1998c44781f1c4b64ece68fa6914432f921ac1453ad201b55d2
+Q054,55421,evaluation/queries/55421.jpg,Revlon Moisture Stay Spice Lipstick 31,Personal Care,Lips,Lipstick,Brown,Women,de9a80948de2462ae3febd7da3741f0f3c60e3ede3ff92ae7e63d769aa78be26
+Q055,41900,evaluation/queries/41900.jpg,Playboy Men Malibu Perfume Buy 1 Get 1 free,Personal Care,Fragrance,Perfume and Body Mist,Black,Men,e239bd2ac52608f77e94e7727f55da35c8e7b75a1c4ae514e4e7fbbff3f213f4
+Q056,57670,evaluation/queries/57670.jpg,Lotus Herbals Colour Dew Toffee Nail Polish 910,Personal Care,Nails,Nail Polish,Brown,Women,735d3f906db1e81b932bc4bf75f1f9c07c7898cb9cc2ddb58e923af0eeb13a3f
+Q057,28214,evaluation/queries/28214.jpg,YARDLEY Women English Lavender Deo,Personal Care,Fragrance,Deodorant,Lavender,Women,a9b82daf6ecd77087e291620c8dbfb787e30ceb5818414d4baeddf6615c60745
+Q058,49147,evaluation/queries/49147.jpg,Deborah 7 Days Long Violet Nail Polish 831,Personal Care,Nails,Nail Polish,Purple,Women,7af55552745e41ef348280f49f4f64f4ade6f205c1a88fcdeb83c303f5262b90
+Q059,56167,evaluation/queries/56167.jpg,Colorbar Precision Waterproof Eye Liner,Personal Care,Makeup,Kajal and Eyeliner,Black,Women,4312575b62be6ea047f39c26851fb74bba95ee00e4a4a0f5b7a475fceae15a0b
+Q060,44534,evaluation/queries/44534.jpg,Coolers Men White Sandals,Footwear,Sandal,Sandals,White,Men,42c14e5ed0373288e407e3291c312ef7c1d6c6bbbba82fc1670b16a7650e2467
+Q061,13642,evaluation/queries/13642.jpg,Carlton London Brown  Casual Shoe,Footwear,Shoes,Casual Shoes,Brown,Men,316d317a8c4d634e1f977db401ebbe2bb493855e902be18b9c41b5a7884a318d
+Q062,29063,evaluation/queries/29063.jpg,Converse Unisex Navy Blue White Casual Shoes,Footwear,Shoes,Casual Shoes,Navy Blue,Unisex,0e35d1f573ee248926db2ea42153af48b2bda5ff23fb150879eff4a1212cbe67
+Q063,35588,evaluation/queries/35588.jpg,Gliders Men Black Sandals,Footwear,Sandal,Sandals,Black,Men,eacf04836495511d9551886568edbd0a5678f2cc6a9f6d5106c661be4f397a80
+Q064,3136,evaluation/queries/3136.jpg,Catwalk Women Black Flats,Footwear,Shoes,Flats,Black,Women,39b4195d64931fd1d9f055925e4bc135647eebbca0c99ee8f483d0d468f5307d
+Q065,59173,evaluation/queries/59173.jpg,Fortune Men Black Formal Shoes,Footwear,Shoes,Formal Shoes,Black,Men,1edbcac30e5f777330fa10fd47a1fdf6f3cf505d952f09cd3cb33dfd307e2630
+Q066,4518,evaluation/queries/4518.jpg,Puma Men's Tazon White Navy Silver Shoe,Footwear,Shoes,Sports Shoes,White,Men,380d1ffc9689bd1c7a38adca90a2c15fc0dd1632a1f06f083e3d514791b8ea36
+Q067,25140,evaluation/queries/25140.jpg,Lino Perros Gunmetal-Toned Clutch,Free Items,Free Gifts,Clutches,Metallic,Women,d70ee5a1b73d88c47e03bcdffa45b33387c6f96151fbdc6b60deffa494d9109a
+Q068,51079,evaluation/queries/51079.jpg,Satya Paul Blue Saree,Free Items,Free Gifts,Free Gifts,Blue,Women,64e32e0847c472a6cc0dc7ca1d14d0eb22ea90c588ff043dd3ec4ba7d3beb647
+Q069,44965,evaluation/queries/44965.jpg,Maxima Men White Dial Watch,Free Items,Free Gifts,Free Gifts,White,Men,3e517245aaa93c52cec418351c855f66b8ec0361da47ef8f65cb047f57128f0c
+Q070,49706,evaluation/queries/49706.jpg,Park Avenue Men Blue Printed Tie,Free Items,Free Gifts,Free Gifts,Blue,Men,57c3823c1af5a6c78415dc9bb08fee024e8cafb7e5b4b5031633b1d08c1d88e5
