@@ -1,0 +1,119 @@
+﻿{
+  "run_at_utc": "2026-12-14T10:10:09.852792+00:00",
+  "frontend": "http://localhost:3001",
+  "backend": "http://localhost:8001",
+  "passed": 22,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "frontend homepage returns 200 HTML",
+      "result": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "check": "homepage contains expected static text",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "homepage has a JPG/PNG file input",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "sample 33822 served by frontend",
+      "result": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "check": "sample 16957 served by frontend",
+      "result": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "check": "sample 30039 served by frontend",
+      "result": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "check": "sample 47957 served by frontend",
+      "result": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "check": "sample 53759 served by frontend",
+      "result": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "check": "sample 39716 served by frontend",
+      "result": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "check": "sample photos are not catalog products",
+      "result": "PASS",
+      "detail": "in catalog: []"
+    },
+    {
+      "check": "health ok from frontend origin",
+      "result": "PASS",
+      "detail": "HTTP 200 {\"status\":\"ok\",\"catalog_size\":4772}"
+    },
+    {
+      "check": "health response has CORS header for frontend",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "CORS preflight for POST /api/search",
+      "result": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "check": "search with sample 33822: 10 complete results, valid scores, images served",
+      "result": "PASS",
+      "detail": "HTTP 200; top: FILA Men Dirk White Sports Shoes; match % shown: [86, 85, 85]..."
+    },
+    {
+      "check": "search with sample 16957: 10 complete results, valid scores, images served",
+      "result": "PASS",
+      "detail": "HTTP 200; top: Image Men Sunglasses; match % shown: [96, 92, 92]..."
+    },
+    {
+      "check": "search with sample 30039: 10 complete results, valid scores, images served",
+      "result": "PASS",
+      "detail": "HTTP 200; top: Puma Men Slick 3HD Yellow Black Watches; match % shown: [76, 74, 73]..."
+    },
+    {
+      "check": "search with sample 47957: 10 complete results, valid scores, images served",
+      "result": "PASS",
+      "detail": "HTTP 200; top: Rocky S Women Stone Grey Handbag; match % shown: [68, 66, 63]..."
+    },
+    {
+      "check": "search with sample 53759: 10 complete results, valid scores, images served",
+      "result": "PASS",
+      "detail": "HTTP 200; top: United Colors of Benetton Men Solid Green Shirt; match % shown: [92, 88, 87]..."
+    },
+    {
+      "check": "search with sample 39716: 10 complete results, valid scores, images served",
+      "result": "PASS",
+      "detail": "HTTP 200; top: Aurelia Women Cream Dupatta; match % shown: [83, 83, 81]..."
+    },
+    {
+      "check": "error for empty file returns 400 with a message",
+      "result": "PASS",
+      "detail": "HTTP 400: The uploaded file is empty."
+    },
+    {
+      "check": "error for unsupported type returns 400 with a message",
+      "result": "PASS",
+      "detail": "HTTP 400: Unsupported file type. Please upload a JPG, JPEG or PNG image."
+    },
+    {
+      "check": "error for corrupt image returns 400 with a message",
+      "result": "PASS",
+      "detail": "HTTP 400: The file is not a valid image or is corrupted."
+    }
+  ]
+}

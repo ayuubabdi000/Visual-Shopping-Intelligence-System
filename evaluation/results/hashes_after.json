@@ -1,0 +1,11 @@
+﻿{
+  "recorded_at": "2026-12-14T10:11:09.624638+00:00",
+  "hashes": {
+    "artifacts/embeddings.npy": "fc18f6e290be015af492c7179e7b0a4a231282551c886601229b12778dd760fd",
+    "artifacts/product_ids.npy": "59ba128275c84bc119a79ff424eab41482b3815fbe9e18c5ce179fd6f38b8dcf",
+    "artifacts/products.csv": "70e25b51f6296f96400aa9788027a7725e75516be25c214ff1b431663c66a254",
+    "dataset/styles.csv": "6266c9706e2a7b484dc03472c58c26237e40d477c6018cc5fd4fcf589b9874e1",
+    "dataset/images/ (aggregate)": "1600cba03ac5521aee640fe0b3750db0edaadf41d5a18559cb0f394a8188958b",
+    "dataset/images/ (file count)": 4772
+  }
+}

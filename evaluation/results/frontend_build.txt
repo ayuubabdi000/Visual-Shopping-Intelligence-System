@@ -1,0 +1,30 @@
+﻿== npm run build ==
+
+> frontend@0.1.0 build
+> next build
+
+â–² Next.js 16.5.1 (Turbopack)
+âœ“ Running next.config.ts took 65ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+  Creating an optimized production build ...
+âœ“ Compiled successfully in 3.5s
+  Running TypeScript ...
+  Finished TypeScript in 3.9s ...
+  Collecting page data using 5 workers ...
+  Generating static pages using 5 workers (0/4) ...
+  Generating static pages using 5 workers (1/4)
+  Generating static pages using 5 workers (2/4)
+  Generating static pages using 5 workers (3/4)
+âœ“ Generating static pages using 5 workers (4/4) in 479ms
+  Finalizing page optimization ...
+
+Route (app)
+â”Œ â—‹ /
+â”” â—‹ /_not-found
+
+
+â—‹  (Static)  prerendered as static content
+
+exit=0
