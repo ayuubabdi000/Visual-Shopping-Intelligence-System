@@ -1,4 +1,4 @@
-# Virtual environment
+﻿# Virtual environment
 .venv/
 venv/
 
@@ -14,6 +14,13 @@ __pycache__/
 
 # Dataset images
 dataset/images/
+
+# Held-out evaluation query images (kept local until dataset
+# redistribution permission is verified; rebuild with evaluation/prepare_queries.py)
+evaluation/queries/
+
+# pytest cache
+.pytest_cache/
 
 # Generated large artifacts
 artifacts/*.npy
