@@ -25,7 +25,7 @@ ARTIFACTS_DIR = PROJECT_DIR / "artifacts"
 IMAGES_DIR = PROJECT_DIR / "dataset" / "images"
 
 # Expected state of the catalog for this phase of the project
-EXPECTED_PRODUCTS = 4772
+EXPECTED_PRODUCTS = 4830  # 4,772 from Kaggle + 58 in dataset/custom_products.csv
 EXPECTED_FEATURE_DIM = 2048
 EXPECTED_MASTER_CATEGORIES = {
     "Apparel", "Accessories", "Personal Care", "Footwear",
@@ -33,7 +33,13 @@ EXPECTED_MASTER_CATEGORIES = {
 }
 
 
-from evaluation.common import read_styles  # noqa: E402  (shared with evaluation scripts)
+from evaluation.common import read_styles as read_kaggle_styles  # noqa: E402
+
+
+def read_styles():
+    """Source metadata of every catalog product: Kaggle styles.csv plus our own products."""
+    custom = pd.read_csv(PROJECT_DIR / "dataset" / "custom_products.csv")
+    return pd.concat([read_kaggle_styles(), custom], ignore_index=True)
 
 
 @pytest.fixture(scope="session")
