@@ -1,0 +1,16 @@
+# Exported from Render on 2026-12-18T10:16:49Z
+version: "1"
+projects:
+- name: My project
+  environments:
+  - name: Production
+    services:
+    - type: web
+      name: Visual-Shopping-Intelligence-System
+      runtime: python
+      repo: https://github.com/ayuubabdi000/Visual-Shopping-Intelligence-System
+      plan: free
+      region: frankfurt
+      buildCommand: pip install -r backend/requirements-render.txt
+      startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+      autoDeployTrigger: commit
