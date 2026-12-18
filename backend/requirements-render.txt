@@ -1,9 +1,16 @@
-fastapi
-uvicorn[standard]
-python-multipart
-torch
-torchvision
-numpy
-pandas
-Pillow
-scikit-learn
+# Backend packages for Render (Linux, CPU only).
+# Exact versions the search index was built and tested with.
+# Needs Python 3.12 or newer (set PYTHON_VERSION on Render).
+
+# CPU-only PyTorch: without this line pip also downloads several GB of GPU (CUDA) packages
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+fastapi==0.168.1
+uvicorn[standard]==0.57.0
+python-multipart==0.0.34
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+numpy==2.5.5
+pandas==3.1.2
+pillow==13.0.0
+tqdm==4.70.1
