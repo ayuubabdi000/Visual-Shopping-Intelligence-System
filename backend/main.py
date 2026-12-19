@@ -4,6 +4,7 @@ Run from the project root:
     .venv\\Scripts\\python -m uvicorn backend.main:app --reload --port 8000
 """
 
+import asyncio
 import logging
 from contextlib import asynccontextmanager
 from pathlib import Path
@@ -15,12 +16,20 @@ from fastapi.responses import FileResponse, JSONResponse
 from starlette.concurrency import run_in_threadpool
 
 from backend import config
+from backend.middleware import BodySizeLimitMiddleware, RequestLogMiddleware
 from backend.schemas import ErrorResponse, SearchResponse, SearchResult
 from backend.validation import open_image, read_upload
 from src.search_engine import VisualSearchEngine
 
 
+logging.basicConfig(
+    level=config.LOG_LEVEL,
+    format="%(asctime)s %(levelname)s %(name)s %(message)s",
+)
 logger = logging.getLogger("visual_search_api")
+
+# How long a search may wait for a free slot before the user is asked to retry
+SEARCH_QUEUE_SECONDS = 20
 
 
 @asynccontextmanager
@@ -29,6 +38,7 @@ async def lifespan(app: FastAPI):
 
     app.state.engine = None
     app.state.engine_error = None
+    app.state.search_slots = asyncio.Semaphore(config.MAX_CONCURRENT_SEARCHES)
     app.state.image_paths = {}
     app.state.metadata = {}
 
@@ -46,14 +56,16 @@ async def lifespan(app: FastAPI):
         }
         logger.info("Search engine ready: %d products", len(engine.product_ids))
 
-    except FileNotFoundError as error:
-        app.state.engine_error = (
-            f"Catalog files are missing. Rebuild the index in artifacts/. ({error})"
-        )
-        logger.error(app.state.engine_error)
+        if not (config.PROJECT_DIR / "dataset" / "images").is_dir():
+            logger.warning("No product images in dataset/images/: product pictures will be missing")
 
-    except Exception as error:
-        app.state.engine_error = f"Search engine failed to load: {error}"
+    # engine_error is shown to clients, so paths and exception text go to the log only
+    except FileNotFoundError:
+        app.state.engine_error = "Catalog files are missing."
+        logger.exception("Catalog files are missing. Rebuild the index in artifacts/")
+
+    except Exception:
+        app.state.engine_error = "Search engine failed to load."
         logger.exception("Search engine failed to load")
 
     yield
@@ -66,6 +78,15 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
+# The last one added runs first. CORS must be outermost, so that error responses
+# also carry the CORS headers and the browser can read them.
+app.add_middleware(
+    BodySizeLimitMiddleware,
+    # Room for the multipart wrapper; read_upload() enforces the exact file limit
+    max_bytes=(config.MAX_UPLOAD_MB + 1) * 1024 * 1024,
+    detail=f"Image is too large. Maximum size is {config.MAX_UPLOAD_MB} MB.",
+)
+app.add_middleware(RequestLogMiddleware)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=config.ALLOWED_ORIGINS,
@@ -123,7 +144,7 @@ def product_image(product_id: int, request: Request):
     if not image_path.is_relative_to(config.PROJECT_DIR) or not image_path.is_file():
         raise HTTPException(status_code=404, detail="Product image not found.")
 
-    return FileResponse(image_path)
+    return FileResponse(image_path, headers={"Cache-Control": "public, max-age=86400"})
 
 
 @app.post(
@@ -134,7 +155,7 @@ def product_image(product_id: int, request: Request):
         413: {"model": ErrorResponse, "description": "Image too large"},
         422: {"model": ErrorResponse, "description": "Invalid top_k"},
         500: {"model": ErrorResponse, "description": "Search failed"},
-        503: {"model": ErrorResponse, "description": "Catalog unavailable"},
+        503: {"model": ErrorResponse, "description": "Catalog unavailable or server busy"},
     },
 )
 async def search(
@@ -156,17 +177,30 @@ async def search(
         )
 
     data = await read_upload(file, config.MAX_UPLOAD_MB)
-    image = open_image(data)
+
+    slots = request.app.state.search_slots
+    try:
+        await asyncio.wait_for(slots.acquire(), timeout=SEARCH_QUEUE_SECONDS)
+    except TimeoutError:
+        raise HTTPException(
+            status_code=503,
+            detail="The server is busy. Please try again in a moment.",
+            headers={"Retry-After": "5"},
+        )
 
     try:
-        # The model is CPU-heavy: run it off the event loop.
+        # Decoding and the model are CPU-heavy: run both off the event loop.
         # preprocessing.py handles RGB conversion, EXIF rotation and transparency.
-        matches = await run_in_threadpool(engine.search, image=image, top_k=top_k)
-    except Exception:
-        logger.exception("Search failed")
-        raise HTTPException(status_code=500, detail="Search failed. Please try again.")
+        image = await run_in_threadpool(open_image, data)
+        try:
+            matches = await run_in_threadpool(engine.search, image=image, top_k=top_k)
+        except Exception:
+            logger.exception("Search failed")
+            raise HTTPException(status_code=500, detail="Search failed. Please try again.")
+        finally:
+            image.close()
     finally:
-        image.close()
+        slots.release()
 
     metadata = request.app.state.metadata
     results = []

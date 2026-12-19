@@ -1,0 +1,43 @@
+# Runs the backend on this computer for testing.
+#   Start:  docker compose up -d --build
+#   Logs:   docker compose logs -f
+#   Stop:   docker compose down
+# Settings have working defaults. To change them, copy .env.example to .env.
+
+name: visual-search
+
+services:
+  backend:
+    build: .
+    image: visual-search-api
+    restart: unless-stopped
+    environment:
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-http://localhost:3000}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-10}
+      MAX_TOP_K: ${MAX_TOP_K:-10}
+      MAX_IMAGE_MEGAPIXELS: ${MAX_IMAGE_MEGAPIXELS:-25}
+      MAX_CONCURRENT_SEARCHES: ${MAX_CONCURRENT_SEARCHES:-2}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      OMP_NUM_THREADS: ${OMP_NUM_THREADS:-2}
+    ports:
+      # 127.0.0.1 = reachable from this computer only
+      - "127.0.0.1:8000:8000"
+    volumes:
+      # Product photos stay on the host; the container can only read them
+      - type: bind
+        source: ${IMAGES_DIR:-./dataset/images}
+        target: /app/dataset/images
+        read_only: true
+        bind:
+          # Refuse to start if the folder is missing. Docker Desktop on Windows
+          # ignores this and creates an empty folder: pictures then return 404.
+          create_host_path: false
+    deploy:
+      resources:
+        limits:
+          memory: 1500M # normal use is about 600-750 MB
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

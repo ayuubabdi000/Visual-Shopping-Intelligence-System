@@ -1,0 +1,9 @@
+# Block everything, then allow only what the backend image needs.
+# Photos, .env files, .git, .venv and the frontend are never sent to Docker.
+*
+!backend
+!src
+!artifacts
+**/__pycache__
+**/*.pyc
+**/.env*
