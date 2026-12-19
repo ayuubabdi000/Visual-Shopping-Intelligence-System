@@ -1,0 +1,38 @@
+# Runs the backend on a server managed by Dokploy. For this computer, use compose.yaml.
+# In Dokploy: Compose Path = ./compose.dokploy.yaml
+# Settings are typed into Dokploy's Environment tab (see .env.example; IMAGES_DIR is not used here).
+
+services:
+  backend:
+    build: .
+    restart: unless-stopped
+    environment:
+      # Required: the website's address, e.g. https://my-shop.vercel.app
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:?Set ALLOWED_ORIGINS to the website address}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-10}
+      MAX_TOP_K: ${MAX_TOP_K:-10}
+      MAX_IMAGE_MEGAPIXELS: ${MAX_IMAGE_MEGAPIXELS:-25}
+      MAX_CONCURRENT_SEARCHES: ${MAX_CONCURRENT_SEARCHES:-2}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      OMP_NUM_THREADS: ${OMP_NUM_THREADS:-2}
+    # Not "ports": only Dokploy's proxy can reach the backend. It adds the domain and HTTPS.
+    expose:
+      - "8000"
+    volumes:
+      # Dokploy clears the code folder on every deployment, but keeps ../files.
+      # Unpack product-images.tar there (made by scripts/pack_product_images.py).
+      - type: bind
+        source: ../files/images
+        target: /app/dataset/images
+        read_only: true
+        bind:
+          create_host_path: false # refuse to start if the photos are missing
+    deploy:
+      resources:
+        limits:
+          memory: 2G # about 600 MB when idle, 1.5 GB in the heaviest test
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

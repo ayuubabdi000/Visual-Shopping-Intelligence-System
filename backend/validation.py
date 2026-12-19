@@ -7,12 +7,15 @@ from pathlib import Path
 from fastapi import HTTPException, UploadFile
 from PIL import Image, UnidentifiedImageError
 
+from backend import config
+
 
 ALLOWED_EXTENSIONS = {".jpg", ".jpeg", ".png"}
 ALLOWED_FORMATS = {"JPEG", "PNG"}
 
 UNSUPPORTED_TYPE = "Unsupported file type. Please upload a JPG, JPEG or PNG image."
 INVALID_IMAGE = "The file is not a valid image or is corrupted."
+TOO_MANY_PIXELS = "Image dimensions are too large to process."
 
 
 async def read_upload(file: UploadFile, max_mb: int) -> bytes:
@@ -53,10 +56,14 @@ def open_image(data: bytes) -> Image.Image:
             # so the image is opened a second time to decode all pixels.
             with Image.open(io.BytesIO(data)) as probe:
                 real_format = probe.format
+                width, height = probe.size  # read from the header, before decoding
                 probe.verify()
 
             if real_format not in ALLOWED_FORMATS:
                 raise HTTPException(status_code=400, detail=UNSUPPORTED_TYPE)
+
+            if width * height > config.MAX_IMAGE_MEGAPIXELS * 1_000_000:
+                raise HTTPException(status_code=400, detail=TOO_MANY_PIXELS)
 
             image = Image.open(io.BytesIO(data))
             image.load()  # truncated or corrupt pixel data fails here
@@ -66,7 +73,7 @@ def open_image(data: bytes) -> Image.Image:
     except (Image.DecompressionBombError, Image.DecompressionBombWarning):
         raise HTTPException(
             status_code=400,
-            detail="Image dimensions are too large to process.",
+            detail=TOO_MANY_PIXELS,
         )
     except (UnidentifiedImageError, OSError, SyntaxError, ValueError):
         raise HTTPException(status_code=400, detail=INVALID_IMAGE)

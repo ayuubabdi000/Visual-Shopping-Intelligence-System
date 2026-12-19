@@ -42,3 +42,10 @@ docs/git-guide.md
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Local settings for Docker Compose
+.env
+
+# Product photos packed for the server (scripts/pack_product_images.py)
+deploy/*.tar
+deploy/*.tmp

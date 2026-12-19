@@ -114,7 +114,7 @@ Additional implementation files may be added as development progresses.
 
 ### Prerequisites
 
-- Python 3.10 or a compatible version.
+- Python 3.15 (the version the project is developed and tested with).
 - Git.
 - Visual Studio Code or another Python development environment.
 
