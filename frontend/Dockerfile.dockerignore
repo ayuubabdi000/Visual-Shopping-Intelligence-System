@@ -1,0 +1,9 @@
+# Used instead of the root .dockerignore when building frontend/Dockerfile.
+# Paths are relative to the repository root. Only the frontend is sent to Docker.
+*
+!frontend
+frontend/node_modules
+frontend/.next
+frontend/*.tsbuildinfo
+frontend/**/.env*
+frontend/Dockerfile*

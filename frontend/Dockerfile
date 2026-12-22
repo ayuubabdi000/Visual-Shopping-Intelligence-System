@@ -1,14 +1,17 @@
-# Builds the store website for Dokploy. In Dokploy: Build Type = Dockerfile,
-# Build Path = frontend, and a build-time argument NEXT_PUBLIC_API_URL
-# (the backend's public https address). It is baked into the site when it is built,
-# so changing it means rebuilding.
+# Builds the store website for Dokploy.
+# Build from the REPOSITORY ROOT with this file: docker build -f frontend/Dockerfile .
+# (Dokploy: Build Type = Dockerfile, Build Path = /frontend, Dockerfile Path = Dockerfile.)
+# Frontend/Dockerfile.dockerignore decides which files Docker may see; it replaces the
+# backend's root .dockerignore for this build.
+# Needs the build argument NEXT_PUBLIC_API_URL (the backend's public https address).
+# It is baked into the site when it is built, so changing it means rebuilding.
 
 FROM node:26-slim AS build
 WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
-COPY package.json package-lock.json ./
+COPY frontend/package.json frontend/package-lock.json ./
 RUN npm ci
-COPY . .
+COPY frontend/ ./
 ARG NEXT_PUBLIC_API_URL
 ENV NEXT_PUBLIC_API_URL=${NEXT_PUBLIC_API_URL}
 RUN test -n "$NEXT_PUBLIC_API_URL" || (echo "Set the build argument NEXT_PUBLIC_API_URL" && exit 1)
