@@ -2,20 +2,28 @@
 
 import { useEffect, useRef, useState } from "react";
 
+import CartDrawer, { WishlistDrawer } from "@/components/CartDrawer";
 import ErrorAlert from "@/components/ErrorAlert";
-import HealthBadge from "@/components/HealthBadge";
 import { useHealth } from "@/components/HealthProvider";
+import HomeView, { type FeaturedFilter } from "@/components/HomeView";
 import ImageUploader, { type PhotoPhase } from "@/components/ImageUploader";
+import ProductDetail from "@/components/ProductDetail";
 import ResultsGrid, { ResultsLoading } from "@/components/ResultsGrid";
 import SearchStart from "@/components/SearchStart";
-import BrandMark from "@/components/BrandMark";
+import StoreFooter from "@/components/StoreFooter";
+import StoreHeader from "@/components/StoreHeader";
+import { useStore } from "@/components/StoreProvider";
 import { fetchImageAsFile, imageUrl, searchByImage, type SearchResult } from "@/lib/api";
+import type { StoreProduct } from "@/lib/demo-store";
 import { TimeoutError, invalidFileError, toUiError, type UiError } from "@/lib/errors";
 import type { Sample } from "@/lib/insights";
 import { ACCEPT_ATTRIBUTE, validateImageFile } from "@/lib/validation";
 
 /** idle: nothing chosen · ready: a photo waits for the search button · loading · success · error */
 type Status = "idle" | "ready" | "loading" | "success" | "error" | "rejected";
+
+/** home: the store front · search: the photo panel and results */
+type View = "home" | "search";
 
 const SEARCH_TIMEOUT_MS = 60_000;
 const SLOW_AFTER_MS = 3_000;
@@ -49,6 +57,26 @@ export default function VisualSearch() {
   const lastRef = useRef<Snapshot | null>(null);
   const prevRef = useRef<Snapshot | null>(null);
   const [hasPrevious, setHasPrevious] = useState(false);
+
+  // Store front: which view shows, and the featured-products filter (category or text)
+  const { detail, openDetail, closeDetail, notice, dismissNotice, openCart } = useStore();
+  const [view, setView] = useState<View>("home");
+  const [filter, setFilter] = useState<FeaturedFilter | null>(null);
+  const [textQuery, setTextQuery] = useState("");
+  const [filterCount, setFilterCount] = useState(0);
+  const featuredRef = useRef<HTMLElement>(null);
+
+  // A new view starts at the top of the page
+  useEffect(() => {
+    window.scrollTo({ top: 0 });
+  }, [view]);
+
+  // After a category or text search, bring the featured products into view
+  useEffect(() => {
+    if (filterCount === 0) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    featuredRef.current?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+  }, [filterCount]);
 
   function restore(snapshot: Snapshot) {
     cancelSearch();
@@ -124,7 +152,40 @@ export default function VisualSearch() {
     setResults([]);
     setError(null);
     setFileError(null);
+    setView("home");
     setAnnouncement("Photo removed.");
+  }
+
+  /** The logo and "Home": back to the store front with nothing selected. */
+  function goToStore() {
+    startOver();
+    setFilter(null);
+    setTextQuery("");
+    setAnnouncement("");
+  }
+
+  function applyFilter(next: FeaturedFilter) {
+    startOver();
+    setFilter(next);
+    setFilterCount((count) => count + 1);
+    setAnnouncement(
+      next.kind === "category" ? `Showing featured ${next.value}.` : `Showing featured products matching ${next.value}.`,
+    );
+  }
+
+  function handleTextSearch() {
+    const query = textQuery.trim();
+    if (!query) {
+      setFilter(null);
+      return;
+    }
+    applyFilter({ kind: "text", value: query });
+  }
+
+  function clearFilter() {
+    setFilter(null);
+    setTextQuery("");
+    setAnnouncement("Showing all featured products.");
   }
 
   /** Choosing or dropping a file previews it; the search waits for the button. */
@@ -136,9 +197,11 @@ export default function VisualSearch() {
     if (problem) {
       // Keep whatever was there before, and say so next to where the file was chosen
       setFileError(invalidFileError(problem, candidate.name, selectedFile !== null));
+      setView("search"); // the message is shown in the photo panel
       return;
     }
     cancelSearch();
+    setView("search");
     setPreview(candidate);
     setFileError(null);
     setError(null);
@@ -206,6 +269,7 @@ export default function VisualSearch() {
     cancelSearch();
     const controller = new AbortController();
     searchRef.current = controller;
+    setView("search");
     setPendingPreview(url, name);
     setStatus("loading");
     setIsSlow(false);
@@ -237,7 +301,7 @@ export default function VisualSearch() {
     void searchFromUrl(sample.file, `sample-${sample.label.toLowerCase()}.jpg`);
   }
 
-  function handleMoreLikeThis(product: SearchResult) {
+  function handleMoreLikeThis(product: StoreProduct) {
     void searchFromUrl(imageUrl(product.image_url), `${product.name}.jpg`);
   }
 
@@ -291,7 +355,7 @@ export default function VisualSearch() {
             : "empty";
 
   return (
-    <div className="min-h-dvh">
+    <div className="flex min-h-dvh flex-col">
       <input
         ref={inputRef}
         type="file"
@@ -305,46 +369,24 @@ export default function VisualSearch() {
         }}
       />
 
-      <header className="border-b border-rule bg-ground">
-        <div className="mx-auto flex h-[72px] max-w-[1360px] items-center justify-between gap-4 px-5 sm:h-[88px] md:px-10">
-          <button type="button" onClick={startOver} className="flex items-center gap-3 text-left sm:gap-4" aria-label="Visual Shopping Intelligence System, start over">
-            <BrandMark className="h-8 w-8 shrink-0 sm:h-9 sm:w-9" />
-            <span className="text-[0.9375rem] leading-tight font-bold tracking-[-0.01em] text-ink sm:text-lg">Visual Shopping Intelligence System</span>
-          </button>
-          <div className="flex items-center gap-5">
-            <HealthBadge />
-          </div>
-        </div>
-      </header>
+      <StoreHeader
+        query={textQuery}
+        onQueryChange={setTextQuery}
+        onTextSearch={handleTextSearch}
+        onPhotoSearch={openPicker}
+        photoDisabled={!!disabledReason}
+        onHome={goToStore}
+        onCategory={(category) => applyFilter({ kind: "category", value: category })}
+        activeCategory={filter?.kind === "category" ? filter.value : null}
+      />
 
-      <div className="px-5 pt-10 pb-2 text-center sm:pt-12">
-        <h1 className="text-[2rem] leading-tight font-bold tracking-[0.02em] uppercase sm:text-[2.75rem]">Shop the match</h1>
-        <p className="mt-2.5 text-base text-[#666]">Find perfect for every occasion</p>
-      </div>
+      <p aria-live="polite" className="sr-only">
+        {announcement}
+      </p>
 
-      <div className="mx-auto grid max-w-[1360px] gap-8 px-5 py-6 md:px-10 md:py-8 lg:grid-cols-[300px_minmax(0,1fr)] lg:items-start">
-        <aside className="lg:sticky lg:top-8">
-          <ImageUploader
-            phase={phase}
-            file={selectedFile}
-            pendingName={pendingName}
-            previewUrl={previewUrl}
-            fileError={fileError}
-            disabledReason={disabledReason}
-            onPick={openPicker}
-            onFiles={handleFiles}
-            onSearch={handleSearch}
-            onCancel={handleCancel}
-            onClear={startOver}
-          />
-        </aside>
-
-        <main className="flex min-w-0 flex-col gap-8">
-          <p aria-live="polite" className="sr-only">
-            {announcement}
-          </p>
-
-          {serverDown && health && (
+      <main className="flex-1">
+        {serverDown && health && (
+          <div className="mx-auto max-w-[1360px] px-5 pt-6 md:px-10">
             <ErrorAlert
               title="Search isn't available right now"
               message="We're having trouble reaching our catalog. We'll keep trying automatically, or you can try again now."
@@ -352,39 +394,114 @@ export default function VisualSearch() {
               retryLabel="Try again"
               busy={checking}
             />
-          )}
+          </div>
+        )}
 
-          {/* When the server notice is shown, it already explains a connection or catalog error */}
-          {status === "error" && error && !(serverDown && error.checkServer) && (
-            <ErrorAlert
-              title={error.title}
-              message={error.message}
-              onRetry={selectedFile ? () => void handleRetry() : undefined}
-              retryLabel="Try again"
-            />
-          )}
+        {view === "home" ? (
+          <HomeView
+            filter={filter}
+            onClearFilter={clearFilter}
+            onCategory={(category) => applyFilter({ kind: "category", value: category })}
+            onPhotoSearch={openPicker}
+            onSample={handleSample}
+            onOpenProduct={openDetail}
+            onMoreLikeThis={handleMoreLikeThis}
+            disabledReason={disabledReason}
+            featuredRef={featuredRef}
+            catalogSize={health?.ok ? health.catalogSize : undefined}
+          />
+        ) : (
+          <div className="mx-auto max-w-[1360px] px-5 md:px-10">
+            <nav aria-label="Breadcrumb" className="pt-6 text-sm text-muted">
+              <ol className="flex items-center gap-2">
+                <li>
+                  <button type="button" onClick={goToStore} className="hover:text-accent hover:underline">
+                    Home
+                  </button>
+                </li>
+                <li aria-hidden="true">/</li>
+                <li aria-current="page" className="text-ink">
+                  Visual search
+                </li>
+              </ol>
+            </nav>
+            <h1 className="mt-2 text-sm font-semibold tracking-[0.08em] text-accent uppercase">Visual search</h1>
 
-          {showStart && (
-            <SearchStart
-              photoReady={status === "ready"}
-              disabledReason={disabledReason}
-              onSample={handleSample}
-            />
-          )}
+            <div className="grid gap-8 py-6 lg:grid-cols-[300px_minmax(0,1fr)] lg:items-start">
+              <aside className="lg:sticky lg:top-40">
+                <ImageUploader
+                  phase={phase}
+                  file={selectedFile}
+                  pendingName={pendingName}
+                  previewUrl={previewUrl}
+                  fileError={fileError}
+                  disabledReason={disabledReason}
+                  onPick={openPicker}
+                  onFiles={handleFiles}
+                  onSearch={handleSearch}
+                  onCancel={handleCancel}
+                  onClear={startOver}
+                />
+              </aside>
 
-          {status === "loading" && <ResultsLoading isSlow={isSlow} />}
+              <div className="flex min-w-0 flex-col gap-8">
+                {/* When the server notice is shown, it already explains a connection or catalog error */}
+                {status === "error" && error && !(serverDown && error.checkServer) && (
+                  <ErrorAlert
+                    title={error.title}
+                    message={error.message}
+                    onRetry={selectedFile ? () => void handleRetry() : undefined}
+                    retryLabel="Try again"
+                  />
+                )}
 
-          {status === "success" && (
-            <ResultsGrid
-              results={results}
-              headingRef={headingRef}
-              onAnother={openPicker}
-              onMoreLikeThis={handleMoreLikeThis}
-              disabled={serverDown}
-              onBack={hasPrevious ? handleBack : undefined}
-            />
-          )}
-        </main>
+                {showStart && <SearchStart photoReady={status === "ready"} disabledReason={disabledReason} onSample={handleSample} />}
+
+                {status === "loading" && <ResultsLoading isSlow={isSlow} />}
+
+                {status === "success" && (
+                  <ResultsGrid
+                    results={results}
+                    headingRef={headingRef}
+                    queryPreview={previewUrl}
+                    onAnother={openPicker}
+                    onOpenProduct={openDetail}
+                    onMoreLikeThis={handleMoreLikeThis}
+                    disabled={serverDown}
+                    onBack={hasPrevious ? handleBack : undefined}
+                  />
+                )}
+              </div>
+            </div>
+          </div>
+        )}
+      </main>
+
+      <StoreFooter />
+
+      <ProductDetail product={detail} onClose={closeDetail} onMoreLikeThis={handleMoreLikeThis} disabled={serverDown} />
+      <CartDrawer />
+      <WishlistDrawer onView={openDetail} />
+
+      {/* Confirmations such as "added to your cart"; the region exists first so screen readers announce changes */}
+      <div role="status" aria-live="polite" className="pointer-events-none fixed inset-x-0 bottom-5 z-40 flex justify-center px-4">
+        {notice && (
+          <div key={notice.id} className="mount-in pointer-events-auto flex max-w-md items-center gap-4 rounded-xl bg-espresso px-4 py-3 text-sm text-white shadow-lift">
+            <p className="min-w-0 flex-1">{notice.text}</p>
+            {notice.text.includes("cart") && (
+              <button
+                type="button"
+                onClick={() => {
+                  dismissNotice();
+                  openCart();
+                }}
+                className="shrink-0 font-semibold underline underline-offset-2"
+              >
+                View cart
+              </button>
+            )}
+          </div>
+        )}
       </div>
     </div>
   );

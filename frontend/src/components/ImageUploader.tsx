@@ -122,7 +122,7 @@ export default function ImageUploader({
         : "border-rule bg-plate-soft hover:border-accent/60 hover:bg-[#f6eee8]";
 
   return (
-    <section aria-labelledby="photo-heading" className="rounded-2xl bg-panel p-5 sm:p-6">
+    <section aria-labelledby="photo-heading" className="rounded-2xl bg-paper p-5 ring-1 ring-rule-soft sm:p-6">
       <div className="flex items-baseline justify-between gap-3">
         <h2 id="photo-heading" className="text-lg font-semibold">
           Your photo

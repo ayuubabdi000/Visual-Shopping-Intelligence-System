@@ -6,7 +6,7 @@ import type { SearchResult } from "@/lib/api";
 const JUNK_ARTICLE_TYPES = new Set(["Free Gifts"]);
 
 /** The product's type as a shopper would read it; promotional or missing labels are left out. */
-export function displayType(result: SearchResult): string | null {
+export function displayType(result: Pick<SearchResult, "article_type">): string | null {
   if (!result.article_type || JUNK_ARTICLE_TYPES.has(result.article_type)) return null;
   return result.article_type;
 }

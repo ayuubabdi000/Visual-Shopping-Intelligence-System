@@ -9,8 +9,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Visual Shopping Intelligence System",
-  description: "Find fashion products from a photo. Upload a picture and see the most similar styles.",
+  title: "Muuqaal Store (Demo): shop with a photo",
+  description:
+    "A demo fashion store with visual search. Upload a photo and see the most similar products. Prices are simulated and nothing can be bought.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
