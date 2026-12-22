@@ -83,6 +83,9 @@ body {
   .btn-secondary {
     @apply inline-flex h-12 w-full items-center justify-center gap-2 rounded-xl border border-ink bg-transparent px-5 text-sm font-medium text-espresso transition-colors duration-150 hover:bg-ink hover:text-white disabled:cursor-not-allowed disabled:border-rule disabled:text-faint disabled:hover:bg-transparent;
   }
+  .btn-small {
+    @apply inline-flex h-10 w-full items-center justify-center gap-1.5 rounded-lg bg-ink px-3 text-[0.8125rem] font-medium text-white transition-[background-color,transform] duration-150 hover:bg-accent active:translate-y-px sm:text-sm;
+  }
   .btn-inline {
     @apply inline-flex h-11 w-auto items-center justify-center gap-2 px-5 text-sm;
   }
@@ -152,9 +155,48 @@ details[open] > summary.disclosure::before {
   animation: stamp-in 220ms var(--ease-out-expo) both;
 }
 
+/* Store panels (native <dialog>): the cart slides in from the right, product details rise in */
+dialog::backdrop {
+  background: rgb(17 17 17 / 0.45);
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+@keyframes sheet-side-in {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes sheet-center-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+dialog.sheet-side[open] {
+  animation: sheet-side-in 280ms var(--ease-out-expo) both;
+}
+
+dialog.sheet-center[open] {
+  animation: sheet-center-in 240ms var(--ease-out-expo) both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .mount-in,
-  .stamp-in {
+  .stamp-in,
+  dialog.sheet-side[open],
+  dialog.sheet-center[open] {
     animation: none;
   }
   html:focus-within {

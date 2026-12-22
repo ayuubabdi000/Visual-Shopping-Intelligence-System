@@ -1,4 +1,4 @@
-/** The Visual Shopping Intelligence System mark: a lens finding one item in a grid of products. */
+/** The store mark: a lens finding one item in a grid of products. */
 export default function BrandMark({ className = "" }: { className?: string }) {
   return (
     <svg aria-hidden="true" viewBox="0 0 32 32" className={className} fill="none">
